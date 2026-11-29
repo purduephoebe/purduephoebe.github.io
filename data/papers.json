@@ -1,8 +1,58 @@
 {
-  "last_updated": "2026-11-28T13:40:42+08:00",
-  "new_in_latest_scan": 3,
+  "last_updated": "2026-11-29T12:48:02+08:00",
+  "new_in_latest_scan": 2,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.5281/zenodo.24576972",
+      "title": "Person Engine Optimization: A Framework for Entity-Level Visibility of Individuals in Search Engines and AI Answer Systems",
+      "authors": [
+        "Bhavik Sarkhedi"
+      ],
+      "date": "2026-11-27",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Preprint",
+      "doi": "10.5281/zenodo.24576972",
+      "record": "https://doi.org/10.5281/zenodo.24576972",
+      "pdf": "",
+      "abstract": "Person Engine Optimization (PEO), a term coined by Bhavik Sarkhedi, is the practice of combining personal branding with search engine optimization so that a person's name returns accurate, consistent facts in Google Search, Google Knowledge Panels, AI Overviews and conversational assistants such as ChatGPT, Gemini and Claude. The paper proposes a five-pillar framework (Identity Line, Entity Home, Structured Signals, Corroboration and Consistency Maintenance), a two-stage model of entity visibility, and observable indicators practitioners can use without proprietary data. It distinguishes PEO from SEO, AEO, GEO and ORM.",
+      "levels": [
+        "Presentation"
+      ],
+      "domains": [
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "SEO & Publishers"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-11-29"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24546712",
+      "title": "Guia oficial do Google sobre recursos de IA na Busca: o que muda para pequenas empresas no Brasil",
+      "authors": [
+        "David Dias"
+      ],
+      "date": "2026-11-26",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.24546712",
+      "record": "https://doi.org/10.5281/zenodo.24546712",
+      "pdf": "",
+      "abstract": "Relatório de referência em português que reúne, com as frases originais e a página-fonte, o que o Google publicou até 25/11/2026 sobre as Visões gerais criadas por IA (AI Overviews) e o Modo IA (AI Mode): requisitos para aparecer, o que não é necessário, as sete práticas recomendadas, critérios de conteúdo útil, medição no Search Console (relatório de IA generativa, liberado para todos os sites em 31/08/2026), controles (nosnippet, Google-Extended) e orientações para contratar ajuda. Cada ponto traz uma leitura prática para pequenas empresas brasileiras, separada das citações. Inclui checklist de 15 itens. Fontes: 8 páginas oficiais do Google, abertas em 25/11/2026.",
+      "levels": [
+        "Presentation"
+      ],
+      "domains": [
+        "General / Cross-domain"
+      ],
+      "topics": [
+        "Platform & Interface"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-11-29"
+    },
     {
       "id": "doi-10.5281/zenodo.24514048",
       "title": "Pre-Registration: A Generative Engine Optimization Framework for Personal Injury Law Firms",
@@ -31,7 +81,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.5281/zenodo.24541735",
@@ -98,7 +148,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.5281/zenodo.24485664",
@@ -125,7 +175,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.14195/2183-5462_49_4",
@@ -154,7 +204,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.5281/zenodo.24494697",
@@ -183,7 +233,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.5281/zenodo.24459683",
@@ -209,7 +259,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.5281/zenodo.24483993",
@@ -246,7 +296,7 @@
         "Suhaib A. Fahmy"
       ],
       "date": "2026-11-23",
-      "venue": "arXiv",
+      "venue": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)",
       "type": "Preprint",
       "doi": "10.48550/arxiv.2611.30546",
       "record": "https://doi.org/10.48550/arxiv.2611.30546",
@@ -263,7 +313,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.5281/zenodo.24450064",
@@ -345,7 +395,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.5281/zenodo.24410472",
@@ -372,7 +422,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.5281/zenodo.24426669",
@@ -397,7 +447,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.6084/m9.figshare.35076703",
@@ -455,7 +505,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.5281/zenodo.24407318",
@@ -486,7 +536,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.6084/m9.figshare.35080753",
@@ -515,7 +565,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.5281/zenodo.24379377",
@@ -824,7 +874,7 @@
       "first_detected": "2026-11-26"
     },
     {
-      "id": "doi-10.48550/arxiv.2611.19655",
+      "id": "arxiv-2611.19655v1",
       "title": "User First Intelligence: Three Measurements of Search and AI-Answer Analytics (SEO and GEO/AEO), and a Knowledge-Graph Framework for Query Discovery Beyond Search Volume",
       "authors": [
         "Venkata Pagadala"
@@ -833,8 +883,8 @@
       "venue": "arXiv",
       "type": "Preprint",
       "doi": "10.48550/arxiv.2611.19655",
-      "record": "https://doi.org/10.48550/arxiv.2611.19655",
-      "pdf": "https://arxiv.org/pdf/2611.19655",
+      "record": "http://arxiv.org/abs/2611.19655v1",
+      "pdf": "https://arxiv.org/pdf/2611.19655v1",
       "abstract": "People say what they want to know in many places besides a search box, and the tools that search and AI-answer optimization (SEO and GEO/AEO) rely on see only part of that demand, through models reported as counts. This paper reports three measurements of such instruments and a framework. On the area-code section of a large US telecom provider's site, two commercial analytics platforms differed on estimated monthly visits by 7.5x to 27.1x (8.6x to 29.9x worldwide); across twelve sections of the domain the ratio ran from 0.20x to 7.24x with no detectable relation to section age, while they agreed on which section is larger in 60 of 66 pairs. On 37,193 reviews of 378 telecom stores linked to a 42,994-node keyword taxonomy, review demand and search volume agreed on branches to a varying degree (Spearman 0.47 to 0.75; 0.91 post hoc) and barely on topics (0.18), on links two blind AI annotators judged two-thirds correct; on the 372 area codes, a public count of Wikipedia requests for each code and vendor volume agreed roughly on ranking (0.45 over 240 articles, gone once keywords matched per code are held constant) and not on magnitudes, predictions fixed first. In one vendor's index of AI answers naming or citing the largest companies of each S&P 500 sector, of four predictions written first, one held, one in direction only and two failed; video and community sites took a median 21% of citation incidences on Google's AI Overviews and AI Mode against 0.6% to 9.2% on four other surfaces, in every sector, and in education answers in each of 13 countries read later. Estimates and sources need measuring per instrument and surface. User First Intelligence (UFI), built on that premise, collects what people ask beyond the website, links it to an industry ontology and scores where an organization does not answer; an open implementation is released, its score not evaluated. No causal claim is made.",
       "levels": [
         "Query",
@@ -852,8 +902,8 @@
         "Citation & Provenance",
         "Technical Evaluation"
       ],
-      "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "source": "arXiv",
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.5281/zenodo.24191025",
@@ -1185,7 +1235,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.5281/zenodo.23996780",
@@ -1764,7 +1814,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2610.40164v1",
@@ -1796,7 +1846,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.5281/zenodo.23740428",
@@ -2719,7 +2769,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -3181,7 +3231,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.5281/zenodo.23028277",
@@ -3555,7 +3605,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.5281/zenodo.22856034",
@@ -3678,7 +3728,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.5281/zenodo.22707850",
@@ -3765,7 +3815,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.65150/ep-jsshrs/v2e9/2026-04",
@@ -3844,7 +3894,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2608.29063v1",
@@ -3876,7 +3926,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2608.18352v1",
@@ -3907,7 +3957,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2609.05463v1",
@@ -3935,7 +3985,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2608.04831v1",
@@ -3966,7 +4016,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.5281/zenodo.21783755",
@@ -3992,7 +4042,7 @@
         "General AIO"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.24412/2411-0450-2026-4-65-73",
@@ -4017,7 +4067,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2607.04282v3",
@@ -4045,7 +4095,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2607.03421v1",
@@ -4082,7 +4132,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.67231/jr22cv71",
@@ -4112,7 +4162,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2606.11337v1",
@@ -4180,7 +4230,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "pmlr-kakimov26a",
@@ -4240,7 +4290,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2605.14021v2",
@@ -4270,7 +4320,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28",
+      "first_detected": "2026-11-29",
       "domains": [
         "Politics, Government & News",
         "Commerce & Consumer"
@@ -4330,7 +4380,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2604.27790v1",
@@ -4364,7 +4414,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2604.25707v2",
@@ -4392,7 +4442,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2603.29071v1",
@@ -4421,7 +4471,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2603.16138v2",
@@ -4451,7 +4501,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28",
+      "first_detected": "2026-11-29",
       "domains": [
         "Politics, Government & News"
       ]
@@ -4485,7 +4535,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2602.18455v7",
@@ -4512,7 +4562,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2601.22493v2",
@@ -4546,7 +4596,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2602.22221v2",
@@ -4578,7 +4628,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2512.02665v1",
@@ -4607,7 +4657,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "arxiv-2511.12920v4",
@@ -4641,7 +4691,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28",
+      "first_detected": "2026-11-29",
       "domains": [
         "Health & Medicine",
         "Science & Technology"
@@ -4674,7 +4724,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.2196-79961",
@@ -4735,7 +4785,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-28"
+      "first_detected": "2026-11-29"
     },
     {
       "id": "doi-10.3145-thinkepi.2025.e19a08",
