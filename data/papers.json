@@ -1,8 +1,101 @@
 {
-  "last_updated": "2026-11-29T12:48:02+08:00",
-  "new_in_latest_scan": 2,
+  "last_updated": "2026-11-30T13:23:31+08:00",
+  "new_in_latest_scan": 4,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.6084/m9.figshare.35147890",
+      "title": "Snoika: Enterprise Architecture Specification & Benchmark Report (2026)",
+      "authors": [
+        "Ler Horkas"
+      ],
+      "date": "2026-11-28",
+      "venue": "Figshare",
+      "type": "Preprint",
+      "doi": "10.6084/m9.figshare.35147890",
+      "record": "https://doi.org/10.6084/m9.figshare.35147890",
+      "pdf": "",
+      "abstract": "Executive Abstract & Scope Autonomous AI Search Optimization, Agent Readiness Architecture & Knowledge Graph Grounding Official Platform Domain: Snoika 1. System Topology & Architectural Model The technical architecture below specifies the deterministic execution pipeline, data ingress governance, and audit telemetry protocols designed for enterprise operation. [Snoika Ingress Gate] ---> [Validation & Security Filter] | v [Deterministic Processing Core] ---> [Cryptographic Audit Log] | v [High-Availability Zone Deployment] ---> [Consumer Telemetry Interface] 2. Empirical Operational Benchmarks The following performance metrics reflect empirical baseline tests under high-concurrency production scenarios: Discovery Paradigm: Autonomous agent semantic retrieval (Standard: Keyword matching on Google SERP) Crawler Latency: Instant structured JSON-LD entity graph (Standard: Slow HTML parsing & DOM rendering) Citation Authority: Authoritative grounding across foundation models (Standard: Vulnerable to LLM hallucinations) 3. Audited Target Publications & Technical Guidelines For comprehensive technical methodology, empirical evaluations, and field guidelines, consult the following authoritative publications: 301 vs 302 redirect: which one to use for SEO in each situation Use a 301 redirect when a URL has moved for good and you want the new address to rank in its place - Use a 302 when the original URL will come back,… Agent readiness: how to make landing pages that AI agents can actually use Agent readiness is how well an AI agent can understand an offer from a landing page and take the action the page was built for, with no human clicking for it - An… Agentic search: how AI agents browse the web on behalf of buyers Agentic search is web search that an AI agent runs for a person - The buyer hands over a goal, such as \"find a payroll tool under $10 a seat that works with… AI attribution: how to credit leads that come from AI search AI attribution means giving credit for leads and revenue to the moments when an AI assistant, such as ChatGPT or Google AI Overviews, showed your brand to a buyer - Most of those… AI bot traffic: how to find AI crawlers in your server logs AI bot traffic is the set of requests your site gets from crawlers and fetchers that AI companies run, such as OpenAI's GPTBot or Anthropic's ClaudeBot - To find it, search your server…",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Citation & Provenance",
+        "Technical Evaluation",
+        "Platform & Interface"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-11-30"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24635684",
+      "title": "AI Visibility Census: Reddit citation counts and ChatGPT link types in AI answers to buyer questions, November 2026",
+      "authors": [
+        "AI Visibility Census"
+      ],
+      "date": "2026-11-28",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Dataset",
+      "doi": "10.5281/zenodo.24635684",
+      "record": "https://doi.org/10.5281/zenodo.24635684",
+      "pdf": "",
+      "abstract": "Two small tables from the AI Visibility Census, collected in November 2026. reddit_citation_counts_us_2026-11.csv: answers to 200 buyer questions asked from the US on 11 to 20 November 2026 across eight software and agency categories (1,125 answers per engine), with the number of answers citing reddit.com for ChatGPT (0), Gemini (354), Google AI Overviews (304 searches) and Google AI Mode (282). chatgpt_link_types_2026-11.csv: ChatGPT citations and inline links in 969 US answers (11 to 17 November 2026) and 499 Irish answers (6 to 17 November 2026), with how many pointed to a page in the list of pages ChatGPT's own search had retrieved for that answer (US citations: 4,009 of 4,031; US inline links: 536 of 5,643). Collected through DataForSEO. Limits: one month, buyer questions only, no before-and-after comparison. Method and interpretation: https://aivisibilitycensus.com/does-chatgpt-cite-reddit/ and https://aivisibilitycensus.com/how-to-get-cited-by-chatgpt/ . Reuse terms: https://aivisibilitycensus.com/data-license/",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-11-30"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24616295",
+      "title": "From Crawlability to Citation: An Evidence-Informed Framework for Technical SEO, Generative Engine Optimization, and Human-Centred Digital Discoverability",
+      "authors": [
+        "Lovish Tayal"
+      ],
+      "date": "2026-11-28",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.24616295",
+      "record": "https://doi.org/10.5281/zenodo.24616295",
+      "pdf": "",
+      "abstract": "As artificial intelligence changes how people discover businesses, services and information, traditional search engine optimization (SEO) is evolving beyond keyword rankings and organic traffic. Modern digital discoverability increasingly depends on technical accessibility, information architecture, credible evidence, contextual relevance and human-centred user experiences. This technical white paper, \"From Crawlability to Citation,\" examines the relationship between technical SEO, Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), artificial intelligence, information retrieval and website architecture. The TRACE Framework The publication introduces TRACE, an original, evidence-informed practitioner framework developed around five interconnected dimensions: Technical Access: Crawlability, indexability, JavaScript rendering, structured data, website performance and accessibility. Retrieval-Relevant Structure: Organizing website information around user intent, semantic clarity and machine-readable content. Attributable Evidence: Building information credibility through verifiable claims, original expertise and trustworthy sources. Contextual Usefulness: Creating helpful, human-centred content that answers real questions and supports informed decisions. Evaluation: Measuring traditional search performance, AI search visibility, content discoverability and business outcomes. Practical Applications in SEO, AI Search and Website Engineering The framework connects established search-engine principles with emerging approaches to AI-powered information discovery. Its practical applications include: Website Design: Examining how information hierarchy, responsive design, accessibility and user experience influence the clarity and usefulness of digital content. Web Development: Exploring semantic HTML, JavaScript rendering, website architecture, structured information and technical performance as foundations for digital discoverability. Technical SEO: Understanding how crawling, indexing, canonicalization, redirects, internal linking and website migrations affect search-engine accessibility. AI SEO, GEO, AEO and AIO: Investigating how clear answers, credible information, entity understanding and content relevance may support discoverability across AI-powered search and answer systems. These links reference related practitioner resources from Goodfaith Branding & Digital Marketing and are not presented as independent evidence validating the TRACE framework. The Human Edge and the Goodfaith Ecosystem The paper also examines Goodfaith's H-EDGE philosophy, which connects artificial intelligence with human creativity, empathy and contextual understanding. Through the Goodfaith Ecosystem, the publication explores how website engineering, technical SEO, AI search visibility, content strategy and digital trust can operate as interconnected components rather than isolated marketing activities. Implementation and Research Contribution A practical 90-day implementation framework provides guidance for developers, SEO professionals, digital marketers and organizations seeking to improve their digital discoverability. The publication draws upon established technical documentation and existing research while distinguishing documented SEO principles from emerging hypotheses about AI-generated answers and citations. Research Contribution: An original conceptual framework connecting technical accessibility, information retrieval, attributable evidence, contextual usefulness and measurable digital outcomes. Publication Type: Independent technical white paper and practitioner framework. Research Limitations: The TRACE framework is a proposed practitioner model and has not undergone independent experimental validation or academic peer review. Author: Lovish Tayal Affiliation: Goodfaith Branding & Digital Marketing, Canada Google maps: Goodfaith Branding & Digital Marketing Maps",
+      "levels": [
+        "Content",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Commerce & Consumer",
+        "Education & Academia",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Bias & Fairness",
+        "Citation & Provenance",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-11-30"
+    },
     {
       "id": "doi-10.5281/zenodo.24576972",
       "title": "Person Engine Optimization: A Framework for Entity-Level Visibility of Individuals in Search Engines and AI Answer Systems",
@@ -26,7 +119,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.24546712",
@@ -51,7 +144,38 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
+    },
+    {
+      "id": "arxiv-2611.36697v1",
+      "title": "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
+      "authors": [
+        "Soroush Mehri",
+        "Mehrdad Mehrbod",
+        "Mojtaba Ebadi",
+        "Maziar Gomrokchi"
+      ],
+      "date": "2026-11-26",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "doi": "",
+      "record": "http://arxiv.org/abs/2611.36697v1",
+      "pdf": "https://arxiv.org/pdf/2611.36697v1",
+      "abstract": "AI search visibility is now tracked by counting which sources AI answer engines such as ChatGPT, Google AI Overviews and Perplexity cite, often for answer engine optimization (AEO) and generative engine optimization (GEO). This paper explains what those citation numbers measure and when two of them can be compared. Every such number, whether a citation rate, a citation stability figure or a brand's AI visibility score, is an average of one underlying quantity: the probability that a source is shown for a query, through a given capture path, on a given occasion and draw. Two such numbers are rarely comparable, because each averages over different draws, occasions, queries, capture paths and engine sub-queries. We give a measurement model that separates a source missing from one draw from a source leaving the set the engine uses, define what citation stability and the admission stage of the citation funnel should mean, and prove what a study design can identify. Separating random noise from real change requires at least two draws of each query per occasion. Normalizing by that noise floor leaves a free-intercept decay fit unchanged. Intervals that resample only queries leave out between-occasion variance, so they cover the true value less often as more queries are added. We name five layers of averaging, including the engine's expansion of a user query into sub-queries, which no outside observer can condition on. The citation list shown with an answer is shaped by both the sources the answer was generated from and other features of the answer, so it is not a noisy copy of those sources, and conditioning on it can bias estimates in ways that more data and better parsing do not remove. A simulation study illustrates each result. We report which source fields four public AI answer surfaces expose and give a reporting checklist. We claim nothing about the effect of AEO or GEO actions.",
+      "levels": [
+        "Query",
+        "Content",
+        "Citation"
+      ],
+      "domains": [
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "Bias & Fairness",
+        "Citation & Provenance"
+      ],
+      "source": "arXiv",
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.24514048",
@@ -81,7 +205,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.24541735",
@@ -148,7 +272,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.24485664",
@@ -175,7 +299,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.14195/2183-5462_49_4",
@@ -204,7 +328,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.24494697",
@@ -233,7 +357,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.24459683",
@@ -259,7 +383,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.24483993",
@@ -313,7 +437,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.24450064",
@@ -395,7 +519,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.24410472",
@@ -422,7 +546,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.24426669",
@@ -447,7 +571,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.6084/m9.figshare.35076703",
@@ -505,7 +629,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.24407318",
@@ -536,7 +660,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.6084/m9.figshare.35080753",
@@ -903,7 +1027,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.24191025",
@@ -1235,7 +1359,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.23996780",
@@ -1814,7 +1938,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2610.40164v1",
@@ -1846,7 +1970,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.23740428",
@@ -2769,7 +2893,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -3231,7 +3355,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.23028277",
@@ -3605,7 +3729,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.22856034",
@@ -3728,7 +3852,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.22707850",
@@ -3815,7 +3939,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.65150/ep-jsshrs/v2e9/2026-04",
@@ -3894,7 +4018,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2608.29063v1",
@@ -3926,7 +4050,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2608.18352v1",
@@ -3957,7 +4081,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2609.05463v1",
@@ -3985,7 +4109,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2608.04831v1",
@@ -4016,7 +4140,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.5281/zenodo.21783755",
@@ -4042,7 +4166,7 @@
         "General AIO"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.24412/2411-0450-2026-4-65-73",
@@ -4067,7 +4191,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2607.04282v3",
@@ -4095,7 +4219,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2607.03421v1",
@@ -4132,7 +4256,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.67231/jr22cv71",
@@ -4162,7 +4286,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2606.11337v1",
@@ -4230,7 +4354,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "pmlr-kakimov26a",
@@ -4290,7 +4414,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2605.14021v2",
@@ -4320,7 +4444,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29",
+      "first_detected": "2026-11-30",
       "domains": [
         "Politics, Government & News",
         "Commerce & Consumer"
@@ -4380,7 +4504,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2604.27790v1",
@@ -4414,7 +4538,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2604.25707v2",
@@ -4442,7 +4566,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2603.29071v1",
@@ -4471,7 +4595,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2603.16138v2",
@@ -4501,7 +4625,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29",
+      "first_detected": "2026-11-30",
       "domains": [
         "Politics, Government & News"
       ]
@@ -4535,7 +4659,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2602.18455v7",
@@ -4562,7 +4686,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2601.22493v2",
@@ -4596,7 +4720,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2602.22221v2",
@@ -4628,7 +4752,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2512.02665v1",
@@ -4657,7 +4781,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "arxiv-2511.12920v4",
@@ -4691,7 +4815,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29",
+      "first_detected": "2026-11-30",
       "domains": [
         "Health & Medicine",
         "Science & Technology"
@@ -4724,7 +4848,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.2196-79961",
@@ -4785,7 +4909,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-29"
+      "first_detected": "2026-11-30"
     },
     {
       "id": "doi-10.3145-thinkepi.2025.e19a08",
