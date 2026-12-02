@@ -1,8 +1,234 @@
 {
-  "last_updated": "2026-12-01T21:17:52+08:00",
-  "new_in_latest_scan": 0,
+  "last_updated": "2026-12-03T03:24:04+08:00",
+  "new_in_latest_scan": 9,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.1108/ajim-06-2026-0601",
+      "title": "AI overviews in search: information visibility and generative results in news queries in Spain",
+      "authors": [
+        "Carlos Lopezosa",
+        "Clara Soteras",
+        "M.-J. Cachón",
+        "Mari Vállez"
+      ],
+      "date": "2026-12-02",
+      "venue": "Aslib Journal of Information Management",
+      "type": "Article",
+      "doi": "10.1108/ajim-06-2026-0601",
+      "record": "https://doi.org/10.1108/ajim-06-2026-0601",
+      "pdf": "",
+      "abstract": "Purpose This study examines the emergence of Google's AI overviews (AIO) in searches related to journalistic content and analyses their implications for the visibility of news information within search engine results pages (SERPs). Focusing on the Spanish context, the research explores the factors associated with the activation of generative search results and their relationship with different query characteristics. Design/methodology/approach The study adopts a mixed-method approach based on a dataset of 2,699 search queries. Data were collected through the automated extraction of SERPs using an API-based system and complemented with a manually validated semantic classification of queries. The analysis examines the presence of AI overviews according to query type, search intent, content temporality, thematic category, conversational structure and co-occurrence with other SERP features. Findings AI overviews are selectively activated across search contexts. They appear more frequently in interrogative and informational queries, particularly those requiring explanation or contextualization, while remaining marginal in breaking news searches and rarely co-occurring with the Top Stories module. Differences across thematic categories further suggest varying levels of compatibility between content types and generative responses. Originality/value This study provides one of the first empirical analyses of Google's AI overviews in Spain using large-scale SERP data. It contributes to research on information retrieval, visibility and discoverability by identifying the factors associated with the activation of generative search results and their implications for algorithmic mediation in news-related searches.",
+      "levels": [
+        "Query"
+      ],
+      "domains": [
+        "Politics, Government & News"
+      ],
+      "topics": [
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-03"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24709448",
+      "title": "Open AI Search Citation Sampling, Technical SEO/GEO Audit Rules & SMB Document Schemas (2026 CSV Collection)",
+      "authors": [
+        "Jeremy Adams"
+      ],
+      "date": "2026-12-01",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Dataset",
+      "doi": "10.5281/zenodo.24709448",
+      "record": "https://doi.org/10.5281/zenodo.24709448",
+      "pdf": "",
+      "abstract": "Open AI Search Citation Sampling, Technical SEO/GEO Audit Rules & SMB Document Schemas (2026) This open CC-BY-4.0 dataset package provides four clean, machine-readable CSV tables covering 2026 AI answer engine sampling parameters, deterministic SEO/GEO site-audit rule thresholds, small-business financial/HR/procurement document schemas, and YouTube description chapter specifications (zero private or personal records): AI Search Citation Sampling Matrix (2026): Run counts, variance bands, and link-return rates across ChatGPT Search, Perplexity, Google AI Overviews, Claude, and Gemini (AI Mention Tracking, AI Mention Tracking Tools, AI Citation Tracking, AI Prompt Tracking). Technical SEO & GEO Audit Rule Weights (2026): Deterministic crawler, schema, pagination, margin, and sitemap sharding thresholds (GEO Service Checker, Ecommerce SEO Checker, SaaS SEO Checker, White Label SEO Report, White Label AI SEO, Programmatic SEO Tool). SMB Document & Procurement Field Schemas (2026): Required field counts and open file export formats for P&L statements, purchase orders, HR documents, resignation notices, and one-pagers (Profit and Loss Statement Template, AI Order Entry, AI Tool for HR, 2 Week Notice Template, One Pager Template). YouTube Description & Chapter Specifications (2026): Above-the-fold truncation and timestamp chapter rules (YouTube Description Generator). Source repository: github.com/jeremy665/open-ai-search-and-smb-schemas.",
+      "levels": [
+        "Query",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-03"
+    },
+    {
+      "id": "doi-10.17632/bxghz5c5xh",
+      "title": "Beyond Rankings - Chart Data: AI Overviews, AI Citations and AI Referrals (2025-2026)",
+      "authors": [
+        "Kihara Kimachia"
+      ],
+      "date": "2026-12-01",
+      "venue": "Mendeley Data",
+      "type": "Dataset",
+      "doi": "10.17632/bxghz5c5xh",
+      "record": "https://doi.org/10.17632/bxghz5c5xh",
+      "pdf": "",
+      "abstract": "Compiled numbers behind the 14 data charts in the evidence review 'Beyond Rankings: What Recent Research Reveals About Visibility, Clicks and Value Across Traditional and AI Search' (Bona Fama Digital, November 2026). The values were collected by hand from published studies by Ahrefs, SISTRIX, Seer Interactive, Pew Research Center, Agarwal and Sen, Amsive, Zyppy, Adobe, Cloudflare and others, and put into one tidy long-format table (figure, series, category, value, unit; 133 rows) so the charts can be reproduced, compared or updated. Topics: Google AI Overview click-loss estimates by measurement type; organic CTR by AI Overview citation status in 2025; impressions versus clicks for cited brands; how long AI citations last by tool; official sources in ChatGPT answers; off-site mentions and AI brand mentions; features of sites that gained or lost Google traffic; click loss by site type in Germany; share of visits from organic search versus AI platforms; conversion of AI-referred visitors; and AI crawler crawl-to-referral ratios. A README codebook is included. Full references and the analysis are in the report at https://bonafama.digital/research/beyond-rankings/",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Citation & Provenance",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-03"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24712502",
+      "title": "From Organic Rank to AI Citation: Why Backlink Authority, Internal Linking, and Traditional SERP Positions Diverge in Generative Engine Optimization",
+      "authors": [
+        "Xinwei Liao"
+      ],
+      "date": "2026-12-01",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Article",
+      "doi": "10.5281/zenodo.24712502",
+      "record": "https://doi.org/10.5281/zenodo.24712502",
+      "pdf": "",
+      "abstract": "Search visibility is bifurcating into two distinct retrieval regimes: ranked lists of web documents in classical search engine results pages (SERPs) and synthesized answers with selective inline citations in generative AI systems such as ChatGPT, Google AI Overviews, and Perplexity. Although search practitioners routinely carry over link-graph heuristics—particularly domain-level backlink authority and top-ten organic rank—into Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO), recent large-scale empirical studies show that traditional organic prominence is neither sufficient nor consistently predictive of AI citation share. This working paper synthesizes 2026 empirical evidence across AI citation measurement, B2B SaaS brand recall, graph-based internal linking, and longitudinal referral natural experiments to explain why link authority and generative citation diverge structurally. We formalize a dual-visibility measurement model separating parametric brand recall, retrieval admission, and multi-draw citation stability, and demonstrate analytically how ignoring between-occasion variance and cross-vendor metric heterogeneity distorts SEO and GEO evaluations. Finally, we specify a reproducible, dual-track diagnostic framework—supported by standardized, pay-as-you-go cross-engine position telemetry such as Glasser's Rank Tracking API—that allows researchers and growth teams to audit organic rank, AI citation stability, and incremental referral impact without conflating platform growth tailwinds with intervention effects.",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-03"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24712620",
+      "title": "Beyond Monthly Search Volume: Modeling Zero-Click Displacement, AI Overview Opt-Out Trade-Offs, and Commercial Intent Drift in Modern SEO",
+      "authors": [
+        "Xinwei Liao"
+      ],
+      "date": "2026-12-01",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Article",
+      "doi": "10.5281/zenodo.24712620",
+      "record": "https://doi.org/10.5281/zenodo.24712620",
+      "pdf": "",
+      "abstract": "For twenty years, keyword prioritization in Search Engine Optimization (SEO) has relied on monthly search volume multiplied by static rank-based click-through curves. In 2026, this heuristic systematically misallocates editorial and engineering budgets. Generative search summaries—most visibly Google's AI Overviews—absorb informational clicks directly on the search results page, commercial traffic-estimation platforms diverge by an order of magnitude on identical site sections, and newly introduced publisher opt-out controls reveal an acute strategic dilemma: almost no websites choose to withdraw even when search penalties are removed. Synthesizing 2026 empirical evidence on AI Overview opt-out behavior, startup AI-crawler policies, media citation concentration, randomized AI-search field experiments, and non-search demand discovery, this paper develops an Intent-Adjusted Opportunity Model that replaces raw search volume with click-survival probability, commercial intent weighting, and dynamic SERP-structure classification. We further outline a reproducible longitudinal SERP sampling protocol—implementable via geo- and device-parameterized live endpoints such as Glasser's Google Search API—to detect intent drift and zero-click saturation before content resources are committed.",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-03"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24710835",
+      "title": "AI Search Visibility of a Small Agency Website — Monthly Measurement, November 2026",
+      "authors": [
+        "Shahid Mehmood"
+      ],
+      "date": "2026-12-01",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.24710835",
+      "record": "https://doi.org/10.5281/zenodo.24710835",
+      "pdf": "",
+      "abstract": "Monthly measurement of veltrixcode.com, a small agency website. Google Search Console Performance for 1-30 November 2026 (read 1 December 2026) recorded 19 clicks, 28,881 impressions, average CTR 0.1%, and average position 61. An AI citation check on 1 December 2026 (15 fixed prompts on Google AI Overviews, Perplexity, and ChatGPT; 45 checks) found veltrixcode.com cited in 0 of 45 checks, unchanged from November 2026 baseline measurements. The PDF reports the method, measured tables, change since the previous measurement, and limitations. All figures were measured fresh for this record.",
+      "levels": [
+        "Query",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "General / Cross-domain"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-03"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24679250",
+      "title": "From Google Rankings to AI: How to Make Your Content Visible in AI Search",
+      "authors": [
+        "Kavya"
+      ],
+      "date": "2026-11-30",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Article",
+      "doi": "10.5281/zenodo.24679250",
+      "record": "https://doi.org/10.5281/zenodo.24679250",
+      "pdf": "https://zenodo.org/records/24679251/files/From%20Google%20Rankings%20to%20AI%20Answers_%20How%20to%20Make%20Your%20Content%20Visible%20in%20AI%20Search.pdf",
+      "abstract": "The Halo Effect Consulting helps businesses improve their AI search visibility through strategic SEO, answer-focused content creation, and Generative Engine Optimization (GEO). By structuring website content around relevant search queries, user intent, and industry expertise, we help brands strengthen their online presence and improve their chances of appearing in AI-generated answers.",
+      "levels": [
+        "Presentation"
+      ],
+      "domains": [
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-03"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24649867",
+      "title": "Structured data for local service businesses in 2027: a review of Google Search Central guidance on LocalBusiness, Organization and review markup",
+      "authors": [
+        "Mohamed Bashir"
+      ],
+      "date": "2026-11-29",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.24649867",
+      "record": "https://doi.org/10.5281/zenodo.24649867",
+      "pdf": "https://zenodo.org/records/24649868/files/structured_data_local_service_businesses_2027.pdf",
+      "abstract": "This report summarises what Google Search Central documentation says, as read on 29 November 2026, about structured data that small local service businesses commonly add to their websites: LocalBusiness, Organization, review and rating markup, and FAQ markup. It is a referenced review of five primary sources (Google Search Central documentation pages); no data were collected. Main findings: LocalBusiness markup has two required properties (name and address), with geo, opening hours, priceRange, telephone and url recommended; review stars are not available to a business marking up reviews about itself, including reviews shown through an embedded third-party widget; the FAQ rich result is no longer shown in Google Search (from 7 May 2026, documentation removed 15 June 2026); and valid markup never guarantees a rich result. A requirements matrix with 18 rows and sources is attached as a CSV file. Conflict of interest: the author runs Unbury, a marketing agency that sells search visibility and website services to small businesses. Not peer reviewed. Related resources: Unbury guide on getting a business found and recommended in AI search",
+      "levels": [
+        "Citation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-03"
+    },
     {
       "id": "doi-10.6084/m9.figshare.35147890",
       "title": "Snoika: Enterprise Architecture Specification & Benchmark Report (2026)",
@@ -33,7 +259,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.5281/zenodo.24635684",
@@ -94,7 +320,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.5281/zenodo.24576972",
@@ -107,7 +333,7 @@
       "type": "Preprint",
       "doi": "10.5281/zenodo.24576972",
       "record": "https://doi.org/10.5281/zenodo.24576972",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/24576973/files/person-engine-optimization-working-paper.pdf",
       "abstract": "Person Engine Optimization (PEO), a term coined by Bhavik Sarkhedi, is the practice of combining personal branding with search engine optimization so that a person's name returns accurate, consistent facts in Google Search, Google Knowledge Panels, AI Overviews and conversational assistants such as ChatGPT, Gemini and Claude. The paper proposes a five-pillar framework (Identity Line, Entity Home, Structured Signals, Corroboration and Consistency Maintenance), a two-stage model of entity visibility, and observable indicators practitioners can use without proprietary data. It distinguishes PEO from SEO, AEO, GEO and ORM.",
       "levels": [
         "Presentation"
@@ -119,7 +345,34 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
+    },
+    {
+      "id": "doi-10.48550/arxiv.2611.37645",
+      "title": "Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out",
+      "authors": [
+        "Meng Liu"
+      ],
+      "date": "2026-11-27",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "doi": "10.48550/arxiv.2611.37645",
+      "record": "https://doi.org/10.48550/arxiv.2611.37645",
+      "pdf": "https://arxiv.org/pdf/2611.37645",
+      "abstract": "Until 2026, a website could keep its content out of Google's AI Overviews only by giving up search traffic. Publishers and regulators called this a tie. After a UK competition order, Google added a setting, open to every site by August 31, 2026, that removes a site from AI Overviews with no penalty in ordinary search. We provide some of the earliest evidence on whether websites opted out in the first eleven weeks. Combining two data sets on Google search results pages and the AI Overviews on them, we report three pieces of evidence that very few sites did. First, at the end of the first week, more than 99.5 percent of sites, including those that block AI crawlers, were still being cited in Google AI Overview. Second, by mid-November the share of sites that go uncited in AI Overviews had not risen, across website types and sizes. Third, a difference-in-differences design compares sites that block AI crawlers, which have more reason to use the opt-out, with sites that block none, and finds that the blockers' citation rate did not fall relative to the comparison group after the change. Overall, removing the search penalty led to almost no detectable withdrawal from AI Overviews in the short run. These findings suggest that leaving AI Overviews is costly for most individual websites, and that the tie did not bind most of them to begin with.",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "General / Cross-domain"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.5281/zenodo.24546712",
@@ -175,7 +428,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.5281/zenodo.24514048",
@@ -256,7 +509,7 @@
       "type": "Preprint",
       "doi": "10.5281/zenodo.24544181",
       "record": "https://doi.org/10.5281/zenodo.24544181",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/24544337/files/Felix%20Velasco_The_Ground_Has_Shifted_2026_V6.pdf",
       "abstract": "Corporate search visibility now rests on the conduct of the whole institution. Across commercial domains, site-wide quality classifiers and generated search summaries have ended the era in which a marketing department could secure search placement in isolation. National browsing records confirm that change. When a generated summary appears above standard search links, outbound clicks fall from 15 percent to 8 percent. Google's quality standards, federal endorsement and consumer review regulations, empirical retrieval benchmarks, and earned-media studies explain why high-volume publishing calendars have become domain-wide liabilities. Page volume now depresses entire domains. Durable visibility in generative search aligns editorial operations, independent press coverage, named practitioner expertise, and archive governance under one institutional standard. Keywords: Generative Engine Optimization, Search Engine Optimization, E-E-A-T, Helpful Content System, Scaled Content Abuse, Site Reputation Abuse, AI Overviews, Zero-Click Search, Organizational Silos, Public Relations, Earned Media, Brand Authority, Customer Reviews, FTC Endorsement Guides, FTC Fake Review Rule, Core Web Vitals, Structured Data, JSON-LD, Content Pruning, Archive Governance",
       "levels": [
         "Citation",
@@ -272,7 +525,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.5281/zenodo.24485664",
@@ -285,7 +538,7 @@
       "type": "Article",
       "doi": "10.5281/zenodo.24485664",
       "record": "https://doi.org/10.5281/zenodo.24485664",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/24485665/files/why_businesses_still_need_seo_agencies_ai_era_roheel_abbas.pdf",
       "abstract": "This research paper examines why businesses continue to need professional SEO agencies in the era of artificial intelligence. As AI-powered tools automate keyword research, content generation, competitor analysis, and other SEO activities, businesses are increasingly questioning the value of traditional SEO services. The study explores the evolving relationship between artificial intelligence and professional SEO expertise, focusing on technical SEO, search strategy, content quality, brand authority, competitive intelligence, and visibility across traditional search engines and AI-powered platforms such as Google AI Overviews, ChatGPT, and Gemini. It also examines the limitations of AI-only SEO approaches and discusses how SEO agencies are evolving from conventional ranking-focused service providers into strategic search visibility and digital growth partners. The paper combines a review of published industry guidance and research with practical SEO observations and an anonymised case study involving organic search performance for a B2B training provider. The research highlights the importance of combining AI-assisted workflows with human expertise, technical knowledge, strategic planning, and measurable business objectives. Author: Roheel AbbasProfessional Role: SEO SpecialistWebsite: https://digitechnomad.com/ Publication Year: 2026Document Version: 1.0",
       "levels": [
         "Presentation"
@@ -299,7 +552,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.14195/2183-5462_49_4",
@@ -328,7 +581,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.5281/zenodo.24494697",
@@ -437,7 +690,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.5281/zenodo.24450064",
@@ -450,7 +703,7 @@
       "type": "Article",
       "doi": "10.5281/zenodo.24450064",
       "record": "https://doi.org/10.5281/zenodo.24450064",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/24450065/files/72%20Invisible%20Filtering%20and%20Apparent%20Exhaustiveness%20-%20Alexandra%20Cary.pdf",
       "abstract": "This conceptual paper introduces Invisible Filtering and Apparent Exhaustiveness, a mechanism in the Selection and Attention series of On Human Modeling. A filter leaves items out of a display without marking where anything is missing. A reader who expects a friend’s posts to appear may then take the friend’s absence from the feed as evidence that the friend has stopped posting. Every visible post can be accurate while the reader is mistaken about what the feed covers. In a 2015 study, Motahhare Eslami and colleagues interviewed 40 Facebook users. More than half of them expected friends' public posts to appear in their News Feeds. The researchers used FeedVis to show participants which posts their feeds had included and which they had omitted. Seven participants who had assumed that particular friends did not post discovered that those friends had been posting. One participant had thought a friend had deactivated her account. In 2026, publisher Cyrus Shepard opted his site, Zyppy, out of Google’s AI search features. For one example search, he reported that Zyppy still ranked first in the ordinary results while it was absent from the AI features and their citation links. The pictured AI Overview gave no visible notice of the omission. Shepard knew which source was missing because he had chosen to exclude it. What a reader expected the answer to include remains open. The paper considers H. P. Grice’s first maxim of quantity, which relates how much a speaker should say to the purpose of the exchange. A partial list can give a reader the example they need. Using that list to rule out other possibilities requires grounds for expecting those possibilities to appear. The paper asks what the reader expected to see, what the filter left out, and how the omission came to light.",
       "levels": [
         "Citation"
@@ -463,7 +716,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-25"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.5281/zenodo.24432040",
@@ -1027,7 +1280,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.5281/zenodo.24191025",
@@ -1359,7 +1612,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.5281/zenodo.23996780",
@@ -1938,7 +2191,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "arxiv-2610.40164v1",
@@ -1970,7 +2223,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.5281/zenodo.23740428",
@@ -2893,7 +3146,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -3207,7 +3460,7 @@
       "first_detected": "2026-10-07"
     },
     {
-      "id": "doi-10.5281/zenodo.23123439",
+      "id": "doi-10.5281/zenodo.23123438",
       "title": "Exposing AI: Session Transcripts, 27–28 September 2026 (Supplementary Material)",
       "authors": [
         "Joseph Vincent Treglia"
@@ -3215,10 +3468,10 @@
       "date": "2026-10-03",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "type": "Article",
-      "doi": "10.5281/zenodo.23123439",
-      "record": "https://doi.org/10.5281/zenodo.23123439",
-      "pdf": "",
-      "abstract": "Transcripts of five sessions on commercial AI search and assistant systems (Google AI Mode, a conversational assistant, an AI search interface, DuckDuckGo Duck.ai with Bing AI Mode, Microsoft Copilot), recorded by the author on 27–28 September 2026, supporting the seventeen cases in the paper Exposing AI: Terminology Erasure, Attribution Failure, and the Case for BoolAIn Literacy in the New AI-ge. Interface clutter removed; wording unaltered. One combined volume and five individual files.Keywords: BoolAIn · AI-ge · AI search audit · transcripts · query rewriting · attribution · generative search · e-noculation · Theory of Preferred Action · TOPA",
+      "doi": "10.5281/zenodo.23123438",
+      "record": "https://doi.org/10.5281/zenodo.23123438",
+      "pdf": "https://zenodo.org/records/23220000/files/T6-Elsevier-LeapSpace-2026-10-04%20(1).pdf",
+      "abstract": "Session transcripts from six commercial AI search systems (Google AI Mode, a conversational assistant with web access, DuckDuckGo Duck.ai, Bing, Microsoft Copilot, and Elsevier LeapSpace), recorded by the author between 27 September and 4 October 2026. They support the nineteen cases in the paper Exposing AI: Terminology Erasure, Attribution Failure, and the Case for BoolAIn Literacy in the New AI-ge. Interface clutter has been removed; the wording of queries and responses is unaltered, including the author's typing errors. The deposit holds one combined volume and six individual files. Version 2 adds the Elsevier LeapSpace session of 4 October 2026 (Cases 18 and 19). Keywords: BoolAIn · AI-ge · AI search audit · transcripts · query rewriting · attribution · generative search · e-noculation · Theory of Preferred Action · TOPA · LeapSpace · Scopus",
       "levels": [
         "Query",
         "Citation",
@@ -3232,7 +3485,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-10-07"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -3355,7 +3608,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.5281/zenodo.23028277",
@@ -3729,7 +3982,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.5281/zenodo.22856034",
@@ -3852,7 +4105,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.5281/zenodo.22707850",
@@ -3939,7 +4192,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.65150/ep-jsshrs/v2e9/2026-04",
@@ -4018,7 +4271,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "arxiv-2608.29063v1",
@@ -4050,7 +4303,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "arxiv-2608.18352v1",
@@ -4081,7 +4334,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "arxiv-2609.05463v1",
@@ -4109,7 +4362,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "arxiv-2608.04831v1",
@@ -4140,7 +4393,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.5281/zenodo.21783755",
@@ -4191,7 +4444,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "arxiv-2607.04282v3",
@@ -4219,7 +4472,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "arxiv-2607.03421v1",
@@ -4256,7 +4509,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.67231/jr22cv71",
@@ -4354,7 +4607,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "pmlr-kakimov26a",
@@ -4414,7 +4667,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "arxiv-2605.14021v2",
@@ -4444,7 +4697,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30",
+      "first_detected": "2026-12-03",
       "domains": [
         "Politics, Government & News",
         "Commerce & Consumer"
@@ -4504,7 +4757,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "arxiv-2604.27790v1",
@@ -4538,7 +4791,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "arxiv-2604.25707v2",
@@ -4566,7 +4819,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "arxiv-2603.29071v1",
@@ -4595,7 +4848,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "arxiv-2603.16138v2",
@@ -4625,7 +4878,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30",
+      "first_detected": "2026-12-03",
       "domains": [
         "Politics, Government & News"
       ]
@@ -4659,7 +4912,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "arxiv-2602.18455v7",
@@ -4686,7 +4939,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "arxiv-2601.22493v2",
@@ -4720,7 +4973,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "arxiv-2602.22221v2",
@@ -4752,7 +5005,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "arxiv-2512.02665v1",
@@ -4781,7 +5034,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "arxiv-2511.12920v4",
@@ -4815,7 +5068,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30",
+      "first_detected": "2026-12-03",
       "domains": [
         "Health & Medicine",
         "Science & Technology"
@@ -4848,7 +5101,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.2196-79961",
@@ -4909,7 +5162,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-11-30"
+      "first_detected": "2026-12-03"
     },
     {
       "id": "doi-10.3145-thinkepi.2025.e19a08",
