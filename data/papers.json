@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-03T03:24:04+08:00",
-  "new_in_latest_scan": 9,
+  "last_updated": "2026-12-04T06:59:34+08:00",
+  "new_in_latest_scan": 4,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
     {
@@ -29,7 +29,66 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24345342",
+      "title": "AI Overviews in Search Engines Under the DSA Risk Management Obligations: A Google Case Study",
+      "authors": [
+        "José Agustín Wilhelmy Lazo"
+      ],
+      "date": "2026-12-02",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Article",
+      "doi": "10.5281/zenodo.24345342",
+      "record": "https://doi.org/10.5281/zenodo.24345342",
+      "pdf": "",
+      "abstract": "Search engines are essential for web navigation, as they are indispensable for locating and retrieving information within it. In this context, Google, the world’s dominant search engine, is a staple in web browsing for internauts all around the globe. Its interface consisting of links conducive to publishers’ content is familiar to most people, as are search sessions comprising accessing publishers’ content, refining queries, and repeating the process until forming an answer. This familiar process, though, has changed following Google’s incorporation to its interface of information summaries elaborated via Generative Artificial Intelligence. Google claims these ‘AI Overviews’ are a search feature that enhance the search experience. But this deserves scrutiny. First, they consist in full answers, affecting users’ direct interaction with publisher content. Second, being an embedded Artificial Intelligence System, Google Search users are now exposed such systems’ risks merely by using their usual search engine. These factors lead to questioning whether this incorporation is safe and in the best interest of end-users and society, which leads to its consideration under the European Union’s Digital Services Act, and particularly to its risk management obligations. These due diligence obligations, comprising risk assessment and mitigation, are applicable to Google in its character of ‘Very Large Online Search Engine’, and constitute a framework under which one can assess AI Overviews’ relation to user safety and protection of fundamental rights. In particular, this work focuses on risks to freedom of access to information, protected as part of freedom of expression under EU law, following a shift on choice architecture to prioritise a direct, synthetic answer over sources’ direct examination by users. This work takes a concrete approach of asking whether Google has been compliant of risk management obligations in incorporating AI Overviews. It is thus a case study, which proceeds identifying Google’s AI Overviews’ key characteristics and risks, then proceeds with a legal-doctrinal interpretation of the risk management framework, and finalises with assessing Google’s compliance with it, considering its publicly released information on the matter. Relevant findings are that AI Overviews, by promoting user behaviour changing from properly searching to obtaining direct answers threaten key underlying values to Google and the web. This is identified as a systemic risk under the DSA, following an interpretation guided by enhancing fundamental rights’ protection, particularly focusing on freedom of access to information as part of freedom of expression. Indeed, by imposing this new architecture, Google is making diverse knowledge less probable, affecting both users’ autonomy to seek information, and society’s interest in a rich exchange of ideas. Finally, it is concluded that Google is in DSA breach, as it has failed to even acknowledge the risks involved in incorporating AI Overviews to search. Failing in the assessment, it also fails to mitigate them. This study intends to contribute to the pressing issue of risks and tensions surrounding growing artificial intelligence embedment in all of the digital environment. This working paper is a part of the \"Outstanding LLM Dissertations 2026\".",
+      "levels": [
+        "Content",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Science & Technology",
+        "Law & Public Policy"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance",
+        "Safety & Risk",
+        "Platform & Interface"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-04"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24753227",
+      "title": "Why Businesses Still Need Web Agencies in the Era of Artificial Intelligence: Search, Websites, Automation and Trust",
+      "authors": [
+        "Algorithm Zero LLC"
+      ],
+      "date": "2026-12-02",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Article",
+      "doi": "10.5281/zenodo.24753227",
+      "record": "https://doi.org/10.5281/zenodo.24753227",
+      "pdf": "",
+      "abstract": "This working paper examines why businesses still need professional web agencies in the era of artificial intelligence. As AI tools speed up copywriting, keyword research, page drafting and basic audits, many small and mid-sized businesses are asking whether agency services are still worth paying for. The paper reviews published guidance from Google Search Central on AI Overviews, AI Mode and people-first content, and applies it to the practical work of building and maintaining small-business websites. It looks at what AI changes in search, what it leaves unchanged, and where AI-only approaches fall short, including commodity content, scaled content risk, technical access and accountability. It proposes a connected model in which the website, search visibility, workflow automation and security and trust work as one system, and it describes how the role of a web agency is shifting from producing assets to owning measurable outcomes. This is a position and review paper. It does not report new experimental data. Author: Algorithm Zero LLC Website: https://algorithmzero.com/ Publication Year: 2026 Document Version: 1.0",
+      "levels": [
+        "Content"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Safety & Risk"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.5281/zenodo.24709448",
@@ -59,7 +118,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.17632/bxghz5c5xh",
@@ -101,7 +160,7 @@
       "type": "Article",
       "doi": "10.5281/zenodo.24712502",
       "record": "https://doi.org/10.5281/zenodo.24712502",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/24712503/files/paper1-seo-geo-divergence.pdf",
       "abstract": "Search visibility is bifurcating into two distinct retrieval regimes: ranked lists of web documents in classical search engine results pages (SERPs) and synthesized answers with selective inline citations in generative AI systems such as ChatGPT, Google AI Overviews, and Perplexity. Although search practitioners routinely carry over link-graph heuristics—particularly domain-level backlink authority and top-ten organic rank—into Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO), recent large-scale empirical studies show that traditional organic prominence is neither sufficient nor consistently predictive of AI citation share. This working paper synthesizes 2026 empirical evidence across AI citation measurement, B2B SaaS brand recall, graph-based internal linking, and longitudinal referral natural experiments to explain why link authority and generative citation diverge structurally. We formalize a dual-visibility measurement model separating parametric brand recall, retrieval admission, and multi-draw citation stability, and demonstrate analytically how ignoring between-occasion variance and cross-vendor metric heterogeneity distorts SEO and GEO evaluations. Finally, we specify a reproducible, dual-track diagnostic framework—supported by standardized, pay-as-you-go cross-engine position telemetry such as Glasser's Rank Tracking API—that allows researchers and growth teams to audit organic rank, AI citation stability, and incremental referral impact without conflating platform growth tailwinds with intervention effects.",
       "levels": [
         "Citation",
@@ -117,7 +176,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.5281/zenodo.24712620",
@@ -130,7 +189,7 @@
       "type": "Article",
       "doi": "10.5281/zenodo.24712620",
       "record": "https://doi.org/10.5281/zenodo.24712620",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/24712621/files/paper2-seo-zero-click-intent.pdf",
       "abstract": "For twenty years, keyword prioritization in Search Engine Optimization (SEO) has relied on monthly search volume multiplied by static rank-based click-through curves. In 2026, this heuristic systematically misallocates editorial and engineering budgets. Generative search summaries—most visibly Google's AI Overviews—absorb informational clicks directly on the search results page, commercial traffic-estimation platforms diverge by an order of magnitude on identical site sections, and newly introduced publisher opt-out controls reveal an acute strategic dilemma: almost no websites choose to withdraw even when search penalties are removed. Synthesizing 2026 empirical evidence on AI Overview opt-out behavior, startup AI-crawler policies, media citation concentration, randomized AI-search field experiments, and non-search demand discovery, this paper develops an Intent-Adjusted Opportunity Model that replaces raw search volume with click-survival probability, commercial intent weighting, and dynamic SERP-structure classification. We further outline a reproducible longitudinal SERP sampling protocol—implementable via geo- and device-parameterized live endpoints such as Glasser's Google Search API—to detect intent drift and zero-click saturation before content resources are committed.",
       "levels": [
         "Citation",
@@ -145,7 +204,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.5281/zenodo.24710835",
@@ -158,7 +217,7 @@
       "type": "Report",
       "doi": "10.5281/zenodo.24710835",
       "record": "https://doi.org/10.5281/zenodo.24710835",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/24710836/files/zenodo_2026-11_note.pdf",
       "abstract": "Monthly measurement of veltrixcode.com, a small agency website. Google Search Console Performance for 1-30 November 2026 (read 1 December 2026) recorded 19 clicks, 28,881 impressions, average CTR 0.1%, and average position 61. An AI citation check on 1 December 2026 (15 fixed prompts on Google AI Overviews, Perplexity, and ChatGPT; 45 checks) found veltrixcode.com cited in 0 of 45 checks, unchanged from November 2026 baseline measurements. The PDF reports the method, measured tables, change since the previous measurement, and limitations. All figures were measured fresh for this record.",
       "levels": [
         "Query",
@@ -174,7 +233,39 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
+    },
+    {
+      "id": "doi-10.69554/ihad7703",
+      "title": "Adapting search engine optimisation and content strategies for artificial intelligence-powered discovery: A practical framework for generative engine optimisation and content readiness",
+      "authors": [
+        "Ali Haris"
+      ],
+      "date": "2026-12-01",
+      "venue": "Journal of digital & social media marketing.",
+      "type": "Article",
+      "doi": "10.69554/ihad7703",
+      "record": "https://doi.org/10.69554/ihad7703",
+      "pdf": "",
+      "abstract": "The digital search ecosystem has undergone a fundamental structural transformation, evolving from the linear retrieval of hyperlinks to the dynamic synthesis of conversational answers via artificial intelligence (AI). As generative AI models like ChatGPT, Perplexity and Google’s AI Overviews become more common in the discovery process, traditional search engine optimisation (SEO) methods are rapidly losing effectiveness. The modern digital world is marked by a ‘great decoupling’, in which the total number of searches is rising while the number of organic clicks is in sharp decline. This paper provides a comprehensive outline and in-depth analysis of generative engine optimisation as the next step in the evolution of traditional SEO. Based on insights from many fields, such as machine-learning architecture, changing consumer behaviours and omni-channel marketing strategy, the analysis outlines the technical, structural and authoritative requirements needed to achieve visibility in an AI-mediated environment. The paper explores the emerging concept of agentic commerce and shows how product discovery has changed from using keywords to asking questions in natural language. The paper offers a comprehensive strategic framework grounded in current industry data, technical rendering requirements and practical case studies. The results show that businesses need to stop optimising for clicks and start optimising for algorithmic selection. This means changing the way they think about modular content design, strict technical entity management and building verifiable digital authority across all channels. This article is also included in The Business & Management Collection which can be accessed at http://hstalks.com/business.",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Politics, Government & News",
+        "Commerce & Consumer",
+        "Education & Academia",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.5281/zenodo.24679250",
@@ -200,7 +291,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.5281/zenodo.24649867",
@@ -227,7 +318,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.6084/m9.figshare.35147890",
@@ -259,7 +350,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.5281/zenodo.24635684",
@@ -345,7 +436,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.48550/arxiv.2611.37645",
@@ -372,7 +463,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.5281/zenodo.24546712",
@@ -428,7 +519,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.5281/zenodo.24514048",
@@ -525,7 +616,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.5281/zenodo.24485664",
@@ -1280,7 +1371,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.5281/zenodo.24191025",
@@ -1612,7 +1703,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.5281/zenodo.23996780",
@@ -2191,7 +2282,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "arxiv-2610.40164v1",
@@ -2223,7 +2314,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.5281/zenodo.23740428",
@@ -3146,7 +3237,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -3485,7 +3576,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -3608,7 +3699,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.5281/zenodo.23028277",
@@ -3982,7 +4073,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.5281/zenodo.22856034",
@@ -4105,7 +4196,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.5281/zenodo.22707850",
@@ -4192,7 +4283,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.65150/ep-jsshrs/v2e9/2026-04",
@@ -4271,7 +4362,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "arxiv-2608.29063v1",
@@ -4303,7 +4394,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "arxiv-2608.18352v1",
@@ -4334,7 +4425,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "arxiv-2609.05463v1",
@@ -4362,7 +4453,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "arxiv-2608.04831v1",
@@ -4393,7 +4484,40 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
+    },
+    {
+      "id": "doi-10.5281/zenodo.21842410",
+      "title": "The Person Entity Confidence Gap: A Knowledge Panel Taxonomy Across 1,005 US Personal Injury Attorneys and Law Firms in the AI Search Era",
+      "authors": [
+        "Bahzad Hussain"
+      ],
+      "date": "2026-08-05",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Article",
+      "doi": "10.5281/zenodo.21842410",
+      "record": "https://doi.org/10.5281/zenodo.21842410",
+      "pdf": "https://zenodo.org/records/21842411/files/Person%20Entity%20Confidence%20Gap%20-%201005%20Personal%20Injury%20Attorneys%20and%20Firms%20Study%20by%20Behzad%20Hussain.pdf",
+      "abstract": "The transition from ranking-based search to entity-based retrieval has changed what \"visibility\" means for a personal injury law firm on Google. A firm can rank on Page 1 for its target keywords while its managing partner remains absent from Google's Knowledge Graph as a first-class person entity. This paper audits the state of Person Entity recognition across the top-ranking US personal injury legal vertical and quantifies the business consequences. Using a sample of 1,005 top-ranking firms across 51 US markets, we identify the managing partner of each firm via LLM-assisted disambiguation of Google SERP results, audit whether a Knowledge Panel surfaces at the partner-name query, classify each panel into a Person Entity Panel, a Local Business Panel, or a minimal-attribute panel, and enrich each result with external corpus signals (Wikipedia article presence and size, Google Books authorship, national-publisher news coverage) plus each firm's schema-completeness score. We further merge in third-party monthly organic-traffic estimates for the same 1,005 firms and test whether Knowledge Panel class predicts firm-site traffic under rank-controlled and multivariable-regression conditions. Only 3.5% (35 of 1,005) of the firms surface a Person Entity Panel with biographical attributes; 16.4% (165) surface a Local Business Panel keyed to the partner's name; the remaining 80% surface no panel. Among the 35 Person Entity Panel holders, 67.6% anchor on a Wikipedia article as the canonical description source and 59.5% show top-10 news hits from a major national publisher, versus 32.7% for a matched no-panel control. Schema markup adoption does not meaningfully predict Person Entity Panel presence; the strongest on-page schema signal is Person nested inside Organization at 1.54x lift. Ten of the most schema-complete firms in the sample deploy the full entity-signal schema stack and still have no Person Entity Panel, only one of them has a Wikipedia article for the managing partner, and even that one has no panel. Person Entity Panel presence is associated with a 2.95x organic-traffic multiplier under rank and schema controls (Mann-Whitney p = 0.0003), while Local Business Panels are associated with a 32% organic-traffic deficit versus no-panel firms at the same rank tier (Mann-Whitney p = 0.0023), the zero-click cannibalization effect made visible for the legal vertical. We locate these findings inside Google's own patent record on Knowledge Panel triggering and corroboration, formalize a Brand Context Optimization maturity model that maps observed corpus-signal patterns onto expected AI Visibility outcomes, and offer a prioritized recommendation set for firms targeting Person Entity Confidence and AI Visibility across Google AI Overviews, ChatGPT, Perplexity, Gemini, and Claude research surfaces.",
+      "levels": [
+        "Query",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Politics, Government & News",
+        "Commerce & Consumer",
+        "Law & Public Policy"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Citation & Provenance",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.5281/zenodo.21783755",
@@ -4444,7 +4568,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "arxiv-2607.04282v3",
@@ -4472,7 +4596,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "arxiv-2607.03421v1",
@@ -4509,7 +4633,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.67231/jr22cv71",
@@ -4607,7 +4731,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "pmlr-kakimov26a",
@@ -4667,7 +4791,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "arxiv-2605.14021v2",
@@ -4697,7 +4821,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03",
+      "first_detected": "2026-12-04",
       "domains": [
         "Politics, Government & News",
         "Commerce & Consumer"
@@ -4757,7 +4881,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "arxiv-2604.27790v1",
@@ -4791,7 +4915,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "arxiv-2604.25707v2",
@@ -4819,7 +4943,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "arxiv-2603.29071v1",
@@ -4848,7 +4972,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "arxiv-2603.16138v2",
@@ -4878,7 +5002,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03",
+      "first_detected": "2026-12-04",
       "domains": [
         "Politics, Government & News"
       ]
@@ -4912,7 +5036,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "arxiv-2602.18455v7",
@@ -4939,7 +5063,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "arxiv-2601.22493v2",
@@ -4973,7 +5097,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "arxiv-2602.22221v2",
@@ -5005,7 +5129,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "arxiv-2512.02665v1",
@@ -5034,7 +5158,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "arxiv-2511.12920v4",
@@ -5068,7 +5192,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03",
+      "first_detected": "2026-12-04",
       "domains": [
         "Health & Medicine",
         "Science & Technology"
@@ -5101,7 +5225,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.2196-79961",
@@ -5162,7 +5286,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-03"
+      "first_detected": "2026-12-04"
     },
     {
       "id": "doi-10.3145-thinkepi.2025.e19a08",
