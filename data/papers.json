@@ -1,8 +1,35 @@
 {
-  "last_updated": "2026-12-04T06:59:34+08:00",
-  "new_in_latest_scan": 4,
+  "last_updated": "2026-12-04T20:14:36+08:00",
+  "new_in_latest_scan": 2,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "openalex-W7242542416",
+      "title": "How soon AI crawlers fetch new pages: a paired comparison with Googlebot",
+      "authors": [
+        "Jens E. d’Hondt",
+        "Joe Walsh"
+      ],
+      "date": "2026-12-03",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "doi": "",
+      "record": "https://openalex.org/W7242542416",
+      "pdf": "https://arxiv.org/pdf/2612.05157",
+      "abstract": "A new page on a website, such as a product or an article, can enter an AI system's own index or training corpus only after the system's crawler has fetched it. How AI crawlers find and choose pages is undocumented, and the only published measurement of how soon they fetch new pages covers a single website. In this work, we measure whether and when eight AI crawlers and two search crawlers fetch a site's new pages, using a Kaplan-Meier analysis of the time to first fetch, paired with smartphone Googlebot on the same pages, on 2,677 Prerender customer accounts from February 2025 to September 2026. Within 30 days, the AI search crawlers reach 28 to 47% of the new pages on the median site and the training crawlers 31 to 65%, against 80 to 97% for Googlebot on the same pages, and the user-triggered fetcher ChatGPT-User reaches 22%. Most of what a crawler reaches, it reaches on the first day; by day 180 it adds 12 to 17 points, but the gap to Googlebot remains. The gap is not specific to new pages: each crawler reaches a site's established pages about as often as its new ones, it favors the pages Googlebot fetches most, and its reach does not grow on the same sites over 20 months. A bootstrap and a sign test over accounts find every gap significant. We conclude that AI crawlers fetch a smaller share of each site, chosen by importance, rather than reaching new pages late. Therefore, a page that is not among a site's most-fetched pages may stay out of an AI system's own index for months, while Google has it within days.",
+      "levels": [
+        "Query"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-04"
+    },
     {
       "id": "doi-10.1108/ajim-06-2026-0601",
       "title": "AI overviews in search: information visibility and generative results in news queries in Spain",
@@ -42,7 +69,7 @@
       "type": "Article",
       "doi": "10.5281/zenodo.24345342",
       "record": "https://doi.org/10.5281/zenodo.24345342",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/24345343/files/2026_07_AI%20Overviews%20in%20Search%20Engines.pdf",
       "abstract": "Search engines are essential for web navigation, as they are indispensable for locating and retrieving information within it. In this context, Google, the world’s dominant search engine, is a staple in web browsing for internauts all around the globe. Its interface consisting of links conducive to publishers’ content is familiar to most people, as are search sessions comprising accessing publishers’ content, refining queries, and repeating the process until forming an answer. This familiar process, though, has changed following Google’s incorporation to its interface of information summaries elaborated via Generative Artificial Intelligence. Google claims these ‘AI Overviews’ are a search feature that enhance the search experience. But this deserves scrutiny. First, they consist in full answers, affecting users’ direct interaction with publisher content. Second, being an embedded Artificial Intelligence System, Google Search users are now exposed such systems’ risks merely by using their usual search engine. These factors lead to questioning whether this incorporation is safe and in the best interest of end-users and society, which leads to its consideration under the European Union’s Digital Services Act, and particularly to its risk management obligations. These due diligence obligations, comprising risk assessment and mitigation, are applicable to Google in its character of ‘Very Large Online Search Engine’, and constitute a framework under which one can assess AI Overviews’ relation to user safety and protection of fundamental rights. In particular, this work focuses on risks to freedom of access to information, protected as part of freedom of expression under EU law, following a shift on choice architecture to prioritise a direct, synthetic answer over sources’ direct examination by users. This work takes a concrete approach of asking whether Google has been compliant of risk management obligations in incorporating AI Overviews. It is thus a case study, which proceeds identifying Google’s AI Overviews’ key characteristics and risks, then proceeds with a legal-doctrinal interpretation of the risk management framework, and finalises with assessing Google’s compliance with it, considering its publicly released information on the matter. Relevant findings are that AI Overviews, by promoting user behaviour changing from properly searching to obtaining direct answers threaten key underlying values to Google and the web. This is identified as a systemic risk under the DSA, following an interpretation guided by enhancing fundamental rights’ protection, particularly focusing on freedom of access to information as part of freedom of expression. Indeed, by imposing this new architecture, Google is making diverse knowledge less probable, affecting both users’ autonomy to seek information, and society’s interest in a rich exchange of ideas. Finally, it is concluded that Google is in DSA breach, as it has failed to even acknowledge the risks involved in incorporating AI Overviews to search. Failing in the assessment, it also fails to mitigate them. This study intends to contribute to the pressing issue of risks and tensions surrounding growing artificial intelligence embedment in all of the digital environment. This working paper is a part of the \"Outstanding LLM Dissertations 2026\".",
       "levels": [
         "Content",
@@ -73,7 +100,7 @@
       "type": "Article",
       "doi": "10.5281/zenodo.24753227",
       "record": "https://doi.org/10.5281/zenodo.24753227",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/24753228/files/why_businesses_still_need_web_agencies_ai_era_algorithm_zero.pdf",
       "abstract": "This working paper examines why businesses still need professional web agencies in the era of artificial intelligence. As AI tools speed up copywriting, keyword research, page drafting and basic audits, many small and mid-sized businesses are asking whether agency services are still worth paying for. The paper reviews published guidance from Google Search Central on AI Overviews, AI Mode and people-first content, and applies it to the practical work of building and maintaining small-business websites. It looks at what AI changes in search, what it leaves unchanged, and where AI-only approaches fall short, including commodity content, scaled content risk, technical access and accountability. It proposes a connected model in which the website, search visibility, workflow automation and security and trust work as one system, and it describes how the role of a web agency is shifting from producing assets to owning measurable outcomes. This is a position and review paper. It does not report new experimental data. Author: Algorithm Zero LLC Website: https://algorithmzero.com/ Publication Year: 2026 Document Version: 1.0",
       "levels": [
         "Content"
@@ -263,6 +290,33 @@
         "SEO & Publishers",
         "User Behavior",
         "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-04"
+    },
+    {
+      "id": "doi-10.48550/arxiv.2612.02670",
+      "title": "Refetch times of AI crawlers: a paired comparison with Googlebot",
+      "authors": [
+        "Jens E. d’Hondt",
+        "Joe Walsh"
+      ],
+      "date": "2026-12-01",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "doi": "10.48550/arxiv.2612.02670",
+      "record": "https://doi.org/10.48550/arxiv.2612.02670",
+      "pdf": "https://arxiv.org/pdf/2612.02670",
+      "abstract": "AI answer engines learn about the web through three types of crawlers: training crawlers collect pages for future models, search crawlers keep the engine's index up-to-date, and user fetchers retrieve a page when a user's prompt triggers it. When a publisher changes a page, an answer engine can show the change only after one of these crawlers fetches the page again. Previous works have analyzed request counts and distinct pages, but none have measured how long a crawler takes to refetch a page. In this work, we measure the refetch time of ten crawlers (including eight AI crawlers) on Prerender customer sites using a Kaplan-Meier survival analysis, and compare it with Googlebot on the same domains in the same months. Googlebot fetched half of its pages again within 13 days on a typical customer's site. AI search crawlers are slower: OpenAI's took 28 days and Perplexity's more than 90. Training crawlers differ by operator, from 6 days for Meta's to 46 for Anthropic's and 66 for OpenAI's. User fetchers come back as often as users ask: OpenAI's took 10 days. A bootstrap and a sign test over customer accounts find these gaps significant, and they survive our robustness checks. We conclude that a change to a page can take weeks longer to reach AI search indexes than to reach Google's, and one and a half to two months to reach OpenAI's and Anthropic's training crawlers, which matters to every publisher whose prices, stock or facts change.",
+      "levels": [
+        "Query",
+        "Citation"
+      ],
+      "domains": [
+        "Finance & Economics"
+      ],
+      "topics": [
+        "SEO & Publishers"
       ],
       "source": "OpenAlex",
       "first_detected": "2026-12-04"
