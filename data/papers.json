@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-04T20:14:36+08:00",
-  "new_in_latest_scan": 2,
+  "last_updated": "2026-12-05T13:25:38+08:00",
+  "new_in_latest_scan": 0,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
     {
@@ -28,7 +28,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.1108/ajim-06-2026-0601",
@@ -87,7 +87,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.5281/zenodo.24753227",
@@ -115,7 +115,7 @@
         "Safety & Risk"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.5281/zenodo.24709448",
@@ -145,7 +145,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.17632/bxghz5c5xh",
@@ -203,7 +203,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.5281/zenodo.24712620",
@@ -231,7 +231,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.5281/zenodo.24710835",
@@ -260,7 +260,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.69554/ihad7703",
@@ -292,7 +292,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.48550/arxiv.2612.02670",
@@ -319,7 +319,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.5281/zenodo.24679250",
@@ -345,7 +345,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.5281/zenodo.24649867",
@@ -372,7 +372,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.6084/m9.figshare.35147890",
@@ -490,7 +490,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.48550/arxiv.2611.37645",
@@ -517,7 +517,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.5281/zenodo.24546712",
@@ -573,7 +573,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.5281/zenodo.24514048",
@@ -1425,7 +1425,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.5281/zenodo.24191025",
@@ -1757,7 +1757,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.5281/zenodo.23996780",
@@ -2336,7 +2336,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "arxiv-2610.40164v1",
@@ -2368,7 +2368,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.5281/zenodo.23740428",
@@ -3291,7 +3291,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -3630,7 +3630,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -3753,7 +3753,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.5281/zenodo.23028277",
@@ -4127,7 +4127,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.5281/zenodo.22856034",
@@ -4250,7 +4250,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.5281/zenodo.22707850",
@@ -4337,7 +4337,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.65150/ep-jsshrs/v2e9/2026-04",
@@ -4416,7 +4416,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "arxiv-2608.29063v1",
@@ -4448,7 +4448,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "arxiv-2608.18352v1",
@@ -4479,7 +4479,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "arxiv-2609.05463v1",
@@ -4507,7 +4507,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "arxiv-2608.04831v1",
@@ -4538,7 +4538,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.5281/zenodo.21842410",
@@ -4571,7 +4571,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.5281/zenodo.21783755",
@@ -4650,7 +4650,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "arxiv-2607.03421v1",
@@ -4687,7 +4687,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.67231/jr22cv71",
@@ -4785,7 +4785,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "pmlr-kakimov26a",
@@ -4845,7 +4845,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "arxiv-2605.14021v2",
@@ -4875,7 +4875,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04",
+      "first_detected": "2026-12-05",
       "domains": [
         "Politics, Government & News",
         "Commerce & Consumer"
@@ -4935,7 +4935,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "arxiv-2604.27790v1",
@@ -4969,7 +4969,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "arxiv-2604.25707v2",
@@ -4997,7 +4997,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "arxiv-2603.29071v1",
@@ -5026,7 +5026,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "arxiv-2603.16138v2",
@@ -5056,7 +5056,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04",
+      "first_detected": "2026-12-05",
       "domains": [
         "Politics, Government & News"
       ]
@@ -5090,7 +5090,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "arxiv-2602.18455v7",
@@ -5117,7 +5117,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "arxiv-2601.22493v2",
@@ -5151,7 +5151,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "arxiv-2602.22221v2",
@@ -5183,7 +5183,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "arxiv-2512.02665v1",
@@ -5212,7 +5212,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "arxiv-2511.12920v4",
@@ -5246,7 +5246,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04",
+      "first_detected": "2026-12-05",
       "domains": [
         "Health & Medicine",
         "Science & Technology"
@@ -5279,7 +5279,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.2196-79961",
@@ -5340,7 +5340,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-04"
+      "first_detected": "2026-12-05"
     },
     {
       "id": "doi-10.3145-thinkepi.2025.e19a08",
