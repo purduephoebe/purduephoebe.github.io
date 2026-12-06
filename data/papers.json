@@ -1,10 +1,37 @@
 {
-  "last_updated": "2026-12-05T13:25:38+08:00",
-  "new_in_latest_scan": 0,
+  "last_updated": "2026-12-06T13:00:42+08:00",
+  "new_in_latest_scan": 2,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
     {
-      "id": "openalex-W7242542416",
+      "id": "doi-10.6084/m9.figshare.35223670",
+      "title": "Swedish AI Search Behavior Snapshot (Q4 2026)",
+      "authors": [
+        "Spanar.se"
+      ],
+      "date": "2026-12-04",
+      "venue": "Figshare",
+      "type": "Dataset",
+      "doi": "10.6084/m9.figshare.35223670",
+      "record": "https://doi.org/10.6084/m9.figshare.35223670",
+      "pdf": "",
+      "abstract": "Aggregate empirical dataset comparing web-search usage, citation counts, .se/.nu top-level domain shares, non-recommendation rates, and source-type distributions across four AI search engines (ChatGPT, Google AI Mode, Google AI Overviews, and Gemini) answering Swedish-language commercial queries in Sweden between 2026-12-02 and 2026-12-04. The snapshot summarizes 16,739 valid queries (16,648 answered responses and 85,185 cleaned domain citations) across four broad Swedish commercial sectors. All metrics are strictly aggregated; no raw model responses, individual prompts, company names, personal data, or specific URLs are included. Files included: - engine_sector_daily.csv (48 rows): daily metrics per AI engine and sector (3 days x 4 engines x 4 sectors). - engine_source_types.csv (44 rows): 3-day citation counts and percentage shares across 11 source categories per AI engine. - METHODOLOGY.md: collection setup, cleaning rules, metric definitions, and known limitations. - README.md, CITATION.cff, and LICENSE (CC BY 4.0). Svensk sammanfattning: Aggregerat empiriskt mätunderlag över webbsök, citeringar, .se/.nu-andel och källtypsfördelning hos fyra AI-tjänster vid svenskspråkiga frågor i Sverige (2–4 dec 2026). Utgivare: Spanar.se (Klara Färdiga Holding AB). Archival DOI: 10.5281/zenodo.24836619.",
+      "levels": [
+        "Query",
+        "Citation"
+      ],
+      "domains": [
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "Citation & Provenance",
+        "Safety & Risk"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-06"
+    },
+    {
+      "id": "doi-10.48550/arxiv.2612.05157",
       "title": "How soon AI crawlers fetch new pages: a paired comparison with Googlebot",
       "authors": [
         "Jens E. d’Hondt",
@@ -13,8 +40,8 @@
       "date": "2026-12-03",
       "venue": "arXiv",
       "type": "Preprint",
-      "doi": "",
-      "record": "https://openalex.org/W7242542416",
+      "doi": "10.48550/arxiv.2612.05157",
+      "record": "https://doi.org/10.48550/arxiv.2612.05157",
       "pdf": "https://arxiv.org/pdf/2612.05157",
       "abstract": "A new page on a website, such as a product or an article, can enter an AI system's own index or training corpus only after the system's crawler has fetched it. How AI crawlers find and choose pages is undocumented, and the only published measurement of how soon they fetch new pages covers a single website. In this work, we measure whether and when eight AI crawlers and two search crawlers fetch a site's new pages, using a Kaplan-Meier analysis of the time to first fetch, paired with smartphone Googlebot on the same pages, on 2,677 Prerender customer accounts from February 2025 to September 2026. Within 30 days, the AI search crawlers reach 28 to 47% of the new pages on the median site and the training crawlers 31 to 65%, against 80 to 97% for Googlebot on the same pages, and the user-triggered fetcher ChatGPT-User reaches 22%. Most of what a crawler reaches, it reaches on the first day; by day 180 it adds 12 to 17 points, but the gap to Googlebot remains. The gap is not specific to new pages: each crawler reaches a site's established pages about as often as its new ones, it favors the pages Googlebot fetches most, and its reach does not grow on the same sites over 20 months. A bootstrap and a sign test over accounts find every gap significant. We conclude that AI crawlers fetch a smaller share of each site, chosen by importance, rather than reaching new pages late. Therefore, a page that is not among a site's most-fetched pages may stay out of an AI system's own index for months, while Google has it within days.",
       "levels": [
@@ -28,7 +55,39 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24787645",
+      "title": "De la posición a la cita: visibilidad de marca en motores de respuesta generativos y los límites de la optimización para motores generativos (2023–2026) / From position to citation: brand visibility in generative answer engines and the limits of generative engine optimization (2023–2026)",
+      "authors": [
+        "Santiago Pineda Botero"
+      ],
+      "date": "2026-12-03",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Article",
+      "doi": "10.5281/zenodo.24787645",
+      "record": "https://doi.org/10.5281/zenodo.24787645",
+      "pdf": "https://zenodo.org/records/24787646/files/06-busqueda-generativa-aeo-geo-es.pdf",
+      "abstract": "Entre 2024 y 2026 los motores de búsqueda y los asistentes conversacionales con navegación desplazaron la unidad de exposición de una marca desde la posición en una lista de enlaces hacia la inclusión, la cita o la mención dentro de una respuesta sintetizada. Este working paper sostiene una tesis asimétrica: el efecto sobre el clic está bien medido y la eficacia de las tácticas de optimización no. La evidencia del primer término es convergente y procede de diseños independientes: un panel del Pew Research Center sobre 900 adultos estadounidenses y 68 879 búsquedas registra clic en un resultado tradicional en el 8 % de las visitas cuando aparece un resumen generado frente al 15 % cuando no aparece, y clic en una de las citas del propio resumen en apenas el 1 % de las visitas [3]; un cuasi-experimento de diferencias en diferencias sobre 52 262 artículos de la Wikipedia en inglés estima una caída aproximada del 15 % en visitas diarias atribuible a la exposición a resúmenes generados [4]; y dos informes de herramientas con acceso a datos de Search Console sitúan la caída del click-through rate de la primera posición en el 34,5 % (abril de 2025) y el 58 % (diciembre de 2025) sobre 300 000 palabras clave [6], con un tercero que reporta una caída del 61 % del CTR orgánico en consultas con resumen generado [8]. La evidencia del segundo término es mucho más débil: el trabajo fundacional de generative engine optimization (GEO) reporta aumentos de visibilidad de hasta el 40 % [1], pero una revisión crítica de 45 estudios publicados entre noviembre de 2023 y julio de 2026 muestra que esas ganancias son condicionales a que el documento ya haya sido recuperado y que casi nunca se traducen en efectos duraderos sobre clics o conversiones [2]. Proponemos un marco que descompone la visibilidad generativa en siete etapas —rastreo, recuperación, reordenación contextual, citación, prominencia, absorción factual y comportamiento del usuario— y mostramos que la medición pública disponible solo alcanza a la última, que las tácticas comerciales se venden sobre la cuarta y que las etapas segunda, tercera y sexta son inobservables desde fuera del motor. Definimos absorción factual como la captura del valor informativo de una fuente sin contraprestación observable para ella, y argumentamos que es la variable económicamente decisiva y la peor medida. Los dos hallazgos que sobreviven al escrutinio son el desacople entre ranking y citación —el 44 % de las citas de los resúmenes generados procede de URLs situadas más allá del top 20 orgánico [9]— y, con mucha menor confianza, la concentración de las fuentes citadas en un puñado de dominios agregadores [11], [12]. Concluimos que los contratos de licencia entre laboratorios y editores, documentados desde diciembre de 2023 [19]–[25], y la vía regulatoria abierta en la Unión Europea [26], [27] son alternativas a la optimización con propiedades de medición mejores que las de cualquier táctica GEO. No aportamos experimento propio ni afirmamos magnitudes de pérdida de tráfico generalizables fuera de las poblaciones medidas. Palabras clave: búsqueda generativa, motores de respuesta, AI Overviews, GEO, AEO, generación aumentada por recuperación, atribución y citación, zero-click, absorción factual, economía de editores. English abstract: Between 2024 and 2026, search engines and browsing-enabled conversational assistants shifted the unit of brand exposure from a position in a list of links to inclusion, citation or mention inside a synthesized answer. This working paper defends an asymmetric thesis: the effect on clicks is well measured, while the effectiveness of optimization tactics is not. Evidence for the first term converges across independent designs: a Pew Research Center panel of 900 U.S. adults and 68,879 searches records a click on a traditional result in 8% of visits when an AI summary is present versus 15% when it is absent, and a click on one of the summary's own citations in just 1% of visits [3]; a difference-in-differences quasi-experiment over 52,262 English Wikipedia articles estimates roughly a 15% drop in daily visits attributable to AI-summary exposure [4]; and two tool reports built on Search Console data place the click-through-rate decline for the top organic position at 34.5% (April 2025) and 58% (December 2025) across 300,000 keywords [6], with a third reporting a 61% decline in organic CTR for queries showing a generated summary [8]. Evidence for the second term is far weaker: the foundational generative engine optimization (GEO) work reports visibility gains of up to 40% [1], yet a critical survey of 45 studies published between November 2023 and July 2026 shows those gains are conditional on the document having already been retrieved and almost never translate into durable effects on clicks or conversions [2]. We propose a framework decomposing generative visibility into seven stages — crawling, retrieval, contextual re-ranking, citation, prominence, factual absorption and user behavior — and show that available public measurement reaches only the last, that commercial tactics are sold on the fourth, and that the second, third and sixth are unobservable from outside the engine. We define factual absorption as the capture of a source's informational value without observable consideration accruing to it, and argue it is the economically decisive and worst-measured variable. Two findings survive scrutiny: the decoupling of ranking from citation — 44% of AI-summary citations come from URLs beyond the organic top 20 [9] — and, with much lower confidence, the concentration of cited sources in a handful of aggregator domains [11], [12]. We conclude that licensing contracts between labs and publishers, documented since December 2023 [19]–[25], and the European regulatory route [26], [27] are alternatives to optimization with better measurement properties than any GEO tactic. We contribute no original experiment and make no claim about traffic-loss magnitudes generalizable beyond the measured populations. Keywords: generative search, answer engines, AI Overviews, GEO, AEO, retrieval-augmented generation, attribution and citation, zero-click, factual absorption, publisher economics. Working paper de la serie WHITE-PAPERS (wp-2026-005, v0.9). Incluye versión en español e inglés. No revisado por pares. Uso de herramientas de IA declarado en el manuscrito; sin conflictos de interés ni financiación.",
+      "levels": [
+        "Content",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Commerce & Consumer",
+        "Law & Public Policy"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Citation & Provenance",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.1108/ajim-06-2026-0601",
@@ -87,7 +146,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.5281/zenodo.24753227",
@@ -115,7 +174,7 @@
         "Safety & Risk"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.5281/zenodo.24709448",
@@ -145,7 +204,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.17632/bxghz5c5xh",
@@ -203,7 +262,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.5281/zenodo.24712620",
@@ -231,7 +290,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.5281/zenodo.24710835",
@@ -260,7 +319,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.69554/ihad7703",
@@ -292,7 +351,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.48550/arxiv.2612.02670",
@@ -319,7 +378,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.5281/zenodo.24679250",
@@ -493,7 +552,7 @@
       "first_detected": "2026-12-05"
     },
     {
-      "id": "doi-10.48550/arxiv.2611.37645",
+      "id": "arxiv-2611.37645v1",
       "title": "Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out",
       "authors": [
         "Meng Liu"
@@ -502,8 +561,8 @@
       "venue": "arXiv",
       "type": "Preprint",
       "doi": "10.48550/arxiv.2611.37645",
-      "record": "https://doi.org/10.48550/arxiv.2611.37645",
-      "pdf": "https://arxiv.org/pdf/2611.37645",
+      "record": "http://arxiv.org/abs/2611.37645v1",
+      "pdf": "https://arxiv.org/pdf/2611.37645v1",
       "abstract": "Until 2026, a website could keep its content out of Google's AI Overviews only by giving up search traffic. Publishers and regulators called this a tie. After a UK competition order, Google added a setting, open to every site by August 31, 2026, that removes a site from AI Overviews with no penalty in ordinary search. We provide some of the earliest evidence on whether websites opted out in the first eleven weeks. Combining two data sets on Google search results pages and the AI Overviews on them, we report three pieces of evidence that very few sites did. First, at the end of the first week, more than 99.5 percent of sites, including those that block AI crawlers, were still being cited in Google AI Overview. Second, by mid-November the share of sites that go uncited in AI Overviews had not risen, across website types and sizes. Third, a difference-in-differences design compares sites that block AI crawlers, which have more reason to use the opt-out, with sites that block none, and finds that the blockers' citation rate did not fall relative to the comparison group after the change. Overall, removing the search penalty led to almost no detectable withdrawal from AI Overviews in the short run. These findings suggest that leaving AI Overviews is costly for most individual websites, and that the tie did not bind most of them to begin with.",
       "levels": [
         "Citation",
@@ -516,8 +575,8 @@
         "SEO & Publishers",
         "Citation & Provenance"
       ],
-      "source": "OpenAlex",
-      "first_detected": "2026-12-05"
+      "source": "arXiv",
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.5281/zenodo.24546712",
@@ -573,7 +632,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.5281/zenodo.24514048",
@@ -1425,7 +1484,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.5281/zenodo.24191025",
@@ -1757,7 +1816,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.5281/zenodo.23996780",
@@ -2336,7 +2395,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "arxiv-2610.40164v1",
@@ -2368,7 +2427,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.5281/zenodo.23740428",
@@ -3291,7 +3350,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -3630,7 +3689,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -3753,7 +3812,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.5281/zenodo.23028277",
@@ -4127,7 +4186,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.5281/zenodo.22856034",
@@ -4250,7 +4309,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.5281/zenodo.22707850",
@@ -4337,7 +4396,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.65150/ep-jsshrs/v2e9/2026-04",
@@ -4416,7 +4475,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "arxiv-2608.29063v1",
@@ -4448,7 +4507,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "arxiv-2608.18352v1",
@@ -4479,7 +4538,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "arxiv-2609.05463v1",
@@ -4507,7 +4566,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "arxiv-2608.04831v1",
@@ -4538,7 +4597,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.5281/zenodo.21842410",
@@ -4571,7 +4630,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.5281/zenodo.21783755",
@@ -4650,7 +4709,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "arxiv-2607.03421v1",
@@ -4687,7 +4746,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.67231/jr22cv71",
@@ -4785,7 +4844,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "pmlr-kakimov26a",
@@ -4845,7 +4904,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "arxiv-2605.14021v2",
@@ -4875,7 +4934,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05",
+      "first_detected": "2026-12-06",
       "domains": [
         "Politics, Government & News",
         "Commerce & Consumer"
@@ -4935,7 +4994,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "arxiv-2604.27790v1",
@@ -4969,7 +5028,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "arxiv-2604.25707v2",
@@ -4997,7 +5056,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "arxiv-2603.29071v1",
@@ -5026,7 +5085,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "arxiv-2603.16138v2",
@@ -5056,7 +5115,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05",
+      "first_detected": "2026-12-06",
       "domains": [
         "Politics, Government & News"
       ]
@@ -5090,7 +5149,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "arxiv-2602.18455v7",
@@ -5117,7 +5176,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "arxiv-2601.22493v2",
@@ -5151,7 +5210,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "arxiv-2602.22221v2",
@@ -5183,7 +5242,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "arxiv-2512.02665v1",
@@ -5212,7 +5271,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "arxiv-2511.12920v4",
@@ -5246,7 +5305,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05",
+      "first_detected": "2026-12-06",
       "domains": [
         "Health & Medicine",
         "Science & Technology"
@@ -5279,7 +5338,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.2196-79961",
@@ -5340,7 +5399,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-05"
+      "first_detected": "2026-12-06"
     },
     {
       "id": "doi-10.3145-thinkepi.2025.e19a08",
