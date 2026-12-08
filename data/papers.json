@@ -1,8 +1,36 @@
 {
-  "last_updated": "2026-12-07T13:26:37+08:00",
+  "last_updated": "2026-12-08T17:10:41+08:00",
   "new_in_latest_scan": 1,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.5281/zenodo.24910593",
+      "title": "Century-Scale Economic and Human Impact Assessment of H Heuristics Research",
+      "authors": [
+        "Hunter Hughes"
+      ],
+      "date": "2026-12-06",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.24910593",
+      "record": "https://doi.org/10.5281/zenodo.24910593",
+      "pdf": "",
+      "abstract": "This report presents an empirically anchored evaluation of the century-scale economic and human welfare impact attributable to H Heuristics' open-access research catalog through 2100 and over the extended 100-year horizon to 2126. In December 2026, two empirical milestones shifted impact modeling from theoretical working-paper citation lags to verified telemetry: Google Search Console rolled out direct click and click-through-rate reporting inside its Generative AI performance report, and live Google Search verification confirmed that Google AI Overviews are synthesizing and citing H Heuristics' coined economic disciplines—including Cooling Access Economics—as primary definitional references. Across H Heuristics' four core research portals (researchreports, digitalreports, polycrisisresilience, and globaloutlook), verified 90-day Search Console telemetry (September 8–December 6, 2026) records 679 Generative AI impressions and 24 direct clicks out of ~5,605 organic web impressions and ~90 clicks—meaning Generative AI already accounts for 12.1% of impressions and 26.7% of all organic clicks at a 3.5% blended AI CTR (more than double the 1.58% late-2026 industry benchmark for original research pages), largely within a 35-to-40-day November–December inflection window. Integrating these parameters into H Heuristics' three-layer counterfactual framework—enforcing a strict firewall between Layer A macro stakes and Layer B directly accredited diffusion (0.02%–0.15% marginal share), a 0.2%–0.5% AI funnel conversion factor, and a 45% cross-subfield overlap deduction (~4.5 effective engines)—this ten-section monograph quantifies AI-adjusted economic value ($420M–$510M PV base through 2100; $500M–$1.15B through 2126), institutional call-option value ($25M–$350M+ PV), human welfare dividends, parameter sensitivity stress tests, and a 2027–2030 HTML-hub publishing roadmap.",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics"
+      ],
+      "topics": [
+        "User Behavior",
+        "Citation & Provenance",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-08"
+    },
     {
       "id": "doi-10.6084/m9.figshare.35223670",
       "title": "Swedish AI Search Behavior Snapshot (Q4 2026)",
@@ -58,7 +86,7 @@
         "Safety & Risk"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-08"
     },
     {
       "id": "doi-10.48550/arxiv.2612.05157",
@@ -85,7 +113,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-08"
     },
     {
       "id": "doi-10.5281/zenodo.24787645",
@@ -117,7 +145,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-08"
     },
     {
       "id": "doi-10.1108/ajim-06-2026-0601",
@@ -176,7 +204,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-08"
     },
     {
       "id": "doi-10.5281/zenodo.24753227",
@@ -204,7 +232,7 @@
         "Safety & Risk"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-08"
     },
     {
       "id": "doi-10.5281/zenodo.24709448",
@@ -234,7 +262,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-08"
     },
     {
       "id": "doi-10.17632/bxghz5c5xh",
@@ -292,7 +320,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-08"
     },
     {
       "id": "doi-10.5281/zenodo.24712620",
@@ -320,7 +348,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-08"
     },
     {
       "id": "doi-10.5281/zenodo.24710835",
@@ -349,7 +377,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-08"
     },
     {
       "id": "doi-10.69554/ihad7703",
@@ -408,7 +436,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-08"
     },
     {
       "id": "doi-10.5281/zenodo.24679250",
@@ -3380,7 +3408,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-08"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -3719,7 +3747,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-08"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -4660,7 +4688,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-08"
     },
     {
       "id": "doi-10.5281/zenodo.21783755",
