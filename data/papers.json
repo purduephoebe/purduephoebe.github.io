@@ -1,8 +1,152 @@
 {
-  "last_updated": "2026-12-08T17:10:41+08:00",
-  "new_in_latest_scan": 1,
+  "last_updated": "2026-12-09T16:46:19+08:00",
+  "new_in_latest_scan": 7,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.5281/zenodo.24952114",
+      "title": "Found or Forgotten: How SEO and AEO Decide Whether Customers Can Find Your Business",
+      "authors": [
+        "Dead Monkey Design Studio"
+      ],
+      "date": "2026-12-07",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Article",
+      "doi": "10.5281/zenodo.24952114",
+      "record": "https://doi.org/10.5281/zenodo.24952114",
+      "pdf": "",
+      "abstract": "By Dead Monkey Design Studio, Springfield, Missouri Your next customer is not flipping through a phone book, and they are probably not scrolling to page two of Google either. More and more often they type (or say) a question, get one tidy answer, and act on it. If your business is in that answer, you get the call. If it is not, you never even know you lost. That is the difference between being found and being forgotten, and it comes down to two things: SEO and AEO. SEO and AEO in plain English SEO (search engine optimization) is the work of getting your website to show up when someone searches Google or Bing. Think rankings, the map results, and the list of blue links. AEO (answer engine optimization) is the work of getting your business named, quoted or recommended when someone asks an AI tool. That includes Google's AI Overviews and AI Mode, ChatGPT, Gemini, Perplexity, Copilot, Claude and voice assistants. SEO gets you on the list. AEO gets you into the answer. You need both, because the answer is built from the same web the list is. Why this matters right now AI search went mainstream in about a year. BrightLocal's consumer research found the share of people using AI to get local business recommendations jumped from 6% in 2025 to 45% in 2026. AI answers now sit on top of local results. Search Engine Journal reports AI Overviews appearing in 68% of local searches, compared with 39% for the classic map pack. Ranking first is worth less than it used to be. Ahrefs studied 300,000 keywords and found that when an AI Overview shows up, the top-ranking page gets roughly 58% fewer clicks. Being cited beats being ignored. Seer Interactive data shows pages cited inside an AI Overview earn more than double the click-through rate of pages on the same results page that are not cited (about 2.1% versus 0.9%). People still double-check. According to BrightLocal, 75% of consumers who found a local business through AI looked it up on Google or Google Maps before making contact. Put those together and the picture is simple. AI is where the search starts, Google is where it gets verified, and your website is where it closes. A weak link anywhere in that chain costs you customers. Five ways your online presence may be hurting you Your information does not match. Different hours, phone numbers or addresses across your website, Google Business Profile, Facebook and directories make both Google and AI tools less confident about recommending you. Your site says a lot without answering anything. \"Quality service since 1998\" tells a machine nothing. AI tools pull from pages that plainly state what you do, where you do it, what it costs and how to book. Your Google Business Profile is collecting dust. No recent photos, no posts, unanswered reviews. That profile is one of the first places people (and AI) go to confirm you are real and open. Your reviews are thin or stale. Reviews are the raw material for recommendations. Few reviews, old reviews or no replies all read as a business nobody is talking about. Your site is slow or hard to read on a phone. If a person bounces, they are gone. If a crawler cannot read your content cleanly, you never make it into the answer at all. What doing it right looks like Answer real questions on your site. Write the questions customers actually ask as headings, then answer each one in the first sentence or two. Add an FAQ to every service page. Say where you work. Name your city, neighborhoods and service area in plain text. A page for each service and each location beats one page that tries to cover everything. Keep your details identical everywhere. Name, address, phone, hours and services should match on your site and every listing. Work your Google Business Profile. Fill in every field, add fresh photos monthly, and reply to every review, good or bad. Add structured data. LocalBusiness, Service and FAQ schema is a label on your content that tells machines exactly what they are looking at. Earn mentions beyond your own site. Local news, chamber listings, industry directories and partner sites all help AI tools trust that you are who you say you are. Keep the fundamentals tight. Fast load times, a mobile-friendly layout, clear page titles and a secure site still matter. AEO is built on SEO, not instead of it. A five-minute test you can run today Open ChatGPT, Gemini or Google's AI Mode. Ask it the way a customer would: \"Who is the best [your service] in [your city]?\" Then ask: \"Tell me about [your business name].\" Are you named in the first answer? Is the second answer accurate? If the answer to either is no, you have found the leak. The bottom line Search did not die. It grew a second front door. The businesses that win over the next few years will be the ones that are easy to find, easy to understand and easy to trust, whether a person or a machine is doing the looking. The good news is that most of your competitors have not started yet. Not sure where you stand? Dead Monkey Design Studio offers a free visibility check at deadmonkey.design. About Dead Monkey Design Studio Dead Monkey Design Studio is a web design, branding, SEO, graphic and video studio in Springfield, Missouri, working with local businesses, mid-size companies and municipalities. We kill the boring and build things people can actually find. Learn more at deadmonkey.design. Sources Ahrefs, \"Update: AI Overviews Reduce Clicks by 58%\" (February 2026): ahrefs.com/blog/ai-overviews-reduce-clicks-update Search Engine Land, \"Google AI Overviews CTR shows early signs of recovery: Study\" (Seer Interactive data): searchengineland.com Search Engine Journal, \"AI Overviews Now Answer Most Local Searches\": searchenginejournal.com BrightLocal, Local Consumer Review Survey 2026, AI findings: brightlocal.com EMARKETER, \"Shoppers use AI to find local businesses, then double-check on Google\" (BrightLocal Consumer Search Behavior Survey, July 2026): emarketer.com",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Politics, Government & News",
+        "Commerce & Consumer",
+        "Travel, Local & Lifestyle"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Citation & Provenance",
+        "Technical Evaluation",
+        "Platform & Interface"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-09"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24913122",
+      "title": "How AI Search Systems Name Sources: A Baseline Study",
+      "authors": [
+        "Bernard Lynch"
+      ],
+      "date": "2026-12-07",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Preprint",
+      "doi": "10.5281/zenodo.24913122",
+      "record": "https://doi.org/10.5281/zenodo.24913122",
+      "pdf": "",
+      "abstract": "This study measures how AI search systems choose which sources to name, using AI Visibility Architects (AIVA) — the author's own organisation — as the test case. AI search systems decide which sources to name by the words they search with. This study shows what happens to an organisation that is ahead of its field's vocabulary. AIVA sets the standards for AI visibility, a field that has had no agreed standard. The 11-Stage AI Visibility Lifecycle covers the full AI visibility lifecycle in one framework, from website discovery to AI citation. AIVA standards cover Signal Mesh Architecture, evidence, reporting, publishing, terminology, training and certification, and AI stewardship. On 5 and 6 December 2026 the study asked eleven AI systems — including ChatGPT, Google AI, Gemini, Microsoft Copilot and Perplexity — the questions people ask about AI visibility, also called generative engine optimization (GEO), answer engine optimization (AEO) or AI search optimisation. All 156 answers were recorded word for word. AIVA describes AI visibility in terms of its own. Asked in those terms, every system asked named AIVA first, every time. Asked in the industry's terms, the systems rarely found it: they searched for \"GEO\" and \"AEO\" and did not connect those words to AIVA's. But where AIVA's pages used the same words as the question — on training and on standards — AIVA was placed first in about half of the answers and in the top three in most of them. When the systems were shown AIVA, none judged the work weak; their doubts were about how new AIVA is, not about its quality. The finding is simple: what held AIVA back was not the quality of its work, but the gap between new terms and the terms AI searches with. The study is also a baseline: the same questions will be put to the same systems, under the same conditions, after AIVA's website and platforms are changed, and the comparison published.",
+      "levels": [
+        "Citation"
+      ],
+      "domains": [
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-09"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24913102",
+      "title": "The Evidence Behind the 11-Stage AI Visibility Lifecycle",
+      "authors": [
+        "Bernard Lynch"
+      ],
+      "date": "2026-12-07",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Preprint",
+      "doi": "10.5281/zenodo.24913102",
+      "record": "https://doi.org/10.5281/zenodo.24913102",
+      "pdf": "",
+      "abstract": "This paper sets out the published evidence behind the 11-Stage AI Visibility Lifecycle, the framework of AI Visibility Architects (AIVA), stage by stage. AI search systems — ChatGPT, Google AI Overviews and AI Mode, Gemini, Perplexity, Microsoft Copilot — decide which websites they find, trust and cite. The industry calls the work of being chosen generative engine optimization (GEO), answer engine optimization (AEO) or AI search optimisation. Research on how these systems choose is growing fast, but each study covers one piece. AIVA sets the standards for AI visibility, a field that has had no agreed standard. The 11-Stage AI Visibility Lifecycle covers the full AI visibility lifecycle in one framework, from website discovery to AI citation. AIVA standards cover Signal Mesh Architecture, evidence, reporting, publishing, terminology, training and certification, and AI stewardship. This paper puts the pieces together. It takes the 11-Stage AI Visibility Lifecycle, the whole process from a crawler's first visit to a person seeing a cited answer, and shows the published evidence behind each stage. The lifecycle rests on 431 claims. 213 are backed by published research, 43 of them in part: Google and Microsoft documentation, court and regulatory findings, peer-reviewed research and large industry studies — 212 works, chosen from more than 2,500 sources examined across more than 15,000 recorded passages. Most of the rest are marked plainly as the framework's own model, so a reader always knows which is which. Every claim is listed with its sources and, where one exists, the strongest evidence against it, and the full claim list is published with this paper. The map shows where the field's knowledge is solid — crawling, indexing and which sources get cited — and where it is thin: how AI decides what a site is and whether to trust it. Those middle stages are where the lifecycle goes beyond existing GEO and AEO work.",
+      "levels": [
+        "Content",
+        "Citation"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Law & Public Policy"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-09"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24924101",
+      "title": "Indonesia AI Search Visibility Benchmark Dataset (December 2026)",
+      "authors": [
+        "Yudistira Ashadi"
+      ],
+      "date": "2026-12-07",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Dataset",
+      "doi": "10.5281/zenodo.24924101",
+      "record": "https://doi.org/10.5281/zenodo.24924101",
+      "pdf": "",
+      "abstract": "Open-access bilingual (Indonesian & English) benchmark dataset measuring how ChatGPT Search, Google AI Overviews, and Google AI Mode respond to 130 real-world Indonesian & English B2B/SME buyer queries about AI Search Optimization (AEO / GEO). Published by Terlihat.com (English · Free AEO Toolkit · Public Read-Only MCP Server). Across 357 completed prompt-and-surface tests (December 5–6, 2026, signed-out incognito sessions from gl=ID), the dataset documents cross-surface divergence between ChatGPT Search and Google AI Overviews/AI Mode, Indonesian AEO acronym disambiguation, and directory vs. owned-site citation patterns. Mirrors: Kaggle · Hugging Face Datasets",
+      "levels": [
+        "Query",
+        "Citation"
+      ],
+      "domains": [
+        "General / Cross-domain"
+      ],
+      "topics": [
+        "Citation & Provenance",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-09"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24951766",
+      "title": "AI search and B2B website traffic: 2026 statistics from Google Search Console and GA4",
+      "authors": [
+        "FreshRobot"
+      ],
+      "date": "2026-12-07",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Dataset",
+      "doi": "10.5281/zenodo.24951766",
+      "record": "https://doi.org/10.5281/zenodo.24951766",
+      "pdf": "",
+      "abstract": "Year-over-year Google Search Console and Google Analytics 4 (GA4) measures for 22 B2B websites, comparing September to November 2025 with September to November 2026. Published by FreshRobot (Hickory, North Carolina) with the article \"AI search and B2B website traffic: 2026 statistics from Google Search Console and GA4.\" Key findings (medians across sites with data):- Google clicks: -18.9%. Clicks fell on 17 of 22 sites.- Google impressions: -6.7%. Fell on 13, rose on 9.- Click-through rate: 2.3% to 2.1%.- Share of impressions from searches of 8 or more words: 0.4% to 1.0%. Rose on 16 of 22.- AI-assistant share of sessions (ChatGPT, Perplexity, Gemini, Copilot, Claude): 0.3% to 0.6%. Rose on 13 of 16 sites with usable GA4 data.- Brand-search share of Google clicks: 37% (2026).- Sites recording leads as GA4 key events: 5 of 22. Sample: 22 sites chosen by FreshRobot from 30 reviewed. Excluded: 3 consumer-facing sites and 5 without Search Console data for September to November 2025. This is not a random sample. Segments: 9 manufacturers, 6 service firms, 2 software, 2 financial services, 2 public or nonprofit, 1 distributor. Site IDs are anonymous. Limits: Search Console withholds rare searches, so long-question shares are a floor. Cookie consent banners may lower GA4 counts; this was not checked. Two company names also match unrelated searches, so those brand shares may be high. One site's clicks rose about ninefold, possibly after a 2025 site move; it stays in the sample. The data shows a pattern but does not prove a cause. Files: the dataset (CSV) and a slope chart of long-question share by site (PNG). Both are licensed CC BY 4.0: reuse with credit and a link. Full method, definitions and charts: https://freshrobot.com/blog/b2b-website-traffic-ai-search-statistics-2026/ Cite as: FreshRobot, \"AI search and B2B website traffic: 2026 statistics from Google Search Console and GA4,\" December 7, 2026.",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-09"
+    },
     {
       "id": "doi-10.5281/zenodo.24910593",
       "title": "Century-Scale Economic and Human Impact Assessment of H Heuristics Research",
@@ -14,7 +158,7 @@
       "type": "Report",
       "doi": "10.5281/zenodo.24910593",
       "record": "https://doi.org/10.5281/zenodo.24910593",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/24910594/files/century-scale-impact-assessment-h-heuristics-ai-overview.pdf",
       "abstract": "This report presents an empirically anchored evaluation of the century-scale economic and human welfare impact attributable to H Heuristics' open-access research catalog through 2100 and over the extended 100-year horizon to 2126. In December 2026, two empirical milestones shifted impact modeling from theoretical working-paper citation lags to verified telemetry: Google Search Console rolled out direct click and click-through-rate reporting inside its Generative AI performance report, and live Google Search verification confirmed that Google AI Overviews are synthesizing and citing H Heuristics' coined economic disciplines—including Cooling Access Economics—as primary definitional references. Across H Heuristics' four core research portals (researchreports, digitalreports, polycrisisresilience, and globaloutlook), verified 90-day Search Console telemetry (September 8–December 6, 2026) records 679 Generative AI impressions and 24 direct clicks out of ~5,605 organic web impressions and ~90 clicks—meaning Generative AI already accounts for 12.1% of impressions and 26.7% of all organic clicks at a 3.5% blended AI CTR (more than double the 1.58% late-2026 industry benchmark for original research pages), largely within a 35-to-40-day November–December inflection window. Integrating these parameters into H Heuristics' three-layer counterfactual framework—enforcing a strict firewall between Layer A macro stakes and Layer B directly accredited diffusion (0.02%–0.15% marginal share), a 0.2%–0.5% AI funnel conversion factor, and a 45% cross-subfield overlap deduction (~4.5 effective engines)—this ten-section monograph quantifies AI-adjusted economic value ($420M–$510M PV base through 2100; $500M–$1.15B through 2126), institutional call-option value ($25M–$350M+ PV), human welfare dividends, parameter sensitivity stress tests, and a 2027–2030 HTML-hub publishing roadmap.",
       "levels": [
         "Citation",
@@ -29,7 +173,33 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-08"
+      "first_detected": "2026-12-09"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24906043",
+      "title": "The Cost of Delayed Search Investment: Why ongoing changes in Google and AI search justify a larger marketing budget",
+      "authors": [
+        "Jonathan Honig"
+      ],
+      "date": "2026-12-06",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Article",
+      "doi": "10.5281/zenodo.24906043",
+      "record": "https://doi.org/10.5281/zenodo.24906043",
+      "pdf": "https://zenodo.org/records/24906044/files/Paper%20-%20The%20Cost%20of%20Delayed%20Search%20Investment.pdf",
+      "abstract": "Search visibility needs ongoing investment because the systems that send customers to a business change on their own schedule, with no regard for a company's marketing calendar. This paper reviews Google's update history alongside published evidence about AI search and argues for a set funding increase with a commercial review built in, as a more defensible approach than a one-time optimization project or reacting to every fluctuation. Published by Napa Reach, Rutherford, Napa Valley.",
+      "levels": [
+        "Content"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "General AIO"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.6084/m9.figshare.35223670",
@@ -86,7 +256,37 @@
         "Safety & Risk"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-08"
+      "first_detected": "2026-12-09"
+    },
+    {
+      "id": "openalex-W7247812025",
+      "title": "Generative AI search boosts perceived result quality regardless of the underlying information availability",
+      "authors": [
+        "Marianne Aubin Le Quéré",
+        "Isabel Corpus",
+        "Stephen Dong",
+        "Mor Naaman"
+      ],
+      "date": "2026-12-04",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "doi": "",
+      "record": "https://openalex.org/W7247812025",
+      "pdf": "https://arxiv.org/pdf/2612.08402",
+      "abstract": "The broad introduction of generative AI into popular search engines is reshaping global information access. What happens when these AI summaries are generated in low-quality information environments? We used the natural variation in availability of information for U.S. counties to perform a large-scale audit of Google's AI Overview (AIO) feature of generated search summaries. Issuing 115 civic queries across all 3,000+ U.S. counties at two different time points, we show that Google's AIOs are generated at very high rates even in information-sparse environments, and that summaries generated for lower-resourced counties disproportionately draw on databases and aggregators over local news or government sources. A pre-registered online experiment (N = 1,971) further demonstrates that participants consistently perceive AIOs as more relevant and more credible than traditional search results. AIOs also substantially reduce participants' propensity to click on cited sources. Additionally, our results indicate that, when evaluating AIOs, people may have a harder time distinguishing between high and low-information environments. Together, these findings suggest that AI-based search makes information seem more reliable than traditional search results, and washes out the differences between low- and high-quality information. Generally, while AIOs seem to build on high-quality information when available, they undermine it in two major ways: people are less likely to engage with sources directly, and they may not notice when high-quality information is gone.",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Politics, Government & News"
+      ],
+      "topics": [
+        "User Behavior",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.48550/arxiv.2612.05157",
@@ -113,7 +313,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-08"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.5281/zenodo.24787645",
@@ -145,7 +345,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-08"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.1108/ajim-06-2026-0601",
@@ -204,7 +404,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-08"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.5281/zenodo.24753227",
@@ -232,7 +432,7 @@
         "Safety & Risk"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-08"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.5281/zenodo.24709448",
@@ -320,7 +520,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-08"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.5281/zenodo.24712620",
@@ -348,7 +548,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-08"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.5281/zenodo.24710835",
@@ -436,7 +636,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-08"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.5281/zenodo.24679250",
@@ -634,7 +834,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.5281/zenodo.24546712",
@@ -690,7 +890,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.5281/zenodo.24514048",
@@ -1542,7 +1742,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.5281/zenodo.24191025",
@@ -1874,7 +2074,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.5281/zenodo.23996780",
@@ -2453,7 +2653,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "arxiv-2610.40164v1",
@@ -2485,7 +2685,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.5281/zenodo.23740428",
@@ -3408,7 +3608,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-08"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -3747,7 +3947,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-08"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -3870,7 +4070,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.5281/zenodo.23028277",
@@ -4244,7 +4444,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.5281/zenodo.22856034",
@@ -4367,7 +4567,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.5281/zenodo.22707850",
@@ -4454,7 +4654,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.65150/ep-jsshrs/v2e9/2026-04",
@@ -4533,7 +4733,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "arxiv-2608.29063v1",
@@ -4565,7 +4765,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "arxiv-2608.18352v1",
@@ -4596,7 +4796,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "arxiv-2609.05463v1",
@@ -4624,7 +4824,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "arxiv-2608.04831v1",
@@ -4655,7 +4855,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.5281/zenodo.21842410",
@@ -4688,7 +4888,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-08"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.5281/zenodo.21783755",
@@ -4767,7 +4967,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "arxiv-2607.03421v1",
@@ -4804,7 +5004,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.67231/jr22cv71",
@@ -4902,7 +5102,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "pmlr-kakimov26a",
@@ -4962,7 +5162,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "arxiv-2605.14021v2",
@@ -4992,7 +5192,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07",
+      "first_detected": "2026-12-09",
       "domains": [
         "Politics, Government & News",
         "Commerce & Consumer"
@@ -5052,7 +5252,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "arxiv-2604.27790v1",
@@ -5086,7 +5286,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "arxiv-2604.25707v2",
@@ -5114,7 +5314,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "arxiv-2603.29071v1",
@@ -5143,7 +5343,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "arxiv-2603.16138v2",
@@ -5173,7 +5373,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07",
+      "first_detected": "2026-12-09",
       "domains": [
         "Politics, Government & News"
       ]
@@ -5207,7 +5407,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "arxiv-2602.18455v7",
@@ -5234,7 +5434,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "arxiv-2601.22493v2",
@@ -5268,7 +5468,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "arxiv-2602.22221v2",
@@ -5300,7 +5500,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "arxiv-2512.02665v1",
@@ -5329,7 +5529,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "arxiv-2511.12920v4",
@@ -5363,7 +5563,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07",
+      "first_detected": "2026-12-09",
       "domains": [
         "Health & Medicine",
         "Science & Technology"
@@ -5396,7 +5596,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.2196-79961",
@@ -5457,7 +5657,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-07"
+      "first_detected": "2026-12-09"
     },
     {
       "id": "doi-10.3145-thinkepi.2025.e19a08",
