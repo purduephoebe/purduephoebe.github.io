@@ -1,8 +1,123 @@
 {
-  "last_updated": "2026-12-09T16:46:19+08:00",
-  "new_in_latest_scan": 7,
+  "last_updated": "2026-12-10T20:16:43+08:00",
+  "new_in_latest_scan": 4,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.5281/zenodo.24990440",
+      "title": "Who do AI answer engines name for small-business AI-visibility questions? An 81-answer baseline (Austin, TX, 26 November 2026)",
+      "authors": [
+        "Sumeet de Silva"
+      ],
+      "date": "2026-12-09",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.24990440",
+      "record": "https://doi.org/10.5281/zenodo.24990440",
+      "pdf": "",
+      "abstract": "We asked ChatGPT, Perplexity and Google AI Overviews 9 buying questions a small business in Austin, Texas might ask about being recommended by AI, 3 times each: 81 answers, collected on 26 November 2026 in logged-out sessions (US locale, English). Google showed an AI Overview for 27 of 27 searches. The most-named provider was Semrush, in 20 of 81 answers (25%); 22 providers were named at least once. The engines rarely agree: Inbound CMS was named in 12 of 27 Perplexity answers but 1 of 27 ChatGPT answers. The author's own company, Tekhn, was named in 0 of 81 answers (95% Wilson interval 0.0–4.5%). The note gives the questions, method, per-engine counts with 95% intervals, the most-cited source domains, and limits (one city, one day, 3 runs, a fixed name list, and the author's conflict of interest). The attached visibility.json holds every count and questions.json the question set with its source threads, so anyone can recount or re-run it. A free self-check guide: https://tekhn.com/ai-visibility-checker/",
+      "levels": [
+        "Citation"
+      ],
+      "domains": [
+        "General / Cross-domain"
+      ],
+      "topics": [
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-10"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25025602",
+      "title": "2026 B2B SaaS AI Search (AEO/GEO), Crawler Access & Cross-Engine Citation Benchmarks (500 Companies, 80 Live Prompts)",
+      "authors": [
+        "Farhan Munshi"
+      ],
+      "date": "2026-12-09",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Dataset",
+      "doi": "10.5281/zenodo.25025602",
+      "record": "https://doi.org/10.5281/zenodo.25025602",
+      "pdf": "",
+      "abstract": "Empirical direct-HTTP benchmark dataset and Swiss-editorial PDF research reports published by Farhan Munshi (https://farhanmunshi.co/, Miami, FL) under Creative Commons Attribution 4.0 International (CC-BY-4.0). Included Machine-Readable Datasets (CSV & JSON) and Research Reports (5 PDFs): - b2b-saas-ai-forensic-teardowns-500.csv / .json: Live 20-signal non-JS HTTP audit across 500 funded AI, CX, and B2B SaaS websites covering 8 AI crawlers (GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Claude-SearchBot, Google-Extended, Applebot-Extended), CDN/WAF silent blocks (64 of 65 blocks contradict robots.txt), root and docs /llms.txt, Edge Markdown (Accept: text/markdown), /agents.md, MCP discovery, JSON-LD, static USD /pricing (+66.5% ChatGPT mention lift), and competitor comparison depth. - cross-engine-80-prompts.csv / .json: 80 live unbranded B2B SaaS buyer prompts tested across ChatGPT Search and Google AI Mode (50.0% #1 brand disagreement, 59.1% Jaccard overlap) plus 406 live Google AI grounding citations across 305 domains (85.5% third-party citation share). - saas-gclid-attribution-loss-521-traces.csv: 521 live CTA redirect traces across 322 funded SaaS domains measuring cross-host vs same-host gclid and UTM parameter drop (13.8% vs 1.9%, 7.3x higher loss). - b2b-saas-aeo-benchmark-200.json & open-benchmarks.csv: 200-domain baseline plus 3,293 harvested open B2B SaaS growth, attribution, and AEO benchmark rows. - Five Printable PDF Research Reports: 500-Company AI & B2B SaaS Growth Benchmark, 80-Prompt ChatGPT vs Google AI Study, B2B SaaS Google Ads Audit Systems Guide, First 90 Days Head of Growth Operating Manual, and 2026 AEO Consultant Buyer's Guide. Interactive Explorers & Zero-Auth Tools: - 500-Company Teardowns Hub: https://farhanmunshi.co/teardowns/ - 80-Prompt Cross-Engine Tracker: https://farhanmunshi.co/ai-search-tracker/ - Free 20-Signal Live X-Ray: https://farhanmunshi.co/xray/ - Live MCP & OpenAPI Playground: https://farhanmunshi.co/api-docs/ - Contact: farhan@farhanmunshi.co",
+      "levels": [
+        "Query",
+        "Citation"
+      ],
+      "domains": [
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Bias & Fairness",
+        "Citation & Provenance",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-10"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25013060",
+      "title": "AI referral traffic statistics 2026: GA4 data from 78 websites",
+      "authors": [
+        "FreshRobot"
+      ],
+      "date": "2026-12-09",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Dataset",
+      "doi": "10.5281/zenodo.25013060",
+      "record": "https://doi.org/10.5281/zenodo.25013060",
+      "pdf": "",
+      "abstract": "Share of website sessions referred by AI assistants, each assistant's share of those visits, and direct traffic share for 78 anonymized websites, from each website's Google Analytics 4 (GA4) property through the GA4 Data API, September 1 to November 30 in 2025 and 2026. Published by FreshRobot (Hickory, North Carolina) with the article \"AI referral traffic statistics 2026.\" Sessions tagged as paid campaigns, including ChatGPT ads, are excluded. Key findings:- ChatGPT sent 92.9% of AI-referred sessions in 2026, up from 87.9% in 2025.- On the median website, ChatGPT's share was 96.3%, up from 90.4%. It was the largest AI source on 73 of the 75 websites with AI visits.- Perplexity's share fell from 5.8% to 1.1%. Claude fell from 0.7% to 0.4%. Gemini (3.0%) and Copilot (2.6%) were unchanged.- AI-referred sessions grew 95%, from 5,480 to 10,709.- Median AI share of sessions: 0.21% to 0.51%. Rose on 58 of 78 websites.- Median direct share of sessions: 45.5% to 54.4%. Grew on 47 of 78 websites.- Websites recording key events in GA4: 22 of 78, too few for a reliable AI conversion figure. Sample: 78 websites from 112 GA4 properties. Websites were removed if they had under 500 sessions in either period, a session change below -75% or above +300%, an engagement rate below 20%, or under 80% of sessions on the main domain. Duplicate tracking, help centers and customer portals were also removed. Per-website figures are medians. Assistant shares use only websites with at least 20 AI-referred sessions (45 sites). Site IDs are anonymous. Limits: the websites are FreshRobot clients and partners, not a random sample. Consent banners were not reviewed. AI visits recorded as direct or as Google organic search are not counted, so the AI share likely understates AI traffic. Figures are not directly comparable with studies that measure visits to AI platforms rather than referrals to websites. Columns: site_id; ai_share_of_sessions_2025_pct and _2026_pct; chatgpt_share_of_ai_2025_pct and _2026_pct; gemini, copilot, perplexity and claude _share_of_ai_2026_pct; direct_share_of_sessions_2025_pct and _2026_pct. All values are percentages. Blank cells mean no figure was reported for that website. Licensed CC BY 4.0: reuse with credit and a link. Full method and charts: https://freshrobot.com/blog/ai-referral-traffic-statistics-2026/ Companion dataset: AI search and B2B website traffic: 2026 statistics, https://doi.org/10.5281/zenodo.24951767 Cite as: FreshRobot (2026). \"AI referral traffic statistics 2026.\" GA4 data from 78 websites, September to November 2025 and 2026.",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-10"
+    },
+    {
+      "id": "doi-10.5281/zenodo.24980927",
+      "title": "Do SERP-Overlap Keyword Clusters Survive Generative Search? An Exploratory Comparison of Organic Results, Google AI Overview Sources and Text Embeddings for Grouping Search Queries",
+      "authors": [
+        "Mahdi Talebnezhad",
+        "Niloofar Bakhoda",
+        "Naji Yazdi"
+      ],
+      "date": "2026-12-08",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Preprint",
+      "doi": "10.5281/zenodo.24980927",
+      "record": "https://doi.org/10.5281/zenodo.24980927",
+      "pdf": "https://zenodo.org/records/24980928/files/Talebnezhad-Bakhoda-Yazdi-SERP-AIO-final.pdf",
+      "abstract": "Search engine optimisation (SEO) tools commonly group queries into content clusters by counting the URLs that two queries share in Google's organic top 10 (\"SERP overlap\"). Google now also answers many informational questions with an AI Overview that cites its own sources. We ask whether AI Overview sources behave differently from organic results across related queries, and which signal best recovers the intent and topic structure of a query set. Data were collected in two stages: on 5 December 2026 we retrieved the organic top 10 and the AI Overview sources for 480 English informational queries built as 240 paraphrase pairs (120 topics, two intents each, four domains), and in a second stage we resolved every Google redirect link to its destination URL. An AI Overview appeared for 99.0% of the queries. Paraphrase pairs shared far more AI Overview sources than organic results (topic-level mean Jaccard 0.611 vs. 0.078; ratio 7.8, 95% bootstrap interval 6.4–9.8); the difference held under alternative page-identification rules, after removing YouTube or the 20 most frequent sites, with equal list lengths, and when any one domain was left out. In clustering experiments tuned on 60 development topics and evaluated on 60 held-out topics, organic overlap had the lowest topic-level agreement (adjusted Rand index 0.410 vs. 0.849 for AI Overview overlap; significant after correction); at the intent level the two search signals did not differ significantly. Sentence-embedding baselines that use only the query text scored numerically highest, but not significantly higher than AI Overview overlap, and two hybrid methods did not improve on the best text baseline. On a separate validation query set analysed with settings fixed in advance (260 of 400 planned queries collected), the overlap result replicated (ratio 5.2), organic overlap again had lower topic-level agreement, the intent-level difference again was not significant, and the hybrid again showed no significant improvement over the best text model. The evidence comes from one market, one snapshot of the search results (no repeated measurements over time) and author-constructed queries without independent annotation. The study was motivated by the development of keyword clustering for SerpX, an SEO software product built by the first author.",
+      "levels": [
+        "Query",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Commerce & Consumer",
+        "Science & Technology",
+        "Travel, Local & Lifestyle"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-10"
+    },
     {
       "id": "doi-10.5281/zenodo.24952114",
       "title": "Found or Forgotten: How SEO and AEO Decide Whether Customers Can Find Your Business",
@@ -14,7 +129,7 @@
       "type": "Article",
       "doi": "10.5281/zenodo.24952114",
       "record": "https://doi.org/10.5281/zenodo.24952114",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/24952115/files/Found-or-Forgotten-SEO-and-AEO-Dead-Monkey.pdf",
       "abstract": "By Dead Monkey Design Studio, Springfield, Missouri Your next customer is not flipping through a phone book, and they are probably not scrolling to page two of Google either. More and more often they type (or say) a question, get one tidy answer, and act on it. If your business is in that answer, you get the call. If it is not, you never even know you lost. That is the difference between being found and being forgotten, and it comes down to two things: SEO and AEO. SEO and AEO in plain English SEO (search engine optimization) is the work of getting your website to show up when someone searches Google or Bing. Think rankings, the map results, and the list of blue links. AEO (answer engine optimization) is the work of getting your business named, quoted or recommended when someone asks an AI tool. That includes Google's AI Overviews and AI Mode, ChatGPT, Gemini, Perplexity, Copilot, Claude and voice assistants. SEO gets you on the list. AEO gets you into the answer. You need both, because the answer is built from the same web the list is. Why this matters right now AI search went mainstream in about a year. BrightLocal's consumer research found the share of people using AI to get local business recommendations jumped from 6% in 2025 to 45% in 2026. AI answers now sit on top of local results. Search Engine Journal reports AI Overviews appearing in 68% of local searches, compared with 39% for the classic map pack. Ranking first is worth less than it used to be. Ahrefs studied 300,000 keywords and found that when an AI Overview shows up, the top-ranking page gets roughly 58% fewer clicks. Being cited beats being ignored. Seer Interactive data shows pages cited inside an AI Overview earn more than double the click-through rate of pages on the same results page that are not cited (about 2.1% versus 0.9%). People still double-check. According to BrightLocal, 75% of consumers who found a local business through AI looked it up on Google or Google Maps before making contact. Put those together and the picture is simple. AI is where the search starts, Google is where it gets verified, and your website is where it closes. A weak link anywhere in that chain costs you customers. Five ways your online presence may be hurting you Your information does not match. Different hours, phone numbers or addresses across your website, Google Business Profile, Facebook and directories make both Google and AI tools less confident about recommending you. Your site says a lot without answering anything. \"Quality service since 1998\" tells a machine nothing. AI tools pull from pages that plainly state what you do, where you do it, what it costs and how to book. Your Google Business Profile is collecting dust. No recent photos, no posts, unanswered reviews. That profile is one of the first places people (and AI) go to confirm you are real and open. Your reviews are thin or stale. Reviews are the raw material for recommendations. Few reviews, old reviews or no replies all read as a business nobody is talking about. Your site is slow or hard to read on a phone. If a person bounces, they are gone. If a crawler cannot read your content cleanly, you never make it into the answer at all. What doing it right looks like Answer real questions on your site. Write the questions customers actually ask as headings, then answer each one in the first sentence or two. Add an FAQ to every service page. Say where you work. Name your city, neighborhoods and service area in plain text. A page for each service and each location beats one page that tries to cover everything. Keep your details identical everywhere. Name, address, phone, hours and services should match on your site and every listing. Work your Google Business Profile. Fill in every field, add fresh photos monthly, and reply to every review, good or bad. Add structured data. LocalBusiness, Service and FAQ schema is a label on your content that tells machines exactly what they are looking at. Earn mentions beyond your own site. Local news, chamber listings, industry directories and partner sites all help AI tools trust that you are who you say you are. Keep the fundamentals tight. Fast load times, a mobile-friendly layout, clear page titles and a secure site still matter. AEO is built on SEO, not instead of it. A five-minute test you can run today Open ChatGPT, Gemini or Google's AI Mode. Ask it the way a customer would: \"Who is the best [your service] in [your city]?\" Then ask: \"Tell me about [your business name].\" Are you named in the first answer? Is the second answer accurate? If the answer to either is no, you have found the leak. The bottom line Search did not die. It grew a second front door. The businesses that win over the next few years will be the ones that are easy to find, easy to understand and easy to trust, whether a person or a machine is doing the looking. The good news is that most of your competitors have not started yet. Not sure where you stand? Dead Monkey Design Studio offers a free visibility check at deadmonkey.design. About Dead Monkey Design Studio Dead Monkey Design Studio is a web design, branding, SEO, graphic and video studio in Springfield, Missouri, working with local businesses, mid-size companies and municipalities. We kill the boring and build things people can actually find. Learn more at deadmonkey.design. Sources Ahrefs, \"Update: AI Overviews Reduce Clicks by 58%\" (February 2026): ahrefs.com/blog/ai-overviews-reduce-clicks-update Search Engine Land, \"Google AI Overviews CTR shows early signs of recovery: Study\" (Seer Interactive data): searchengineland.com Search Engine Journal, \"AI Overviews Now Answer Most Local Searches\": searchenginejournal.com BrightLocal, Local Consumer Review Survey 2026, AI findings: brightlocal.com EMARKETER, \"Shoppers use AI to find local businesses, then double-check on Google\" (BrightLocal Consumer Search Behavior Survey, July 2026): emarketer.com",
       "levels": [
         "Citation",
@@ -34,7 +149,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-10"
     },
     {
       "id": "doi-10.5281/zenodo.24913122",
@@ -73,7 +188,7 @@
       "type": "Preprint",
       "doi": "10.5281/zenodo.24913102",
       "record": "https://doi.org/10.5281/zenodo.24913102",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/24913103/files/The_Evidence_Behind_the_11-Stage_AI_Visibility_Lifecycle_v0.7.4.pdf",
       "abstract": "This paper sets out the published evidence behind the 11-Stage AI Visibility Lifecycle, the framework of AI Visibility Architects (AIVA), stage by stage. AI search systems — ChatGPT, Google AI Overviews and AI Mode, Gemini, Perplexity, Microsoft Copilot — decide which websites they find, trust and cite. The industry calls the work of being chosen generative engine optimization (GEO), answer engine optimization (AEO) or AI search optimisation. Research on how these systems choose is growing fast, but each study covers one piece. AIVA sets the standards for AI visibility, a field that has had no agreed standard. The 11-Stage AI Visibility Lifecycle covers the full AI visibility lifecycle in one framework, from website discovery to AI citation. AIVA standards cover Signal Mesh Architecture, evidence, reporting, publishing, terminology, training and certification, and AI stewardship. This paper puts the pieces together. It takes the 11-Stage AI Visibility Lifecycle, the whole process from a crawler's first visit to a person seeing a cited answer, and shows the published evidence behind each stage. The lifecycle rests on 431 claims. 213 are backed by published research, 43 of them in part: Google and Microsoft documentation, court and regulatory findings, peer-reviewed research and large industry studies — 212 works, chosen from more than 2,500 sources examined across more than 15,000 recorded passages. Most of the rest are marked plainly as the framework's own model, so a reader always knows which is which. Every claim is listed with its sources and, where one exists, the strongest evidence against it, and the full claim list is published with this paper. The map shows where the field's knowledge is solid — crawling, indexing and which sources get cited — and where it is thin: how AI decides what a site is and whether to trust it. Those middle stages are where the lifecycle goes beyond existing GEO and AEO work.",
       "levels": [
         "Content",
@@ -89,7 +204,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-10"
     },
     {
       "id": "doi-10.5281/zenodo.24924101",
@@ -145,7 +260,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-10"
     },
     {
       "id": "doi-10.5281/zenodo.24910593",
@@ -199,7 +314,7 @@
         "General AIO"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-10"
     },
     {
       "id": "doi-10.6084/m9.figshare.35223670",
@@ -256,10 +371,10 @@
         "Safety & Risk"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-10"
     },
     {
-      "id": "openalex-W7247812025",
+      "id": "doi-10.48550/arxiv.2612.08402",
       "title": "Generative AI search boosts perceived result quality regardless of the underlying information availability",
       "authors": [
         "Marianne Aubin Le Quéré",
@@ -270,8 +385,8 @@
       "date": "2026-12-04",
       "venue": "arXiv",
       "type": "Preprint",
-      "doi": "",
-      "record": "https://openalex.org/W7247812025",
+      "doi": "10.48550/arxiv.2612.08402",
+      "record": "https://doi.org/10.48550/arxiv.2612.08402",
       "pdf": "https://arxiv.org/pdf/2612.08402",
       "abstract": "The broad introduction of generative AI into popular search engines is reshaping global information access. What happens when these AI summaries are generated in low-quality information environments? We used the natural variation in availability of information for U.S. counties to perform a large-scale audit of Google's AI Overview (AIO) feature of generated search summaries. Issuing 115 civic queries across all 3,000+ U.S. counties at two different time points, we show that Google's AIOs are generated at very high rates even in information-sparse environments, and that summaries generated for lower-resourced counties disproportionately draw on databases and aggregators over local news or government sources. A pre-registered online experiment (N = 1,971) further demonstrates that participants consistently perceive AIOs as more relevant and more credible than traditional search results. AIOs also substantially reduce participants' propensity to click on cited sources. Additionally, our results indicate that, when evaluating AIOs, people may have a harder time distinguishing between high and low-information environments. Together, these findings suggest that AI-based search makes information seem more reliable than traditional search results, and washes out the differences between low- and high-quality information. Generally, while AIOs seem to build on high-quality information when available, they undermine it in two major ways: people are less likely to engage with sources directly, and they may not notice when high-quality information is gone.",
       "levels": [
@@ -286,7 +401,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-10"
     },
     {
       "id": "doi-10.48550/arxiv.2612.05157",
@@ -313,7 +428,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-10"
     },
     {
       "id": "doi-10.5281/zenodo.24787645",
@@ -345,7 +460,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-10"
     },
     {
       "id": "doi-10.1108/ajim-06-2026-0601",
@@ -404,7 +519,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-10"
     },
     {
       "id": "doi-10.5281/zenodo.24753227",
@@ -3608,7 +3723,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-10"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -3947,7 +4062,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-10"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -4888,7 +5003,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-10"
     },
     {
       "id": "doi-10.5281/zenodo.21783755",
