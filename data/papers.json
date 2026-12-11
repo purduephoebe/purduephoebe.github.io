@@ -1,8 +1,33 @@
 {
-  "last_updated": "2026-12-10T20:16:43+08:00",
-  "new_in_latest_scan": 4,
+  "last_updated": "2026-12-11T20:58:31+08:00",
+  "new_in_latest_scan": 1,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.5281/zenodo.25024734",
+      "title": "生成AI検索で情報源はどう選ばれ、どう使われるか:LLMO(GEO・AIO)研究183本の体系的レビュー(2023年11月〜2026年12月)",
+      "authors": [
+        "Terunori Nakano"
+      ],
+      "date": "2026-12-10",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25024734",
+      "record": "https://doi.org/10.5281/zenodo.25024734",
+      "pdf": "https://zenodo.org/records/25024735/files/kenkyo_llmo_systematic_review_2026-12.pdf",
+      "abstract": "背景:ChatGPT、Perplexity、GoogleのAI Overviewsなど、生成AIが検索結果をまとめて答える仕組み(生成AI検索)が広がっています。これに合わせて、自社の情報が回答の中でどう扱われるかを高める取り組みが、海外ではGEO(Generative Engine Optimization)、国内ではLLMOやAIOと呼ばれるようになりました。2023年11月に「GEO」の名で出た最初の論文から3年ほどで研究の数は急に増えましたが、結果は会議・分野・言語ごとに散らばっています。 目的:生成AI検索で、どの情報源が引用・推薦・表示され、その内容がどう使われるかを扱った研究を横断して整理し、複数の研究で繰り返し確かめられたことと、まだ確かめられていないことを分けて示します。 方法:arXivを12〜13本の検索式で継続的に検索し、指定を受けた論文誌・学会の論文も加えて収録の対象としました。範囲に入るかどうかはアブストラクトで判定し、対象の論文はすべて原文を通読して1本ずつ日本語の解説にまとめ、執筆者とは別の担当が原文と照合しました。2026年12月9日の時点で解説を公開した183本を、8つのテーマに分けて集計し、結果を横断して比べました。効果の大きさを統計で合算するメタ分析は、研究ごとに測り方が大きく違うため行っていません。 結果:183本のうち145本(79.2%)が2026年の公開で、学会・論文誌での発表・掲載を確認できたのは51本、著者が採択と記載しているものが17本、残り115本はプレプリントか技術報告でした。複数の研究にまたがって繰り返し報告されたのは、次の5点です。(1) 通常検索の順位と生成AI検索での見え方は別の指標として動く。(2) 見られるまでには、検索の起動・取得・引用・回答への反映という複数の関門がある。(3) 書き換えの効果はAIに渡された後の目立ち方に集中し、検索・取得の段階を悪化させる例がある。(4) 引用されることと、内容が出典どおり正確に伝わることは別の軸である。(5) 1回の測定は揺れが大きく、多くの発信者が同じ最適化をすると個々の利得は薄れる。 結論:生成AI検索での見え方は、1つの数字で表せる単一の指標ではなく、段階ごとに別々に測る必要があります。日本語での実証は183本のうち数本にとどまり、売上や問い合わせへの因果効果を確かめた研究もまだ少数です。 本文(Web版):https://kenkyo.ai/llmo-systematic-review-2026/",
+      "levels": [
+        "Content"
+      ],
+      "domains": [
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "General AIO"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-11"
+    },
     {
       "id": "doi-10.5281/zenodo.24990440",
       "title": "Who do AI answer engines name for small-business AI-visibility questions? An 81-answer baseline (Austin, TX, 26 November 2026)",
@@ -14,7 +39,7 @@
       "type": "Report",
       "doi": "10.5281/zenodo.24990440",
       "record": "https://doi.org/10.5281/zenodo.24990440",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/24990441/files/ai-answer-engines-small-business-baseline-2026-11-26.pdf",
       "abstract": "We asked ChatGPT, Perplexity and Google AI Overviews 9 buying questions a small business in Austin, Texas might ask about being recommended by AI, 3 times each: 81 answers, collected on 26 November 2026 in logged-out sessions (US locale, English). Google showed an AI Overview for 27 of 27 searches. The most-named provider was Semrush, in 20 of 81 answers (25%); 22 providers were named at least once. The engines rarely agree: Inbound CMS was named in 12 of 27 Perplexity answers but 1 of 27 ChatGPT answers. The author's own company, Tekhn, was named in 0 of 81 answers (95% Wilson interval 0.0–4.5%). The note gives the questions, method, per-engine counts with 95% intervals, the most-cited source domains, and limits (one city, one day, 3 runs, a fixed name list, and the author's conflict of interest). The attached visibility.json holds every count and questions.json the question set with its source threads, so anyone can recount or re-run it. A free self-check guide: https://tekhn.com/ai-visibility-checker/",
       "levels": [
         "Citation"
@@ -26,7 +51,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-10"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.5281/zenodo.25025602",
@@ -55,7 +80,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-10"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.5281/zenodo.25013060",
@@ -83,11 +108,11 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-10"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.5281/zenodo.24980927",
-      "title": "Do SERP-Overlap Keyword Clusters Survive Generative Search? An Exploratory Comparison of Organic Results, Google AI Overview Sources and Text Embeddings for Grouping Search Queries",
+      "title": "Google AI Overview Citations for Query Clustering: An Exploratory Comparison with Organic Results and Text Embeddings",
       "authors": [
         "Mahdi Talebnezhad",
         "Niloofar Bakhoda",
@@ -99,7 +124,7 @@
       "doi": "10.5281/zenodo.24980927",
       "record": "https://doi.org/10.5281/zenodo.24980927",
       "pdf": "https://zenodo.org/records/24980928/files/Talebnezhad-Bakhoda-Yazdi-SERP-AIO-final.pdf",
-      "abstract": "Search engine optimisation (SEO) tools commonly group queries into content clusters by counting the URLs that two queries share in Google's organic top 10 (\"SERP overlap\"). Google now also answers many informational questions with an AI Overview that cites its own sources. We ask whether AI Overview sources behave differently from organic results across related queries, and which signal best recovers the intent and topic structure of a query set. Data were collected in two stages: on 5 December 2026 we retrieved the organic top 10 and the AI Overview sources for 480 English informational queries built as 240 paraphrase pairs (120 topics, two intents each, four domains), and in a second stage we resolved every Google redirect link to its destination URL. An AI Overview appeared for 99.0% of the queries. Paraphrase pairs shared far more AI Overview sources than organic results (topic-level mean Jaccard 0.611 vs. 0.078; ratio 7.8, 95% bootstrap interval 6.4–9.8); the difference held under alternative page-identification rules, after removing YouTube or the 20 most frequent sites, with equal list lengths, and when any one domain was left out. In clustering experiments tuned on 60 development topics and evaluated on 60 held-out topics, organic overlap had the lowest topic-level agreement (adjusted Rand index 0.410 vs. 0.849 for AI Overview overlap; significant after correction); at the intent level the two search signals did not differ significantly. Sentence-embedding baselines that use only the query text scored numerically highest, but not significantly higher than AI Overview overlap, and two hybrid methods did not improve on the best text baseline. On a separate validation query set analysed with settings fixed in advance (260 of 400 planned queries collected), the overlap result replicated (ratio 5.2), organic overlap again had lower topic-level agreement, the intent-level difference again was not significant, and the hybrid again showed no significant improvement over the best text model. The evidence comes from one market, one snapshot of the search results (no repeated measurements over time) and author-constructed queries without independent annotation. The study was motivated by the development of keyword clustering for SerpX, an SEO software product built by the first author.",
+      "abstract": "Search engine optimisation (SEO) tools often group search queries by counting the URLs that two queries share in Google's organic top 10 (\"SERP overlap\"). We compare three signals for this task: organic results, the sources cited by Google's AI Overviews, and text embeddings of the queries themselves. Set A comprises 480 English informational queries built as 240 paraphrase pairs on 120 topics and was collected on one day (5 December 2026); Set B, a separate validation set analysed with settings fixed in advance, was collected over three days (6–8 December 2026) and covers 260 of 400 planned queries. Each query was retrieved once. In Set A, paraphrase pairs shared far more AI Overview sources than organic results (topic-level mean Jaccard 0.611 vs. 0.078; difference 0.533, 95% interval 0.477–0.587; ratio 7.8), and different questions on the same topic shared few sources (0.099 and 0.009), so the paraphrase overlap was not explained by a shared topic alone. In Set B the difference was smaller (0.290 vs. 0.055; difference 0.234; ratio 5.2). In clustering, AI Overview overlap recovered the author-defined topics better than organic overlap in both sets (adjusted Rand index 0.849 vs. 0.410 in Set A, 0.613 vs. 0.260 in Set B), whereas the comparison for specific intents remained inconclusive. Text embeddings scored highest among single signals at both levels in Set A, without a significant difference from AI Overview overlap; in Set B they scored above both search-based signals for topics but below them for intents. The planned test in Set B showed no significant gain from combining signals, so that question remains open. The evidence comes from one market, one retrieval per query and author-defined labels without independent annotation. The study was motivated by the development of keyword clustering for SerpX, an SEO software product built by the first author. Version 2 (revised after co-author review): new title; analyses separating the effect of a shared topic from that of a shared question; sensitivity analyses for Set B (complete topics, unresolved links, page-identity rules, leave-one-topic-out stability of HDBSCAN, agglomerative alternatives); supplementary Tables S1–S14 provided as a separate file. The results of version 1 are unchanged.",
       "levels": [
         "Query",
         "Citation",
@@ -108,15 +133,15 @@
       "domains": [
         "Finance & Economics",
         "Commerce & Consumer",
-        "Science & Technology",
-        "Travel, Local & Lifestyle"
+        "Science & Technology"
       ],
       "topics": [
         "SEO & Publishers",
-        "Citation & Provenance"
+        "Citation & Provenance",
+        "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-10"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.5281/zenodo.24952114",
@@ -149,7 +174,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-10"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.5281/zenodo.24913122",
@@ -204,7 +229,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-10"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.5281/zenodo.24924101",
@@ -260,7 +285,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-10"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.5281/zenodo.24910593",
@@ -314,7 +339,7 @@
         "General AIO"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-10"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.6084/m9.figshare.35223670",
@@ -374,7 +399,7 @@
       "first_detected": "2026-12-10"
     },
     {
-      "id": "doi-10.48550/arxiv.2612.08402",
+      "id": "arxiv-2612.08402v1",
       "title": "Generative AI search boosts perceived result quality regardless of the underlying information availability",
       "authors": [
         "Marianne Aubin Le Quéré",
@@ -386,8 +411,8 @@
       "venue": "arXiv",
       "type": "Preprint",
       "doi": "10.48550/arxiv.2612.08402",
-      "record": "https://doi.org/10.48550/arxiv.2612.08402",
-      "pdf": "https://arxiv.org/pdf/2612.08402",
+      "record": "http://arxiv.org/abs/2612.08402v1",
+      "pdf": "https://arxiv.org/pdf/2612.08402v1",
       "abstract": "The broad introduction of generative AI into popular search engines is reshaping global information access. What happens when these AI summaries are generated in low-quality information environments? We used the natural variation in availability of information for U.S. counties to perform a large-scale audit of Google's AI Overview (AIO) feature of generated search summaries. Issuing 115 civic queries across all 3,000+ U.S. counties at two different time points, we show that Google's AIOs are generated at very high rates even in information-sparse environments, and that summaries generated for lower-resourced counties disproportionately draw on databases and aggregators over local news or government sources. A pre-registered online experiment (N = 1,971) further demonstrates that participants consistently perceive AIOs as more relevant and more credible than traditional search results. AIOs also substantially reduce participants' propensity to click on cited sources. Additionally, our results indicate that, when evaluating AIOs, people may have a harder time distinguishing between high and low-information environments. Together, these findings suggest that AI-based search makes information seem more reliable than traditional search results, and washes out the differences between low- and high-quality information. Generally, while AIOs seem to build on high-quality information when available, they undermine it in two major ways: people are less likely to engage with sources directly, and they may not notice when high-quality information is gone.",
       "levels": [
         "Citation",
@@ -400,8 +425,8 @@
         "User Behavior",
         "Citation & Provenance"
       ],
-      "source": "OpenAlex",
-      "first_detected": "2026-12-10"
+      "source": "arXiv",
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.48550/arxiv.2612.05157",
@@ -925,7 +950,7 @@
       "first_detected": "2026-12-05"
     },
     {
-      "id": "arxiv-2611.37645v1",
+      "id": "arxiv-2611.37645v2",
       "title": "Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out",
       "authors": [
         "Meng Liu"
@@ -934,9 +959,9 @@
       "venue": "arXiv",
       "type": "Preprint",
       "doi": "10.48550/arxiv.2611.37645",
-      "record": "http://arxiv.org/abs/2611.37645v1",
-      "pdf": "https://arxiv.org/pdf/2611.37645v1",
-      "abstract": "Until 2026, a website could keep its content out of Google's AI Overviews only by giving up search traffic. Publishers and regulators called this a tie. After a UK competition order, Google added a setting, open to every site by August 31, 2026, that removes a site from AI Overviews with no penalty in ordinary search. We provide some of the earliest evidence on whether websites opted out in the first eleven weeks. Combining two data sets on Google search results pages and the AI Overviews on them, we report three pieces of evidence that very few sites did. First, at the end of the first week, more than 99.5 percent of sites, including those that block AI crawlers, were still being cited in Google AI Overview. Second, by mid-November the share of sites that go uncited in AI Overviews had not risen, across website types and sizes. Third, a difference-in-differences design compares sites that block AI crawlers, which have more reason to use the opt-out, with sites that block none, and finds that the blockers' citation rate did not fall relative to the comparison group after the change. Overall, removing the search penalty led to almost no detectable withdrawal from AI Overviews in the short run. These findings suggest that leaving AI Overviews is costly for most individual websites, and that the tie did not bind most of them to begin with.",
+      "record": "http://arxiv.org/abs/2611.37645v2",
+      "pdf": "https://arxiv.org/pdf/2611.37645v2",
+      "abstract": "Until 2026, a website could keep its content out of Google's AI Overviews only by giving up search traffic. Publishers and regulators called this a tie. Following a UK competition order, Google provided all sites an option to leave AI Overviews with no penalty in ordinary search on August 31, 2026. We provide early evidence on whether websites opted out in the first eleven weeks. Using two data sets on Google results pages and their AI Overviews, we report three pieces of evidence that very few did. First, at the end of the first week, more than 99.5 percent of sites, including those that block AI crawlers, were still being cited in AI Overviews. Second, by mid-November the share of sites that go uncited had not risen, across website types and sizes. Third, a difference-in-differences-style design finds that the citation rate of sites that block AI crawlers, which have more reason to opt out, did not fall relative to sites that block none. In the short run, removing the penalty led to almost no observable withdrawal. One reading is that leaving AI Overviews is costly for an individual website, so the tie did not bind most sites to begin with.",
       "levels": [
         "Citation",
         "Presentation"
@@ -949,7 +974,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.5281/zenodo.24546712",
@@ -1005,7 +1030,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.5281/zenodo.24514048",
@@ -1857,7 +1882,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.5281/zenodo.24191025",
@@ -2189,7 +2214,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.5281/zenodo.23996780",
@@ -2768,7 +2793,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "arxiv-2610.40164v1",
@@ -2800,7 +2825,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.5281/zenodo.23740428",
@@ -4062,7 +4087,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-10"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -4185,7 +4210,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.5281/zenodo.23028277",
@@ -4559,7 +4584,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.5281/zenodo.22856034",
@@ -4682,7 +4707,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.5281/zenodo.22707850",
@@ -4769,7 +4794,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.65150/ep-jsshrs/v2e9/2026-04",
@@ -4848,7 +4873,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "arxiv-2608.29063v1",
@@ -4880,7 +4905,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "arxiv-2608.18352v1",
@@ -4911,7 +4936,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "arxiv-2609.05463v1",
@@ -4939,7 +4964,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "arxiv-2608.04831v1",
@@ -4970,7 +4995,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.5281/zenodo.21842410",
@@ -5082,7 +5107,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "arxiv-2607.03421v1",
@@ -5119,7 +5144,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.67231/jr22cv71",
@@ -5217,7 +5242,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "pmlr-kakimov26a",
@@ -5277,7 +5302,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "arxiv-2605.14021v2",
@@ -5307,7 +5332,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09",
+      "first_detected": "2026-12-11",
       "domains": [
         "Politics, Government & News",
         "Commerce & Consumer"
@@ -5367,7 +5392,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "arxiv-2604.27790v1",
@@ -5401,7 +5426,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "arxiv-2604.25707v2",
@@ -5429,7 +5454,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "arxiv-2603.29071v1",
@@ -5458,7 +5483,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "arxiv-2603.16138v2",
@@ -5488,7 +5513,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09",
+      "first_detected": "2026-12-11",
       "domains": [
         "Politics, Government & News"
       ]
@@ -5522,7 +5547,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "arxiv-2602.18455v7",
@@ -5549,7 +5574,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "arxiv-2601.22493v2",
@@ -5583,7 +5608,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "arxiv-2602.22221v2",
@@ -5615,7 +5640,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "arxiv-2512.02665v1",
@@ -5644,7 +5669,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "arxiv-2511.12920v4",
@@ -5678,7 +5703,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09",
+      "first_detected": "2026-12-11",
       "domains": [
         "Health & Medicine",
         "Science & Technology"
@@ -5711,7 +5736,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.2196-79961",
@@ -5772,7 +5797,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-09"
+      "first_detected": "2026-12-11"
     },
     {
       "id": "doi-10.3145-thinkepi.2025.e19a08",
