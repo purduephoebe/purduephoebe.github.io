@@ -1,8 +1,87 @@
 {
-  "last_updated": "2026-12-11T20:58:31+08:00",
-  "new_in_latest_scan": 1,
+  "last_updated": "2026-12-12T21:07:05+08:00",
+  "new_in_latest_scan": 3,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.5281/zenodo.25086839",
+      "title": "AI Citation Index: Which Sources AI Tools Cite for B2B Buying Questions (December 2026)",
+      "authors": [
+        "Joseph Tannous"
+      ],
+      "date": "2026-12-11",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25086839",
+      "record": "https://doi.org/10.5281/zenodo.25086839",
+      "pdf": "",
+      "abstract": "Each month we ask ChatGPT (with web search), Gemini, Perplexity and Google AI Overviews the same 30 questions business buyers ask before shortlisting a vendor, across six categories (PR agencies, cybersecurity, CRM, IT services, payments and HR software) and five question types, and classify every cited source. This is the December 2026 edition, compared with October 2026. Key findings (like-for-like, 746 sources in December vs 855 in October): third-party list and comparison articles rose from 34.2% to 40.9% of cited sources, while vendors' own pages fell from 52.4% to 43.8%. On very specific capability questions, vendors' own pages still supplied 83.7% of sources. Google AI Overviews cited Reddit in 15 of 30 answers, up from 9. Online version with full tables: https://www.jamcopr.com/ai-pr-agency-studyMiddle East edition: https://www.jamcopr.com/ai-citation-index-middle-east (DOI 10.5281/zenodo.25085271)Related study, how AI tools recommend PR agencies: https://www.jamcopr.com/ai-recommended-pr-agencies-study",
+      "levels": [
+        "Citation"
+      ],
+      "domains": [
+        "Science & Technology"
+      ],
+      "topics": [
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-12"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25086841",
+      "title": "Which PR Agencies Do ChatGPT and Google AI Overviews Recommend? (November 2026)",
+      "authors": [
+        "Joseph Tannous"
+      ],
+      "date": "2026-12-11",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25086841",
+      "record": "https://doi.org/10.5281/zenodo.25086841",
+      "pdf": "",
+      "abstract": "We asked ChatGPT (with web search) and Google AI Overviews, logged out, 12 questions a marketing or communications lead might ask when choosing a PR agency, three each for enterprise tech, fintech, healthtech and cybersecurity. Across 24 answers, 61 agencies were named and 122 sources cited (November 20, 2026). Key finding: when an AI tool cited an agency's own web page, it recommended that agency in the same answer 81% of the time (30 of 37 cases). The top 10 agencies took 43% of all mentions, and no agency appeared in every answer. Pages published by PR agencies made up 62% of Google AI Overviews' sources and 42% of ChatGPT's. The author runs a PR agency; the conflict of interest and its citation counts are disclosed in the report. Online version with full tables: https://www.jamcopr.com/ai-recommended-pr-agencies-studyMonthly AI Citation Index: https://www.jamcopr.com/ai-pr-agency-studyMiddle East edition: https://www.jamcopr.com/ai-citation-index-middle-east",
+      "levels": [
+        "Citation"
+      ],
+      "domains": [
+        "Health & Medicine",
+        "Finance & Economics"
+      ],
+      "topics": [
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-12"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25076610",
+      "title": "Search Takeover™ White Paper (Version 1.0)",
+      "authors": [
+        "Andrew Hough"
+      ],
+      "date": "2026-12-11",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Article",
+      "doi": "10.5281/zenodo.25076610",
+      "record": "https://doi.org/10.5281/zenodo.25076610",
+      "pdf": "",
+      "abstract": "Buyers now decide inside Google's AI, before they reach a brand's website. This paper introduces Search Takeover™, a new marketing theory, framework and discipline, created by Andrew Hough and the MrYouWho Global Tech Media Network, and a system proven in practice, for deliberately and systematically creating, changing, influencing, redirecting and becoming the dominant source of the information people find, and the answers AI gives them, when they search for, ask about, investigate, evaluate and compare products, services, brands, organisations, people, places, ideas or topics, and for holding that position over time. Because people, platforms and AI systems draw on and repeat what they find, a takeover also shapes the wider environments and people around it, and influences the decisions, opinions and actions that follow. It defines the Information Environment, the Takeover™ and the Takeover Environment™; introduces the Takeover Opportunity Score™, which measures how open an environment is before any work begins; and sets out a seven-stage framework and three principles for implementing and protecting a takeover. The mechanism is original real-world testing, distributed across an independent network of channels, platforms, formats and languages, which search engines and AI systems then use as their source. Eight documented case studies, from the product of a multi-billion-dollar company to an agency and its founder, show the same result: the network became the dominant source across Google Search, AI Overviews, AI Mode, videos and short videos, often within days. The paper argues that owning a product or a name on paper no longer means owning what people find, and that the information environment is now something a business can define, measure and manage.",
+      "levels": [
+        "Citation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-12"
+    },
     {
       "id": "doi-10.5281/zenodo.25024734",
       "title": "生成AI検索で情報源はどう選ばれ、どう使われるか:LLMO(GEO・AIO)研究183本の体系的レビュー(2023年11月〜2026年12月)",
@@ -26,7 +105,7 @@
         "General AIO"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-12"
     },
     {
       "id": "doi-10.5281/zenodo.24990440",
@@ -51,7 +130,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-12"
     },
     {
       "id": "doi-10.5281/zenodo.25025602",
@@ -80,7 +159,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-12"
     },
     {
       "id": "doi-10.5281/zenodo.25013060",
@@ -108,7 +187,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-12"
     },
     {
       "id": "doi-10.5281/zenodo.24980927",
@@ -141,7 +220,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-12"
     },
     {
       "id": "doi-10.5281/zenodo.24952114",
@@ -174,7 +253,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-12"
     },
     {
       "id": "doi-10.5281/zenodo.24913122",
@@ -229,7 +308,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-12"
     },
     {
       "id": "doi-10.5281/zenodo.24924101",
@@ -285,7 +364,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-12"
     },
     {
       "id": "doi-10.5281/zenodo.24910593",
@@ -399,7 +478,7 @@
       "first_detected": "2026-12-10"
     },
     {
-      "id": "arxiv-2612.08402v1",
+      "id": "doi-10.48550/arxiv.2612.08402",
       "title": "Generative AI search boosts perceived result quality regardless of the underlying information availability",
       "authors": [
         "Marianne Aubin Le Quéré",
@@ -411,8 +490,8 @@
       "venue": "arXiv",
       "type": "Preprint",
       "doi": "10.48550/arxiv.2612.08402",
-      "record": "http://arxiv.org/abs/2612.08402v1",
-      "pdf": "https://arxiv.org/pdf/2612.08402v1",
+      "record": "https://doi.org/10.48550/arxiv.2612.08402",
+      "pdf": "https://arxiv.org/pdf/2612.08402",
       "abstract": "The broad introduction of generative AI into popular search engines is reshaping global information access. What happens when these AI summaries are generated in low-quality information environments? We used the natural variation in availability of information for U.S. counties to perform a large-scale audit of Google's AI Overview (AIO) feature of generated search summaries. Issuing 115 civic queries across all 3,000+ U.S. counties at two different time points, we show that Google's AIOs are generated at very high rates even in information-sparse environments, and that summaries generated for lower-resourced counties disproportionately draw on databases and aggregators over local news or government sources. A pre-registered online experiment (N = 1,971) further demonstrates that participants consistently perceive AIOs as more relevant and more credible than traditional search results. AIOs also substantially reduce participants' propensity to click on cited sources. Additionally, our results indicate that, when evaluating AIOs, people may have a harder time distinguishing between high and low-information environments. Together, these findings suggest that AI-based search makes information seem more reliable than traditional search results, and washes out the differences between low- and high-quality information. Generally, while AIOs seem to build on high-quality information when available, they undermine it in two major ways: people are less likely to engage with sources directly, and they may not notice when high-quality information is gone.",
       "levels": [
         "Citation",
@@ -425,8 +504,8 @@
         "User Behavior",
         "Citation & Provenance"
       ],
-      "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "source": "OpenAlex",
+      "first_detected": "2026-12-12"
     },
     {
       "id": "doi-10.48550/arxiv.2612.05157",
@@ -485,7 +564,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-10"
+      "first_detected": "2026-12-12"
     },
     {
       "id": "doi-10.1108/ajim-06-2026-0601",
@@ -3748,7 +3827,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-10"
+      "first_detected": "2026-12-12"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -4087,7 +4166,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-12"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -4998,16 +5077,16 @@
       "first_detected": "2026-12-11"
     },
     {
-      "id": "doi-10.5281/zenodo.21842410",
+      "id": "doi-10.13140/rg.2.2.36059.12325",
       "title": "The Person Entity Confidence Gap: A Knowledge Panel Taxonomy Across 1,005 US Personal Injury Attorneys and Law Firms in the AI Search Era",
       "authors": [
         "Bahzad Hussain"
       ],
       "date": "2026-08-05",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue": "OpenAlex indexed work",
       "type": "Article",
-      "doi": "10.5281/zenodo.21842410",
-      "record": "https://doi.org/10.5281/zenodo.21842410",
+      "doi": "10.13140/rg.2.2.36059.12325",
+      "record": "https://doi.org/10.13140/rg.2.2.36059.12325",
       "pdf": "https://zenodo.org/records/21842411/files/Person%20Entity%20Confidence%20Gap%20-%201005%20Personal%20Injury%20Attorneys%20and%20Firms%20Study%20by%20Behzad%20Hussain.pdf",
       "abstract": "The transition from ranking-based search to entity-based retrieval has changed what \"visibility\" means for a personal injury law firm on Google. A firm can rank on Page 1 for its target keywords while its managing partner remains absent from Google's Knowledge Graph as a first-class person entity. This paper audits the state of Person Entity recognition across the top-ranking US personal injury legal vertical and quantifies the business consequences. Using a sample of 1,005 top-ranking firms across 51 US markets, we identify the managing partner of each firm via LLM-assisted disambiguation of Google SERP results, audit whether a Knowledge Panel surfaces at the partner-name query, classify each panel into a Person Entity Panel, a Local Business Panel, or a minimal-attribute panel, and enrich each result with external corpus signals (Wikipedia article presence and size, Google Books authorship, national-publisher news coverage) plus each firm's schema-completeness score. We further merge in third-party monthly organic-traffic estimates for the same 1,005 firms and test whether Knowledge Panel class predicts firm-site traffic under rank-controlled and multivariable-regression conditions. Only 3.5% (35 of 1,005) of the firms surface a Person Entity Panel with biographical attributes; 16.4% (165) surface a Local Business Panel keyed to the partner's name; the remaining 80% surface no panel. Among the 35 Person Entity Panel holders, 67.6% anchor on a Wikipedia article as the canonical description source and 59.5% show top-10 news hits from a major national publisher, versus 32.7% for a matched no-panel control. Schema markup adoption does not meaningfully predict Person Entity Panel presence; the strongest on-page schema signal is Person nested inside Organization at 1.54x lift. Ten of the most schema-complete firms in the sample deploy the full entity-signal schema stack and still have no Person Entity Panel, only one of them has a Wikipedia article for the managing partner, and even that one has no panel. Person Entity Panel presence is associated with a 2.95x organic-traffic multiplier under rank and schema controls (Mann-Whitney p = 0.0003), while Local Business Panels are associated with a 32% organic-traffic deficit versus no-panel firms at the same rank tier (Mann-Whitney p = 0.0023), the zero-click cannibalization effect made visible for the legal vertical. We locate these findings inside Google's own patent record on Knowledge Panel triggering and corroboration, formalize a Brand Context Optimization maturity model that maps observed corpus-signal patterns onto expected AI Visibility outcomes, and offer a prioritized recommendation set for firms targeting Person Entity Confidence and AI Visibility across Google AI Overviews, ChatGPT, Perplexity, Gemini, and Claude research surfaces.",
       "levels": [
@@ -5028,7 +5107,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-10"
+      "first_detected": "2026-12-12"
     },
     {
       "id": "doi-10.5281/zenodo.21783755",
