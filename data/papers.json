@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T21:07:05+08:00",
-  "new_in_latest_scan": 3,
+  "last_updated": "2026-12-13T18:58:21+08:00",
+  "new_in_latest_scan": 0,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
     {
@@ -4166,7 +4166,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-12"
+      "first_detected": "2026-12-13"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
