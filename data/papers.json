@@ -1,8 +1,113 @@
 {
-  "last_updated": "2026-12-13T18:58:21+08:00",
-  "new_in_latest_scan": 0,
+  "last_updated": "2026-12-14T19:45:13+08:00",
+  "new_in_latest_scan": 4,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.5281/zenodo.25152752",
+      "title": "AI Search Visibility Statistics for Local Businesses 2027: 178 Sourced Figures",
+      "authors": [
+        "Anthony Peacock"
+      ],
+      "date": "2026-12-13",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25152752",
+      "record": "https://doi.org/10.5281/zenodo.25152752",
+      "pdf": "",
+      "abstract": "178 sourced statistics on how people use ChatGPT, Gemini and Google AI Overviews to find local businesses, plus fake review and fake listing data. Every figure was checked live against its primary source. Research was AI-assisted, and AI Verified's research team contributed. Online version with charts and CSV data: https://aiverified.io/ai-search-visibility-statistics/",
+      "levels": [
+        "Citation"
+      ],
+      "domains": [
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-14"
+    },
+    {
+      "id": "doi-10.17605/osf.io/2q7wc",
+      "title": "Signal Cost Compression on Google Search: a 29-week panel of 3,024 queries, a four-market comparison and AI Overview citations (SCCT Studies 2 and 4)",
+      "authors": [
+        "Shamim Mustafa Mahmood"
+      ],
+      "date": "2026-12-13",
+      "venue": "Open Science Framework",
+      "type": "Study-Registration",
+      "doi": "10.17605/osf.io/2q7wc",
+      "record": "https://doi.org/10.17605/osf.io/2q7wc",
+      "pdf": "",
+      "abstract": "Signal Cost Compression Theory (SCCT) predicts that when generative AI makes some quality signals cheap to produce, an adaptive ranking engine moves weight to signals that stay costly: first-hand experience, entity authority, audience satisfaction and new information. Study 1 (completed; simulation only) derived these predictions. This registration fixes the field tests on Google Search in the United States: a stratified panel of 3,024 queries, each searched once in December 2026 (the confirmatory round) and about every four weeks after that to 28 June 2027, with 756 of them also searched once from the United Kingdom, Saudi Arabia and Malaysia, the pages that rank and that Google's AI Overviews cite, and the analytics of consenting partner websites since January 2023.",
+      "levels": [
+        "Citation"
+      ],
+      "domains": [
+        "Finance & Economics"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-14"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25118946",
+      "title": "How an Established Dubai Business Can Win Google and AI Search in 2027: A Practitioner Brief on 14 Web-Mention and Backlink Plays",
+      "authors": [
+        "Luis C. Perez"
+      ],
+      "date": "2026-12-12",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Other",
+      "doi": "10.5281/zenodo.25118946",
+      "record": "https://doi.org/10.5281/zenodo.25118946",
+      "pdf": "",
+      "abstract": "Buyers increasingly ask ChatGPT, Perplexity and Google's AI Overviews which businesses to contact. This brief sets out a practical plan for established Dubai businesses to become one of the names those tools surface in 2027. It adapts a 14-play backlink and web-mention playbook published by @borjafat on X. The brief reports one external finding: Ahrefs studied 75,000 brands and found that web mentions correlated with appearing in Google's AI Overviews at 0.664, against 0.218 for backlinks, roughly three times stronger. That is correlation, not proof of cause. The plays are run by an agent that finds opportunities and drafts outreach, and a human who reviews and sends. This brief claims no outcome data from Aniram client work.",
+      "levels": [
+        "Content",
+        "Citation"
+      ],
+      "domains": [
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "General AIO"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-14"
+    },
+    {
+      "id": "openalex-W7251545275",
+      "title": "Blurring the Line Between Advice and Advertising: Consumer Responses to Sponsored Content in GenAI Search",
+      "authors": [
+        "Rahul Bharadwaj",
+        "Matthew Jensen"
+      ],
+      "date": "2026-12-12",
+      "venue": "AIS Electronic Library (AISeL)",
+      "type": "Article",
+      "doi": "",
+      "record": "https://openalex.org/W7251545275",
+      "pdf": "https://aisel.aisnet.org/context/sighci2026/article/1035/viewcontent/SIGHCI2026_Paper_52.pdf",
+      "abstract": "Major platforms (e.g., Google, OpenAI) are piloting and expanding the presence of sponsored content in generative AI (GenAI) search. These platforms collapse search, ranking, and recommendation into an authoritative, personalized response and make sponsored content especially difficult to perceive and interpret. Regulatory bodies require disclosure of sponsored content. However, it remains unclear how disclosures should appear and what consumer reactions will be. Grounded in the Persuasion Knowledge Model (PKM), across two studies we examine how sponsorship disclosure timing shape consumers’ reactions to persuasive content, and how personalization influences and moderates these effects. Our findings will advance understanding of consumer persuasion in GenAI-mediated environments and inform platform design and transparency practices.",
+      "levels": [
+        "Content"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Law & Public Policy"
+      ],
+      "topics": [
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-14"
+    },
     {
       "id": "doi-10.5281/zenodo.25086839",
       "title": "AI Citation Index: Which Sources AI Tools Cite for B2B Buying Questions (December 2026)",
@@ -39,7 +144,7 @@
       "type": "Report",
       "doi": "10.5281/zenodo.25086841",
       "record": "https://doi.org/10.5281/zenodo.25086841",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/25086842/files/ai-recommends-pr-agencies-nov2026.pdf",
       "abstract": "We asked ChatGPT (with web search) and Google AI Overviews, logged out, 12 questions a marketing or communications lead might ask when choosing a PR agency, three each for enterprise tech, fintech, healthtech and cybersecurity. Across 24 answers, 61 agencies were named and 122 sources cited (November 20, 2026). Key finding: when an AI tool cited an agency's own web page, it recommended that agency in the same answer 81% of the time (30 of 37 cases). The top 10 agencies took 43% of all mentions, and no agency appeared in every answer. Pages published by PR agencies made up 62% of Google AI Overviews' sources and 42% of ChatGPT's. The author runs a PR agency; the conflict of interest and its citation counts are disclosed in the report. Online version with full tables: https://www.jamcopr.com/ai-recommended-pr-agencies-studyMonthly AI Citation Index: https://www.jamcopr.com/ai-pr-agency-studyMiddle East edition: https://www.jamcopr.com/ai-citation-index-middle-east",
       "levels": [
         "Citation"
@@ -52,7 +157,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-12"
+      "first_detected": "2026-12-14"
     },
     {
       "id": "doi-10.5281/zenodo.25076610",
@@ -80,7 +185,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-12"
+      "first_detected": "2026-12-14"
     },
     {
       "id": "doi-10.5281/zenodo.25024734",
@@ -105,7 +210,7 @@
         "General AIO"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-12"
+      "first_detected": "2026-12-14"
     },
     {
       "id": "doi-10.5281/zenodo.24990440",
@@ -130,7 +235,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-12"
+      "first_detected": "2026-12-14"
     },
     {
       "id": "doi-10.5281/zenodo.25025602",
@@ -159,7 +264,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-12"
+      "first_detected": "2026-12-14"
     },
     {
       "id": "doi-10.5281/zenodo.25013060",
@@ -187,7 +292,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-12"
+      "first_detected": "2026-12-14"
     },
     {
       "id": "doi-10.5281/zenodo.24980927",
@@ -220,7 +325,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-12"
+      "first_detected": "2026-12-14"
     },
     {
       "id": "doi-10.5281/zenodo.24952114",
@@ -308,7 +413,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-12"
+      "first_detected": "2026-12-14"
     },
     {
       "id": "doi-10.5281/zenodo.24924101",
@@ -3827,7 +3932,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-12"
+      "first_detected": "2026-12-14"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -4166,7 +4271,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-13"
+      "first_detected": "2026-12-14"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -5107,7 +5212,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-12"
+      "first_detected": "2026-12-14"
     },
     {
       "id": "doi-10.5281/zenodo.21783755",
