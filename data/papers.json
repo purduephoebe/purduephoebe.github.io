@@ -1,8 +1,63 @@
 {
-  "last_updated": "2026-12-14T19:45:13+08:00",
-  "new_in_latest_scan": 4,
+  "last_updated": "2026-12-16T01:47:05+08:00",
+  "new_in_latest_scan": 2,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.6084/m9.figshare.35319445",
+      "title": "Independent Hotels Digital Presence 2026: Website, Google Business Profile, Review and AI Assistant Indicators for 497 Hotels in Five Mediterranean Destinations (Aggregated Dataset)",
+      "authors": [
+        "Metehan Karataş"
+      ],
+      "date": "2026-12-14",
+      "venue": "Figshare",
+      "type": "Dataset",
+      "doi": "10.6084/m9.figshare.35319445",
+      "record": "https://doi.org/10.6084/m9.figshare.35319445",
+      "pdf": "",
+      "abstract": "Aggregated, region-level results of a December 2026 field study of 497 independent hotels in five destinations: Crete (Greece), Puglia (Italy), Andalusia (Spain), Algarve and Madeira (Portugal), and the Aegean and Mediterranean coast of Türkiye. The file covers website crawl checks (HTTPS, booking button and engine, schema.org Hotel, JSON-LD, hreflang, llms.txt, robots.txt rules for AI crawlers), Google PageSpeed Insights mobile tests, Google Business Profile attributes, 8,678 Google reviews and reply behaviour, Google AI Overviews for destination queries, and answers from five AI assistants (ChatGPT, Gemini, Grok, Perplexity, Claude) asked where to book each hotel. No hotel is named; only counts, shares and medians are given. Columns: section, group, metric, numerator, denominator, percent, value. See README.md for definitions. Related book: Book Direct in the Age of AI Search (MK Yeni Medya, 2026), https://www.mkyenimedya.com/english/library/",
+      "levels": [
+        "Content"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Travel, Local & Lifestyle"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Information Literacy"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-16"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25188443",
+      "title": "Local Recommendation Share (LRS): The Official Serpworks Metric for AI Local Search",
+      "authors": [
+        "Raza Ahmed Khan"
+      ],
+      "date": "2026-12-14",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25188443",
+      "record": "https://doi.org/10.5281/zenodo.25188443",
+      "pdf": "",
+      "abstract": "Local Recommendation Share (LRS) is a local SEO measurement metric developed by Serpworks to measure the percentage of valid AI search checks in which a specific local business is recommended. This technical publication establishes the official definition, calculation formula, eligibility criteria, measurement methodology, practical applications and limitations of LRS. It also explains its implementation within Serpworks Local Predator and its relationship with traditional Google Maps ranking measurements. LRS provides a complementary framework for investigating AI recommendation visibility across keywords, geographical locations and search surfaces. Independent validation remains an objective of ongoing research. Original publication: https://serpworks.com/local-seo-research/local-recommendation-share/ Researcher: https://serpworks.com/local-seo-researcher/raza-ahmed-khan/",
+      "levels": [
+        "Presentation"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Science & Technology",
+        "Travel, Local & Lifestyle"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-16"
+    },
     {
       "id": "doi-10.5281/zenodo.25152752",
       "title": "AI Search Visibility Statistics for Local Businesses 2027: 178 Sourced Figures",
@@ -14,7 +69,7 @@
       "type": "Report",
       "doi": "10.5281/zenodo.25152752",
       "record": "https://doi.org/10.5281/zenodo.25152752",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/25152753/files/ai-search-visibility-statistics-report-2027%20(1).pdf",
       "abstract": "178 sourced statistics on how people use ChatGPT, Gemini and Google AI Overviews to find local businesses, plus fake review and fake listing data. Every figure was checked live against its primary source. Research was AI-assisted, and AI Verified's research team contributed. Online version with charts and CSV data: https://aiverified.io/ai-search-visibility-statistics/",
       "levels": [
         "Citation"
@@ -26,7 +81,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-14"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.17605/osf.io/2q7wc",
@@ -79,7 +134,7 @@
         "General AIO"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-14"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "openalex-W7251545275",
@@ -157,7 +212,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-14"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.5281/zenodo.25076610",
@@ -185,7 +240,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-14"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.5281/zenodo.25024734",
@@ -210,7 +265,7 @@
         "General AIO"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-14"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.5281/zenodo.24990440",
@@ -235,7 +290,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-14"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.5281/zenodo.25025602",
@@ -264,7 +319,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-14"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.5281/zenodo.25013060",
@@ -292,7 +347,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-14"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.5281/zenodo.24980927",
@@ -583,7 +638,7 @@
       "first_detected": "2026-12-10"
     },
     {
-      "id": "doi-10.48550/arxiv.2612.08402",
+      "id": "arxiv-2612.08402v1",
       "title": "Generative AI search boosts perceived result quality regardless of the underlying information availability",
       "authors": [
         "Marianne Aubin Le Quéré",
@@ -595,8 +650,8 @@
       "venue": "arXiv",
       "type": "Preprint",
       "doi": "10.48550/arxiv.2612.08402",
-      "record": "https://doi.org/10.48550/arxiv.2612.08402",
-      "pdf": "https://arxiv.org/pdf/2612.08402",
+      "record": "http://arxiv.org/abs/2612.08402v1",
+      "pdf": "https://arxiv.org/pdf/2612.08402v1",
       "abstract": "The broad introduction of generative AI into popular search engines is reshaping global information access. What happens when these AI summaries are generated in low-quality information environments? We used the natural variation in availability of information for U.S. counties to perform a large-scale audit of Google's AI Overview (AIO) feature of generated search summaries. Issuing 115 civic queries across all 3,000+ U.S. counties at two different time points, we show that Google's AIOs are generated at very high rates even in information-sparse environments, and that summaries generated for lower-resourced counties disproportionately draw on databases and aggregators over local news or government sources. A pre-registered online experiment (N = 1,971) further demonstrates that participants consistently perceive AIOs as more relevant and more credible than traditional search results. AIOs also substantially reduce participants' propensity to click on cited sources. Additionally, our results indicate that, when evaluating AIOs, people may have a harder time distinguishing between high and low-information environments. Together, these findings suggest that AI-based search makes information seem more reliable than traditional search results, and washes out the differences between low- and high-quality information. Generally, while AIOs seem to build on high-quality information when available, they undermine it in two major ways: people are less likely to engage with sources directly, and they may not notice when high-quality information is gone.",
       "levels": [
         "Citation",
@@ -609,8 +664,8 @@
         "User Behavior",
         "Citation & Provenance"
       ],
-      "source": "OpenAlex",
-      "first_detected": "2026-12-12"
+      "source": "arXiv",
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.48550/arxiv.2612.05157",
@@ -1158,7 +1213,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.5281/zenodo.24546712",
@@ -1214,7 +1269,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.5281/zenodo.24514048",
@@ -2066,7 +2121,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.5281/zenodo.24191025",
@@ -2398,7 +2453,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.5281/zenodo.23996780",
@@ -2977,7 +3032,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "arxiv-2610.40164v1",
@@ -3009,7 +3064,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.5281/zenodo.23740428",
@@ -3913,7 +3968,7 @@
         "Arun Kumar"
       ],
       "date": "2026-10-08",
-      "venue": "Advances in intelligent systems research/Advances in Intelligent Systems Research",
+      "venue": "Advances in Intelligent Systems Research",
       "type": "Book-Chapter",
       "doi": "10.2991/978-94-6239-789-7_52",
       "record": "https://doi.org/10.2991/978-94-6239-789-7_52",
@@ -3932,7 +3987,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-14"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -4271,7 +4326,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-14"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -4394,7 +4449,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.5281/zenodo.23028277",
@@ -4768,7 +4823,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.5281/zenodo.22856034",
@@ -4891,7 +4946,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.5281/zenodo.22707850",
@@ -4978,7 +5033,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.65150/ep-jsshrs/v2e9/2026-04",
@@ -5057,7 +5112,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "arxiv-2608.29063v1",
@@ -5089,7 +5144,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "arxiv-2608.18352v1",
@@ -5120,7 +5175,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "arxiv-2609.05463v1",
@@ -5148,7 +5203,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "arxiv-2608.04831v1",
@@ -5179,7 +5234,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.13140/rg.2.2.36059.12325",
@@ -5212,7 +5267,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-14"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.5281/zenodo.21783755",
@@ -5291,7 +5346,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "arxiv-2607.03421v1",
@@ -5328,7 +5383,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.67231/jr22cv71",
@@ -5426,7 +5481,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "pmlr-kakimov26a",
@@ -5486,7 +5541,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "arxiv-2605.14021v2",
@@ -5516,7 +5571,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11",
+      "first_detected": "2026-12-16",
       "domains": [
         "Politics, Government & News",
         "Commerce & Consumer"
@@ -5576,7 +5631,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "arxiv-2604.27790v1",
@@ -5610,7 +5665,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "arxiv-2604.25707v2",
@@ -5638,7 +5693,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "arxiv-2603.29071v1",
@@ -5667,7 +5722,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "arxiv-2603.16138v2",
@@ -5697,7 +5752,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11",
+      "first_detected": "2026-12-16",
       "domains": [
         "Politics, Government & News"
       ]
@@ -5731,7 +5786,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "arxiv-2602.18455v7",
@@ -5758,7 +5813,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "arxiv-2601.22493v2",
@@ -5792,7 +5847,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "arxiv-2602.22221v2",
@@ -5824,7 +5879,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "arxiv-2512.02665v1",
@@ -5853,7 +5908,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "arxiv-2511.12920v4",
@@ -5887,7 +5942,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11",
+      "first_detected": "2026-12-16",
       "domains": [
         "Health & Medicine",
         "Science & Technology"
@@ -5920,7 +5975,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.2196-79961",
@@ -5981,7 +6036,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-11"
+      "first_detected": "2026-12-16"
     },
     {
       "id": "doi-10.3145-thinkepi.2025.e19a08",
