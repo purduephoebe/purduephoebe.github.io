@@ -1,8 +1,65 @@
 {
-  "last_updated": "2026-12-16T01:47:05+08:00",
+  "last_updated": "2026-12-16T18:40:53+08:00",
   "new_in_latest_scan": 2,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.5281/zenodo.25246822",
+      "title": "Local SEO Checklist for Small Businesses in Cumbria",
+      "authors": [
+        "Tim Marston"
+      ],
+      "date": "2026-12-15",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25246822",
+      "record": "https://doi.org/10.5281/zenodo.25246822",
+      "pdf": "",
+      "abstract": "A practical, seven-part checklist for small businesses in Kendal, the South Lakes and across Cumbria who want to be found by local customers on Google, in Maps and in AI search tools. It covers business details, Google Business Profile, reviews, website pages, listings and citations, AI search readiness and a 30-minute monthly routine. Author: Tim Marston, independent SEO consultant, Kendal. Website: https://southlakesseo.co.uk/ LinkedIn: https://www.linkedin.com/company/south-lakes-seo/",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-16"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25246837",
+      "title": "From Google Rankings to AI Recommendations: The Future of SEO, GEO & Digital Marketing",
+      "authors": [
+        "Digital Infusive"
+      ],
+      "date": "2026-12-15",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Other",
+      "doi": "10.5281/zenodo.25246837",
+      "record": "https://doi.org/10.5281/zenodo.25246837",
+      "pdf": "",
+      "abstract": "Online discovery is evolving rapidly. While traditional search engines remain essential, buyers increasingly rely on Google AI Overviews and conversational AI tools for direct answers and vendor comparisons. From Google Rankings to AI Recommendations: The Future of SEO, GEO & Digital Marketing is a 7-page educational guide by Digital Infusive (https://digitalinfusive.com/) for business owners, marketing managers, B2B teams, and digital professionals. Inside, you will learn: How search intent is shifting from fragmented keywords to conversational AI queries Why Technical SEO (crawlability, Core Web Vitals, schema markup, and site architecture) underpins both search and AI retrieval How to build topical authority with B2B content pillars, topic clusters, and internal linking What Generative Engine Optimization (GEO) means in practice, with a before-and-after copy example How to strengthen entity clarity and third-party references for Large Language Models (LLMs) How to combine SEO, GEO, content, PPC, and analytics into a sustainable growth strategy",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Commerce & Consumer",
+        "Education & Academia",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-16"
+    },
     {
       "id": "doi-10.6084/m9.figshare.35319445",
       "title": "Independent Hotels Digital Presence 2026: Website, Google Business Profile, Review and AI Assistant Indicators for 497 Hotels in Five Mediterranean Destinations (Aggregated Dataset)",
@@ -41,7 +98,7 @@
       "type": "Report",
       "doi": "10.5281/zenodo.25188443",
       "record": "https://doi.org/10.5281/zenodo.25188443",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/25188444/files/Serpworks-LRS-Official-Documentation-v1.0-Zenodo.pdf",
       "abstract": "Local Recommendation Share (LRS) is a local SEO measurement metric developed by Serpworks to measure the percentage of valid AI search checks in which a specific local business is recommended. This technical publication establishes the official definition, calculation formula, eligibility criteria, measurement methodology, practical applications and limitations of LRS. It also explains its implementation within Serpworks Local Predator and its relationship with traditional Google Maps ranking measurements. LRS provides a complementary framework for investigating AI recommendation visibility across keywords, geographical locations and search surfaces. Independent validation remains an objective of ongoing research. Original publication: https://serpworks.com/local-seo-research/local-recommendation-share/ Researcher: https://serpworks.com/local-seo-researcher/raza-ahmed-khan/",
       "levels": [
         "Presentation"
