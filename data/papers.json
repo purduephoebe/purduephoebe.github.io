@@ -1,8 +1,34 @@
 {
-  "last_updated": "2026-12-18T11:23:51+08:00",
-  "new_in_latest_scan": 5,
+  "last_updated": "2026-12-19T11:17:48+08:00",
+  "new_in_latest_scan": 1,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.5281/zenodo.25308779",
+      "title": "How Ready Are the World's Top Websites for AI Search? An Audit of 85 Well-Known Websites' AI-Visibility Signals (December 2026)",
+      "authors": [
+        "CiteableAI"
+      ],
+      "date": "2026-12-17",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Article",
+      "doi": "10.5281/zenodo.25308779",
+      "record": "https://doi.org/10.5281/zenodo.25308779",
+      "pdf": "https://zenodo.org/records/25308780/files/zenodo-paper.pdf",
+      "abstract": "We measured the public AI-readiness signals of 85 of the world's best-known websites on 9 December 2026: llms.txt adoption (counted only when the file body is genuine — 14 major platforms return an HTML page with HTTP 200 for /llms.txt, a soft-404 pattern that naive checks miscount), robots.txt policy toward GPTBot, ClaudeBot, PerplexityBot and Google-Extended, Organization schema, JSON-LD, max-image-preview:large and sitemap declaration. Only 31.8% publish a genuine llms.txt; news publishers are the most restrictive toward AI crawlers (60% block GPTBot) and none of the ten publishes llms.txt. Full per-site dataset included (dataset.csv).",
+      "levels": [
+        "Citation"
+      ],
+      "domains": [
+        "Politics, Government & News",
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "SEO & Publishers"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-19"
+    },
     {
       "id": "doi-10.5281/zenodo.25295214",
       "title": "Local Search and AI Answer Visibility for San Antonio Small Businesses: A 2026 Technical Note with a Checklist for 2027",
@@ -14,7 +40,7 @@
       "type": "Article",
       "doi": "10.5281/zenodo.25295214",
       "record": "https://doi.org/10.5281/zenodo.25295214",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/25295215/files/capture-that-media-local-ai-visibility-2026-v1.2.pdf",
       "abstract": "This technical note compiles dated third party research on consumer review behavior, video marketing, click behavior next to AI summaries, AI Overview clickthrough rates, and journalist request platforms, and adds a small first party sample from San Antonio, Texas. The sample is 12 San Antonio marketing buyer questions run through Google AI Overviews and the Duck.ai assistant on November 29, November 30, and December 6, 2026, plus one week of Google Search Console data for one San Antonio agency website. In the two complete runs, most cited domains appeared in only one answer (33 of 45 leading domains in the November 29 Google AI Overview run and 23 of 34 in the December 6 Duck.ai run, as reported by the capture). Agency directories and ranking platforms appeared in 8 of 12 Duck.ai answers, and single business citations were few. In the Search Console week of November 29 to December 5, 2026, 4,303 of 4,313 impressions (99.8 percent) landed on the study site's home page. The note offers a practice checklist for 2027 and states its limits. It is a technical note based on a small dated sample, not a benchmark study, and it reports no 2027 data. Limits: The answer panel uses 12 questions in one category and five engine runs, of which two captured answers for all 12 questions. Results are not statistically generalizable. The unique domain counts (33 of 45 and 23 of 34) are as reported by the capture and cannot be recomputed from the companion file. Duck.ai is a free stand in and does not represent ChatGPT or other assistants. The Search Console sample covers one site, operated by the author's company, for one week and its prior week. The checklist is a set of suggested practices. The note does not measure whether any item improves visibility. Companion file: ctm-san-antonio-ai-visibility-panel-2026-anonymized-v1.2.csv (in the same deposit).",
       "levels": [
         "Citation",
@@ -33,7 +59,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.5281/zenodo.25280299",
@@ -46,7 +72,7 @@
       "type": "Article",
       "doi": "10.5281/zenodo.25280299",
       "record": "https://doi.org/10.5281/zenodo.25280299",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/25280300/files/The%20Sovereignty%20of%20Interpretation%20-%20Alexandra%20Cary.pdf",
       "abstract": "In January 2026, Google removed artificial intelligence-generated summaries from certain health searches following concerns that they provided misleading information about liver blood tests. The summaries presented reference ranges without adequately explaining how their interpretation depended on individual circumstances. A person could receive numerically accurate information and still draw an inappropriate conclusion about their health. Research examining more than 1,500 pregnancy and baby-care searches identified a related problem. When Google's AI Overviews and conventional featured snippets appeared together, their answers were inconsistent in approximately one-third of cases. Sometimes the differences concerned numerical details; sometimes they exposed important conditions omitted from one or both accounts. The presence of a second answer made discrepancies visible that an apparently complete summary could otherwise conceal. The Sovereignty of Interpretation: Artificial Intelligence and the Conditions of Independent Discovery examines the relationship between technological access to information and the independent capacity to discover, examine and interpret reality. Its governing proposition is that the availability of accurate answers does not establish that people retain the practical means of finding what those answers omit. The paper distinguishes the existence of knowledge from its discoverability, the accuracy of an answer from its adequacy, and the experience of discovery from contact with independently available evidence. It develops interpretive sovereignty as the capacity to investigate reality without depending exclusively on another intelligence's representation of it. This does not require rejecting technological mediation. It requires preserving routes through which evidence, alternative explanations and unforeseen questions can enter an inquiry beyond the selections of a single intermediary. Several empirical investigations examine how artificial intelligence can simultaneously enlarge intellectual activity and narrow exposure to information. Research involving more than 200,000 ChatGPT conversations found that generative AI supported many requests ordinary search engines could not answer, thereby broadening the kinds of questions people could pursue. For conventionally searchable questions, however, search results generally covered a somewhat wider semantic range than individual AI responses. Separate studies comparing conventional Google Search, AI Overviews and Gemini found substantial differences in the sources returned for identical questions. Another investigation found that cited sources did not necessarily contribute proportionately to the summaries presented to readers. Information may therefore be excluded at several points between the searchable collection and the final answer, including retrieval, ranking, citation and synthesis. The existence of a citation does not independently establish that the source's relevant qualifications shaped the resulting interpretation. A randomized field experiment examining Google AI Overviews found that their presence reduced visits to external websites by approximately 40 percent on affected searches. Users nevertheless reported similar satisfaction, perceived quality and ease of searching. The findings establish a change in information-seeking behavior without demonstrating a corresponding decline in understanding. A separate study of exploratory research found that participants using AI systems reported a sense of unexpected discovery comparable to that of conventional search users, while encountering less independently retrieved material and opening substantially fewer sources. These investigations distinguish the convenience and subjective completeness of an information experience from the range of evidence actually encountered. They do not establish that AI necessarily prevents serendipitous discovery or that reduced browsing is always harmful. The analysis develops epistemic enclosure to describe a possible condition in which reliance on an intermediary grows until the means of discovering its omissions also depend on that intermediary. A system may answer questions accurately while shaping the subsequent questions its users think to ask. Continued reliance may reduce the use of independent routes through which unexpected evidence or competing interpretations could emerge. The paper distinguishes helpful mediation, concentrated mediation and enclosure, emphasizing that dependence on a principal information source does not itself establish loss of independence. The decisive condition arises when the user can no longer practically discover what that source has excluded without returning to the same source. The complete development of this condition remains theoretical; the cited studies demonstrate particular mechanisms but do not establish a longitudinal progression into epistemic enclosure. A clinical literature-search investigation provides an especially consequential example of incomplete discovery. In cardiology, an AI-assisted search tool returned a high proportion of relevant publications while identifying only approximately two-fifths of the studies included in independently prepared systematic reviews. Some omitted studies were considered important evidence. The AI tool also retrieved relevant studies absent from those reviews, demonstrating that neither method established the completeness of the other. The differences became visible because an independently assembled body of evidence existed for comparison. The paper develops eight provisions for preserving interpretive sovereignty: independent sources, multiple routes to evidence, competing accounts, traceable origins, opportunities for unexpected encounters, detectable omissions, recoverability and freedom to form one's own conclusions. These provisions concern the conditions of inquiry rather than a numerical measure of AI accuracy. Artificial intelligence can greatly expand access to answers while leaving the independence of discovery unresolved. The freedom to think independently requires the continued possibility of discovering something independently.",
       "levels": [
         "Content",
@@ -68,7 +94,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.21203/rs.3.rs-12117058/v1",
@@ -95,7 +121,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.5281/zenodo.25277443",
@@ -108,7 +134,7 @@
       "type": "Article",
       "doi": "10.5281/zenodo.25277443",
       "record": "https://doi.org/10.5281/zenodo.25277443",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/25277444/files/ASG01_Page-One-Is-Not-the-Answer_v1.1_Viveka-Mohan-Das.pdf",
       "abstract": "Many businesses still measure their online standing by where they rank on the first page of Google. Answer engines now place a written summary above, or instead of, that list. Our hypothesis is that ranking on the first page and being cited in an AI answer are two separate records, so a good ranking does not ensure a citation. The evidence supports it. The paper synthesises eight external studies, two of them peer reviewed, adds our own working paper on why AI recognition lags behind website work, and runs no new experiment. A peer-reviewed measurement of Google AI Overviews, built on 55,393 trending queries collected from a United States vantage point, found that 29.8% of the domains cited in AI Overviews did not appear anywhere on the first page of results shown beside them. A preprint comparing six AI search engines with Google and Bing found that 37% of cited domains appeared only in the AI engines. Two further preprints show that AI systems favour particular source types, such as news outlets and independent reviewers, in ways that differ by engine. Four newer studies look past the list: AI tools cited only a small share of the pages they retrieved, a page at the top of what a model read carried far more weight than the same page lower down, and people trusted answers with references even when a reference was broken. The evidence has limits: trending queries only, mostly United States samples, one search product in the strongest study, and preprints for most of the rest. The author's working paper (not peer reviewed) suggests why the second list is slow to change: across fifty technology companies, outside mentions tended to grow before AI tools began to recognise a company, in 28 of the 33 cases where both could be dated. The practical step is simple. For any question that matters to a business, compare the pages that rank with the sources the AI answer actually cites. The gap between the two lists is the work.",
       "levels": [
         "Citation"
@@ -125,7 +151,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.5281/zenodo.25246822",
@@ -152,7 +178,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.5281/zenodo.25246837",
@@ -182,7 +208,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.1344/bid2026.57.08",
@@ -208,7 +234,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.6084/m9.figshare.35319445",
@@ -235,7 +261,7 @@
         "Information Literacy"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.5281/zenodo.25188443",
@@ -263,7 +289,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.5281/zenodo.25152752",
@@ -288,7 +314,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.17605/osf.io/2q7wc",
@@ -872,7 +898,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.48550/arxiv.2612.05157",
@@ -1420,7 +1446,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.5281/zenodo.24546712",
@@ -1476,7 +1502,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.5281/zenodo.24514048",
@@ -2328,7 +2354,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.5281/zenodo.24191025",
@@ -2660,7 +2686,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.5281/zenodo.23996780",
@@ -3239,7 +3265,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "arxiv-2610.40164v1",
@@ -3271,7 +3297,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.5281/zenodo.23740428",
@@ -4194,7 +4220,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -4533,7 +4559,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -4656,7 +4682,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.5281/zenodo.23028277",
@@ -5030,7 +5056,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.5281/zenodo.22856034",
@@ -5153,7 +5179,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.5281/zenodo.22707850",
@@ -5240,7 +5266,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.65150/ep-jsshrs/v2e9/2026-04",
@@ -5319,7 +5345,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "arxiv-2608.29063v1",
@@ -5351,7 +5377,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "arxiv-2608.18352v1",
@@ -5382,7 +5408,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "arxiv-2609.05463v1",
@@ -5410,7 +5436,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "arxiv-2608.04831v1",
@@ -5441,7 +5467,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.13140/rg.2.2.36059.12325",
@@ -5474,7 +5500,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.5281/zenodo.21783755",
@@ -5553,7 +5579,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "arxiv-2607.03421v1",
@@ -5590,7 +5616,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.67231/jr22cv71",
@@ -5688,7 +5714,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "pmlr-kakimov26a",
@@ -5748,7 +5774,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "arxiv-2605.14021v2",
@@ -5778,7 +5804,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18",
+      "first_detected": "2026-12-19",
       "domains": [
         "Politics, Government & News",
         "Commerce & Consumer"
@@ -5838,7 +5864,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "arxiv-2604.27790v1",
@@ -5872,7 +5898,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "arxiv-2604.25707v2",
@@ -5900,7 +5926,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "arxiv-2603.29071v1",
@@ -5929,7 +5955,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "arxiv-2603.16138v2",
@@ -5959,7 +5985,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18",
+      "first_detected": "2026-12-19",
       "domains": [
         "Politics, Government & News"
       ]
@@ -5993,7 +6019,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "arxiv-2602.18455v7",
@@ -6020,7 +6046,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "arxiv-2601.22493v2",
@@ -6054,7 +6080,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "arxiv-2602.22221v2",
@@ -6086,7 +6112,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "arxiv-2512.02665v1",
@@ -6115,7 +6141,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "arxiv-2511.12920v4",
@@ -6149,7 +6175,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18",
+      "first_detected": "2026-12-19",
       "domains": [
         "Health & Medicine",
         "Science & Technology"
@@ -6182,7 +6208,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.2196-79961",
@@ -6243,7 +6269,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-18"
+      "first_detected": "2026-12-19"
     },
     {
       "id": "doi-10.3145-thinkepi.2025.e19a08",
