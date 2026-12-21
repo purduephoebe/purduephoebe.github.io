@@ -1,8 +1,62 @@
 {
-  "last_updated": "2026-12-20T10:58:47+08:00",
-  "new_in_latest_scan": 0,
+  "last_updated": "2026-12-21T11:19:34+08:00",
+  "new_in_latest_scan": 2,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.5281/zenodo.25433672",
+      "title": "Own Your Suburb: The Australian Tradie's Playbook for Ranking #1 on Google Maps and AI Search",
+      "authors": [
+        "Isaac Bilokin"
+      ],
+      "date": "2026-12-20",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Book",
+      "doi": "10.5281/zenodo.25433672",
+      "record": "https://doi.org/10.5281/zenodo.25433672",
+      "pdf": "",
+      "abstract": "Own Your Suburb: The Australian Tradie's Playbook for Ranking #1 on Google Maps and AI Search (First Edition, December 2026, 38 pages) by Isaac Bilokin, Founder of Isaac Ranks. A practical, no-jargon playbook for Australian tradies and local service businesses covering how customers find tradies today, how the Google Map Pack works, setting up a Google Business Profile that ranks, winning reviews, building a website that converts calls, finding the searches worth winning, local citations and links, getting recommended by ChatGPT and AI search, tracking what matters, a 90-day action plan, real results, and common mistakes that cost tradies jobs. About the Author:Isaac Bilokin is a Brisbane local SEO consultant and the founder of Isaac Ranks. He has worked in internet marketing since 2018, starting in performance marketing before ranking his own car detailing business, Isaac's Pro Detailing, which AI tools now name as the best mobile ceramic coater on the Sunshine Coast. He has ranked a Toowoomba car detailing site to #1 and runs one package, Local Domination, for trades across Australia, taking one client per trade per city. He teaches rank and rent on YouTube as @IsaacRanksAU. Publisher: Isaac Ranks, Brisbane, Queensland, Australia (ABN 24 806 518 029). Website: https://isaacranks.com.au/Author profile: https://isaacranks.com.au/aboutYouTube: https://www.youtube.com/@IsaacRanksAU",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-21"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25401654",
+      "title": "AI Crawler Access and Search Readiness on 100 Northern Virginia Business Websites",
+      "authors": [
+        "Tim Sumer"
+      ],
+      "date": "2026-12-19",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25401654",
+      "record": "https://doi.org/10.5281/zenodo.25401654",
+      "pdf": "",
+      "abstract": "This report looks at whether local business websites in Northern Virginia let AI crawlers in, and whether they have the basics that help search engines and AI tools understand a business. We checked 100 websites from Google Maps results across nine cities and ten industries on December 18, 2026. Of the 97 sites that opened for our crawler, 4 (4.1%) block at least one of nine AI crawlers in robots.txt, and 1 blocks an AI search crawler. Business schema is missing from 45 homepages (46.4%). An llms.txt file is present on 40 sites (41.2%). Fewer than half of the sites (45 of 97) have all six basics we checked. The record includes the report, the site-level results without business names, web addresses or cities, and totals by city. The sample comes from Google Maps and is not a random sample of every business in the region. Robots.txt does not show blocks set in a firewall. Published by USA Marketing Pros, a web design and SEO agency in Arlington, Virginia. Check your own website with the free AI Visibility Checker.",
+      "levels": [
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics"
+      ],
+      "topics": [
+        "SEO & Publishers"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-21"
+    },
     {
       "id": "doi-10.5281/zenodo.25308779",
       "title": "How Ready Are the World's Top Websites for AI Search? An Audit of 85 Well-Known Websites' AI-Visibility Signals (December 2026)",
@@ -27,7 +81,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.5281/zenodo.25295214",
@@ -59,7 +113,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.5281/zenodo.25280299",
@@ -94,7 +148,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.21203/rs.3.rs-12117058/v1",
@@ -121,7 +175,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.5281/zenodo.25277443",
@@ -151,7 +205,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.5281/zenodo.25246822",
@@ -208,7 +262,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.1344/bid2026.57.08",
@@ -898,7 +952,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.48550/arxiv.2612.05157",
@@ -1446,7 +1500,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.5281/zenodo.24546712",
@@ -1502,7 +1556,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.5281/zenodo.24514048",
@@ -2354,7 +2408,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.5281/zenodo.24191025",
@@ -2686,7 +2740,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.5281/zenodo.23996780",
@@ -3265,7 +3319,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "arxiv-2610.40164v1",
@@ -3297,7 +3351,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.5281/zenodo.23740428",
@@ -4220,7 +4274,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -4559,7 +4613,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -4682,7 +4736,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.5281/zenodo.23028277",
@@ -5056,7 +5110,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.5281/zenodo.22856034",
@@ -5179,7 +5233,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.5281/zenodo.22707850",
@@ -5266,7 +5320,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.65150/ep-jsshrs/v2e9/2026-04",
@@ -5345,7 +5399,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "arxiv-2608.29063v1",
@@ -5377,7 +5431,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "arxiv-2608.18352v1",
@@ -5408,7 +5462,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "arxiv-2609.05463v1",
@@ -5436,7 +5490,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "arxiv-2608.04831v1",
@@ -5467,7 +5521,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.13140/rg.2.2.36059.12325",
@@ -5500,7 +5554,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.5281/zenodo.21783755",
@@ -5579,7 +5633,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "arxiv-2607.03421v1",
@@ -5616,7 +5670,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.67231/jr22cv71",
@@ -5714,7 +5768,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "pmlr-kakimov26a",
@@ -5774,7 +5828,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "arxiv-2605.14021v2",
@@ -5804,7 +5858,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20",
+      "first_detected": "2026-12-21",
       "domains": [
         "Politics, Government & News",
         "Commerce & Consumer"
@@ -5864,7 +5918,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "arxiv-2604.27790v1",
@@ -5898,7 +5952,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "arxiv-2604.25707v2",
@@ -5926,7 +5980,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "arxiv-2603.29071v1",
@@ -5955,7 +6009,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "arxiv-2603.16138v2",
@@ -5985,7 +6039,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20",
+      "first_detected": "2026-12-21",
       "domains": [
         "Politics, Government & News"
       ]
@@ -6019,7 +6073,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "arxiv-2602.18455v7",
@@ -6046,7 +6100,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "arxiv-2601.22493v2",
@@ -6080,7 +6134,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "arxiv-2602.22221v2",
@@ -6112,7 +6166,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "arxiv-2512.02665v1",
@@ -6141,7 +6195,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "arxiv-2511.12920v4",
@@ -6175,7 +6229,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20",
+      "first_detected": "2026-12-21",
       "domains": [
         "Health & Medicine",
         "Science & Technology"
@@ -6208,7 +6262,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.2196-79961",
@@ -6269,7 +6323,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-20"
+      "first_detected": "2026-12-21"
     },
     {
       "id": "doi-10.3145-thinkepi.2025.e19a08",
