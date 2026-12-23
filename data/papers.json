@@ -1,8 +1,90 @@
 {
-  "last_updated": "2026-12-22T12:58:45+08:00",
-  "new_in_latest_scan": 1,
+  "last_updated": "2026-12-23T12:11:26+08:00",
+  "new_in_latest_scan": 3,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.5281/zenodo.25475723",
+      "title": "Generative engine optimization (GEO) for local businesses: mentions and recommendations in AI-generated answers — A case study of a headstone manufacturer in Rostov-on-Don, Russia, June 2025–January 2026",
+      "authors": [
+        "ОРКА / ORCA - репутация в сети"
+      ],
+      "date": "2026-12-21",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25475723",
+      "record": "https://doi.org/10.5281/zenodo.25475723",
+      "pdf": "",
+      "abstract": "This case study examines the application of Generative Engine Optimization (GEO) to improve the visibility of a local headstone manufacturer in AI-generated search results and recommendations in Rostov-on-Don, Russia. The project was conducted by ORCA between June 2025 and January 2026. The project focused on how generative AI systems respond to commercial queries related to choosing a local supplier, comparing manufacturers and ordering memorial products. The services examined included Yandex Alice, ChatGPT, Google Gemini, Google AI and Perplexity. The work involved developing service-related content, comparative reviews, industry rankings and video materials, as well as monitoring the presence of the business and project-related publications in AI-generated answers. The reported findings include recommendations of the business in selected responses from Yandex Alice and ChatGPT, as well as mentions in Gemini and Google AI. Some AI-generated responses also referenced comparative reviews and rankings prepared as part of the project. Separate results for Perplexity were not disclosed in the original publication. The report distinguishes three dimensions of AI search visibility: business mentions, source citations and explicit business recommendations. It also proposes a methodology for repeated observations and the assessment of recommendation consistency across generative AI systems. The findings are based on publicly available project information. The absence of complete query logs and repeated measurement data limits the assessment of recommendation frequency and the individual contribution of each content format. This publication is part of the ORCA Case Studies series (ORCA-CS-005, version 1.0). Two complete language editions and a supplementary CSV dataset containing published findings are provided. The client's identity remains confidential.",
+      "levels": [
+        "Query",
+        "Citation"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "Citation & Provenance",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-23"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25480346",
+      "title": "Google Ads, Meta Ads and Microsoft Advertising Case Study: 2026 PPC, ROAS and SEO Results",
+      "authors": [
+        "Ishant Sharma"
+      ],
+      "date": "2026-12-21",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25480346",
+      "record": "https://doi.org/10.5281/zenodo.25480346",
+      "pdf": "",
+      "abstract": "This PPC case study summarises the 2026 pay per click advertising and SEO results of Hustle Marketers, a digital marketing team based in Zirakpur, India, serving ecommerce, local service, SaaS and white label agency clients worldwide. All figures cover 1 January to 20 December 2026 unless stated otherwise. They come directly from live Google Ads, Meta Ads (Facebook and Instagram) and Microsoft Advertising (Bing Ads) accounts, Google Search Console and public review platforms. Key findings for 2026: Total ad spend managed in 2026: about USD 2.4M (Google Ads USD 2.12M, Meta Ads USD 214K, Microsoft Advertising USD 64K). Highest return on ad spend (ROAS) in 2026 for one epoxy flooring brand: 14.5x on Google Ads, 25.8x on Meta Ads and 8.7x on Bing Ads. A UK ecommerce brand reached 17.0x on Google Ads. Meta Ads in 2026: USD 213.7K spend returned USD 1.28M in purchase value, a 6.0x average ROAS across the portfolio. Google Ads across all managed accounts, October 2025 to September 2026: 56.9M impressions, 1.32M clicks, 12.83x Google Shopping ROAS and 10.21x Demand Gen ROAS. These work as real-world Google Ads benchmarks for ecommerce PPC. Ecommerce SEO and AI SEO in 2026: 40+ businesses grew in organic and AI search through answer engine optimization and generative engine optimization. Examples: +474% AI-referred traffic and +45% organic clicks for an anime collectibles store, and 2.4x organic traffic for a CDL driving school. Client reviews in 2026: 36 new reviews (26 on Clutch, 6 on Google, 4 on G2 in the last 12 months), 54 new Upwork contracts and a 99% Upwork Job Success Score. Recognition in 2026: Clutch awards including Clutch Global 2026 and Top PPC Company 2026, and a May 2026 feature in The Tribune. Method and notes: ROAS is platform-reported conversion value divided by cost. Spend in other currencies was converted to USD at the rates the ad platforms report. Totals include white label partner accounts. Client work is covered by non-disclosure agreements, so results are described by industry, not client name. The 14-page digital marketing report includes annotated screenshots from the ad accounts, Search Console and AI search answers (Google AI Mode, ChatGPT and Google AI Overview).",
+      "levels": [
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Commerce & Consumer",
+        "Education & Academia"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-23"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25488906",
+      "title": "Page One on Google, Invisible in AI Search? Six Reasons and What to Investigate First.",
+      "authors": [
+        "Midland Marketing"
+      ],
+      "date": "2026-12-21",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Article",
+      "doi": "10.5281/zenodo.25488906",
+      "record": "https://doi.org/10.5281/zenodo.25488906",
+      "pdf": "",
+      "abstract": "",
+      "levels": [
+        "Content"
+      ],
+      "domains": [
+        "General / Cross-domain"
+      ],
+      "topics": [
+        "General AIO"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-23"
+    },
     {
       "id": "doi-10.5281/zenodo.25433672",
       "title": "Own Your Suburb: The Australian Tradie's Playbook for Ranking #1 on Google Maps and AI Search",
@@ -30,7 +112,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-22"
+      "first_detected": "2026-12-23"
     },
     {
       "id": "doi-10.5281/zenodo.25457439",
@@ -43,7 +125,7 @@
       "type": "Report",
       "doi": "10.5281/zenodo.25457439",
       "record": "https://doi.org/10.5281/zenodo.25457439",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/25457440/files/vietnam-ai-search-benchmark-2027-report.pdf",
       "abstract": "This open benchmark study measures live commercial AI search visibility in Vietnam (gl=VN) going into 2027. We tested 200 unbranded bilingual buyer queries (120 English and 80 Vietnamese) across four verticals: Vietnam SEO and GEO specialists, dental implants and dental tourism clinics, aesthetic and medical clinics, and B2B growth and AI automation. All 560 live answers were captured in clean, logged-out API runs across four engines (ChatGPT Web Search, Google SERP and AI Overviews, Perplexity Web Answer, and Google AI Mode Vietnam), paired with a 50-site technical AI-readiness audit (35 Vietnam clinics and 15 agencies). Verified headline findings: Google AI Overviews triggered on 98.0% of Vietnam commercial queries (100.0% in Vietnamese, 96.7% in English). 83.2% of ChatGPT web citations came from pages outside Google Organic Top 10 (16.8% overlap). 68.6% of audited Vietnam dental and medical clinics (24 of 35) lacked /llms.txt or blocked AI crawlers such as GPTBot and ClaudeBot. Sites allowing AI crawlers averaged 9.78 citations versus 4.40 for sites blocking AI bots (a 2.22x citation lift), and sites with a valid /llms.txt averaged 1.51x more citations. Full study and interactive tables: https://kenllamas.io/vietnam-ai-search-benchmark-2027 (Vietnamese edition: https://kenllamas.io/vi/nghien-cuu-ai-search-viet-nam-2027). Included files (CC BY 4.0): 8-page visual report PDF, 200-query row-level CSV dataset, full JSON summary, README, CITATION.cff, and LICENSE.txt.",
       "levels": [
         "Query",
@@ -62,7 +144,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-22"
+      "first_detected": "2026-12-23"
     },
     {
       "id": "doi-10.5281/zenodo.25401654",
@@ -87,7 +169,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-22"
+      "first_detected": "2026-12-23"
     },
     {
       "id": "doi-10.5281/zenodo.25308779",
@@ -113,7 +195,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-22"
+      "first_detected": "2026-12-23"
     },
     {
       "id": "doi-10.5281/zenodo.25295214",
@@ -145,7 +227,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-22"
+      "first_detected": "2026-12-23"
     },
     {
       "id": "doi-10.5281/zenodo.25280299",
@@ -180,7 +262,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-22"
+      "first_detected": "2026-12-23"
     },
     {
       "id": "doi-10.21203/rs.3.rs-12117058/v1",
@@ -4306,7 +4388,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-22"
+      "first_detected": "2026-12-23"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -4645,7 +4727,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-22"
+      "first_detected": "2026-12-23"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -5586,7 +5668,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-22"
+      "first_detected": "2026-12-23"
     },
     {
       "id": "doi-10.5281/zenodo.21783755",
