@@ -1,8 +1,67 @@
 {
-  "last_updated": "2026-12-23T12:11:26+08:00",
-  "new_in_latest_scan": 3,
+  "last_updated": "2026-12-24T12:18:15+08:00",
+  "new_in_latest_scan": 2,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.5281/zenodo.25518950",
+      "title": "SEO Statistics 2027: Full Research Report",
+      "authors": [
+        "Anthony Peacock"
+      ],
+      "date": "2026-12-22",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25518950",
+      "record": "https://doi.org/10.5281/zenodo.25518950",
+      "pdf": "",
+      "abstract": "Compiled and edited by Anthony James Peacock, author, editor and creator (with AI-assisted research support from the LinkDaddy Research Team). This 23-page research report compiles 128 live-verified 2025–2026 statistics across 12 sections and 24 distinct primary research domains covering SEO ROI, organic search behavior, backlinks, AI search visibility (GEO/AEO), technical SEO, Core Web Vitals, local SEO and Google Maps, digital PR, and content marketing. Every figure was verified against its live primary source on December 22, 2026. Interactive charts, downloadable SVG/PNG infographics, and the companion CC BY 4.0 CSV dataset are published at linkdaddy.com/seo-statistics and linkdaddy.com/seo-statistics/report.",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-24"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25526209",
+      "title": "AI Research Synthesis and Multi-Pathway Human Readership: A 30-Day Telemetry Audit of H Heuristics",
+      "authors": [
+        "Hunter Hughes"
+      ],
+      "date": "2026-12-22",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25526209",
+      "record": "https://doi.org/10.5281/zenodo.25526209",
+      "pdf": "",
+      "abstract": "This report presents a 30-day telemetry audit of H Heuristics' open-access research portal (22 November–22 December 2026), addressing the core question of how AI research-synthesis crawlers and multi-pathway human readership jointly shape scholarly traffic across 51 hostnames and 2,675 unique paths. Anchored in a verified five-sheet Cloudflare AI Crawl Control and Google Search Console dataset, the study catalogues 61,760 requests transferring 23.68 GB at a 95.9% clean 2xx delivery rate under an open-access regime with all 36 block toggles disabled. Functional breakdown shows AI crawler bulk/training traffic (25,430 requests; 11.24 GB) exceeding traditional search engine crawling (14,240 requests; 5.60 GB), with AI Search RAG (11,810 requests) and epochal search (6,220 requests) further amplifying machine-mediated ingestion. Operator attribution across 21 bots and 15 operators reveals concentration among ByteDance/Bytespider (17.2%), Google (17.0%), and OpenAI (13.1%), while full-text PDFs and documents constitute 20.6% of ingested content. Applying a rigorous bot-deduction waterfall to /reports/* telemetry, raw 24-hour pageviews of 7,130 are reduced to a 2,355-request standard-browser ceiling (70,650 monthly), then discounted for cloud-IP headless scrapers and 48.9% daily variance to a 30-day direct human read estimate of 9,000–30,000. Live user-triggered AI chatbot reads total exactly 3,570 (ChatGPT-User 51.8%, Claude-User 17.9%, DuckAssistBot 16.0%, Perplexity-User 14.3%), yielding 12,570–33,570 combined on-domain human-driven reads alongside 11,810 multi-user RAG fetches and off-domain exposure via zero-click search (1,690 impressions, 5 clicks, 0.3% CTR, mean position 11.1) and third-party repositories. Contextualized against Cloudflare Radar, Pew Research, SparkToro, Reuters Institute, OECD, and UNESCO open-science benchmarks, the findings indicate machine-dominated ingestion with modest verified human engagement.",
+      "levels": [
+        "Query",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Education & Academia",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Citation & Provenance",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-24"
+    },
     {
       "id": "doi-10.5281/zenodo.25475723",
       "title": "Generative engine optimization (GEO) for local businesses: mentions and recommendations in AI-generated answers — A case study of a headstone manufacturer in Rostov-on-Don, Russia, June 2025–January 2026",
@@ -42,7 +101,7 @@
       "type": "Report",
       "doi": "10.5281/zenodo.25480346",
       "record": "https://doi.org/10.5281/zenodo.25480346",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/25480347/files/Goodbye%202026%20Hustle%20Marketers%20Year%20in%20Review.pdf",
       "abstract": "This PPC case study summarises the 2026 pay per click advertising and SEO results of Hustle Marketers, a digital marketing team based in Zirakpur, India, serving ecommerce, local service, SaaS and white label agency clients worldwide. All figures cover 1 January to 20 December 2026 unless stated otherwise. They come directly from live Google Ads, Meta Ads (Facebook and Instagram) and Microsoft Advertising (Bing Ads) accounts, Google Search Console and public review platforms. Key findings for 2026: Total ad spend managed in 2026: about USD 2.4M (Google Ads USD 2.12M, Meta Ads USD 214K, Microsoft Advertising USD 64K). Highest return on ad spend (ROAS) in 2026 for one epoxy flooring brand: 14.5x on Google Ads, 25.8x on Meta Ads and 8.7x on Bing Ads. A UK ecommerce brand reached 17.0x on Google Ads. Meta Ads in 2026: USD 213.7K spend returned USD 1.28M in purchase value, a 6.0x average ROAS across the portfolio. Google Ads across all managed accounts, October 2025 to September 2026: 56.9M impressions, 1.32M clicks, 12.83x Google Shopping ROAS and 10.21x Demand Gen ROAS. These work as real-world Google Ads benchmarks for ecommerce PPC. Ecommerce SEO and AI SEO in 2026: 40+ businesses grew in organic and AI search through answer engine optimization and generative engine optimization. Examples: +474% AI-referred traffic and +45% organic clicks for an anime collectibles store, and 2.4x organic traffic for a CDL driving school. Client reviews in 2026: 36 new reviews (26 on Clutch, 6 on Google, 4 on G2 in the last 12 months), 54 new Upwork contracts and a 99% Upwork Job Success Score. Recognition in 2026: Clutch awards including Clutch Global 2026 and Top PPC Company 2026, and a May 2026 feature in The Tribune. Method and notes: ROAS is platform-reported conversion value divided by cost. Spend in other currencies was converted to USD at the rates the ad platforms report. Totals include white label partner accounts. Client work is covered by non-disclosure agreements, so results are described by industry, not client name. The 14-page digital marketing report includes annotated screenshots from the ad accounts, Search Console and AI search answers (Google AI Mode, ChatGPT and Google AI Overview).",
       "levels": [
         "Presentation"
@@ -58,7 +117,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-23"
+      "first_detected": "2026-12-24"
     },
     {
       "id": "doi-10.5281/zenodo.25488906",
@@ -71,19 +130,19 @@
       "type": "Article",
       "doi": "10.5281/zenodo.25488906",
       "record": "https://doi.org/10.5281/zenodo.25488906",
-      "pdf": "",
-      "abstract": "",
+      "pdf": "https://zenodo.org/records/25488907/files/Midland_Marketing_AI_Search_Visibility_Guide.pdf",
+      "abstract": "Discover why your website can rank on Google's first page yet remain invisible in ChatGPT and Gemini. Explore six key reasons behind AI search visibility gaps and practical ways to improve your content, website authority and chances of appearing in AI-generated recommendations.",
       "levels": [
         "Content"
       ],
       "domains": [
-        "General / Cross-domain"
+        "Commerce & Consumer"
       ],
       "topics": [
-        "General AIO"
+        "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-23"
+      "first_detected": "2026-12-24"
     },
     {
       "id": "doi-10.5281/zenodo.25433672",
@@ -112,7 +171,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-23"
+      "first_detected": "2026-12-24"
     },
     {
       "id": "doi-10.5281/zenodo.25457439",
@@ -144,7 +203,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-23"
+      "first_detected": "2026-12-24"
     },
     {
       "id": "doi-10.5281/zenodo.25401654",
@@ -169,7 +228,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-23"
+      "first_detected": "2026-12-24"
     },
     {
       "id": "doi-10.5281/zenodo.25308779",
@@ -195,7 +254,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-23"
+      "first_detected": "2026-12-24"
     },
     {
       "id": "doi-10.5281/zenodo.25295214",
@@ -4388,7 +4447,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-23"
+      "first_detected": "2026-12-24"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -4727,7 +4786,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-23"
+      "first_detected": "2026-12-24"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -5668,7 +5727,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-23"
+      "first_detected": "2026-12-24"
     },
     {
       "id": "doi-10.5281/zenodo.21783755",
