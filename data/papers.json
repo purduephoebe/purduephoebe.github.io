@@ -1,8 +1,61 @@
 {
-  "last_updated": "2026-12-24T12:18:15+08:00",
+  "last_updated": "2026-12-25T11:59:00+08:00",
   "new_in_latest_scan": 2,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.24412/2071-3762-2026-11353-59-65",
+      "title": "ОРГАНИЧЕСКИЙ ПОИСК, ПЛАТНАЯ РЕКЛАМА И ЦИТИРОВАНИЕ В ИИ-ОТВЕТАХ ПОИСКОВОЙ СИСТЕМЫ: КЕЙС МАЛОГО ПРОИЗВОДСТВЕННОГО ПРЕДПРИЯТИЯ",
+      "authors": [
+        "Сидоренко Даниил Андреевич"
+      ],
+      "date": "2026-12-23",
+      "venue": "CyberLeninK (CyberLeninka)",
+      "type": "Article",
+      "doi": "10.24412/2071-3762-2026-11353-59-65",
+      "record": "https://doi.org/10.24412/2071-3762-2026-11353-59-65",
+      "pdf": "",
+      "abstract": "Цель исследования – на данных одного малого предприятия описать органический и платный каналы привлечения клиентов и проверить, связано ли цитирование сайта в блоках ИИ-ответа поисковой системы Google (AI Overviews) с его органической позицией. Объект – сайт производителя пластиковых окон в Алматы (renkoplast.kz), который несколько лет получал клиентов из органического поиска и в 2024 г. запустил таргетированную рекламу; автор связан с предприятием, и работа представляет собой описание кейса. Данные – Google Search Console, два среза Serpstat (23.09.2026 и 28.11.2026), рекламный кабинет Meta, выступления автора. Научная новизна – раздельный учёт появления блока ИИ-ответа и цитирования в нём сайта малого предприятия по всем фразам с блоком, по которым сайт есть в первой двадцатке выдачи по данным Serpstat, включая информационные. Органический поиск дал сайту 13,2 тыс. кликов за год, ведущая кампания таргетированной рекламы за три месяца – 962 начатые переписки по 1,38 долл.; экономическое сравнение каналов не проводилось, поскольку затраты на SEO не оценены. Из 548 фраз с блоком ИИ-ответа (срез 28.11.2026) сайт процитирован в 70,4% случаев на позициях 1–3, в 36,2% на позициях 4–10 и в 4 из 155 на позициях 11–20. Связь сохраняется внутри одной посадочной страницы, у второго сайта (cvetyvalmaty.kz) она того же направления. Граница не жёсткая: часть фраз на первой позиции не процитирована, часть фраз на 6–10-й позициях процитирована. Результаты описывают два сайта, которые оптимизировал автор или специалисты под его руководством, и на рынок не переносятся.",
+      "levels": [
+        "Presentation"
+      ],
+      "domains": [
+        "General / Cross-domain"
+      ],
+      "topics": [
+        "SEO & Publishers"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-25"
+    },
+    {
+      "id": "doi-10.17504/protocols.io.q2lydzo4qlx9/v1",
+      "title": "Measuring Brand Citations in Google AI Mode Answers: A Reproducible Prompt-Testing Protocol v1",
+      "authors": [
+        "Muhammad Amjad Butt"
+      ],
+      "date": "2026-12-23",
+      "venue": "OpenAlex indexed work",
+      "type": "Preprint",
+      "doi": "10.17504/protocols.io.q2lydzo4qlx9/v1",
+      "record": "https://doi.org/10.17504/protocols.io.q2lydzo4qlx9/v1",
+      "pdf": "https://www.protocols.io/view/measuring-brand-citations-in-google-ai-mode-answer-q2lydzo4qlx9/v1.pdf",
+      "abstract": "AI search tools such as Google AI Mode now answer many buying and research questions directly, and they link to a small set of sources in each answer. This protocol describes a simple, repeatable method to measure which kinds of websites are cited for a fixed set of prompts in one market. It covers prompt design, data capture, domain classification and basic analysis, so that results can be compared across time, markets or industries. The method was first used in December 2026 for eight Pakistan-focused prompts, where 93 linked domains were recorded and classified.",
+      "levels": [
+        "Query",
+        "Citation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-25"
+    },
     {
       "id": "doi-10.5281/zenodo.25518950",
       "title": "SEO Statistics 2027: Full Research Report",
@@ -14,7 +67,7 @@
       "type": "Report",
       "doi": "10.5281/zenodo.25518950",
       "record": "https://doi.org/10.5281/zenodo.25518950",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/25518951/files/linkdaddy-seo-statistics-2027-report.pdf",
       "abstract": "Compiled and edited by Anthony James Peacock, author, editor and creator (with AI-assisted research support from the LinkDaddy Research Team). This 23-page research report compiles 128 live-verified 2025–2026 statistics across 12 sections and 24 distinct primary research domains covering SEO ROI, organic search behavior, backlinks, AI search visibility (GEO/AEO), technical SEO, Core Web Vitals, local SEO and Google Maps, digital PR, and content marketing. Every figure was verified against its live primary source on December 22, 2026. Interactive charts, downloadable SVG/PNG infographics, and the companion CC BY 4.0 CSV dataset are published at linkdaddy.com/seo-statistics and linkdaddy.com/seo-statistics/report.",
       "levels": [
         "Citation",
@@ -29,7 +82,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-24"
+      "first_detected": "2026-12-25"
     },
     {
       "id": "doi-10.5281/zenodo.25526209",
@@ -42,7 +95,7 @@
       "type": "Report",
       "doi": "10.5281/zenodo.25526209",
       "record": "https://doi.org/10.5281/zenodo.25526209",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/25526210/files/ai-research-synthesis-multi-pathway-human-readership-audit.pdf",
       "abstract": "This report presents a 30-day telemetry audit of H Heuristics' open-access research portal (22 November–22 December 2026), addressing the core question of how AI research-synthesis crawlers and multi-pathway human readership jointly shape scholarly traffic across 51 hostnames and 2,675 unique paths. Anchored in a verified five-sheet Cloudflare AI Crawl Control and Google Search Console dataset, the study catalogues 61,760 requests transferring 23.68 GB at a 95.9% clean 2xx delivery rate under an open-access regime with all 36 block toggles disabled. Functional breakdown shows AI crawler bulk/training traffic (25,430 requests; 11.24 GB) exceeding traditional search engine crawling (14,240 requests; 5.60 GB), with AI Search RAG (11,810 requests) and epochal search (6,220 requests) further amplifying machine-mediated ingestion. Operator attribution across 21 bots and 15 operators reveals concentration among ByteDance/Bytespider (17.2%), Google (17.0%), and OpenAI (13.1%), while full-text PDFs and documents constitute 20.6% of ingested content. Applying a rigorous bot-deduction waterfall to /reports/* telemetry, raw 24-hour pageviews of 7,130 are reduced to a 2,355-request standard-browser ceiling (70,650 monthly), then discounted for cloud-IP headless scrapers and 48.9% daily variance to a 30-day direct human read estimate of 9,000–30,000. Live user-triggered AI chatbot reads total exactly 3,570 (ChatGPT-User 51.8%, Claude-User 17.9%, DuckAssistBot 16.0%, Perplexity-User 14.3%), yielding 12,570–33,570 combined on-domain human-driven reads alongside 11,810 multi-user RAG fetches and off-domain exposure via zero-click search (1,690 impressions, 5 clicks, 0.3% CTR, mean position 11.1) and third-party repositories. Contextualized against Cloudflare Radar, Pew Research, SparkToro, Reuters Institute, OECD, and UNESCO open-science benchmarks, the findings indicate machine-dominated ingestion with modest verified human engagement.",
       "levels": [
         "Query",
@@ -60,7 +113,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-24"
+      "first_detected": "2026-12-25"
     },
     {
       "id": "doi-10.5281/zenodo.25475723",
@@ -117,7 +170,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-24"
+      "first_detected": "2026-12-25"
     },
     {
       "id": "doi-10.5281/zenodo.25488906",
@@ -142,7 +195,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-24"
+      "first_detected": "2026-12-25"
     },
     {
       "id": "doi-10.5281/zenodo.25433672",
@@ -171,7 +224,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-24"
+      "first_detected": "2026-12-25"
     },
     {
       "id": "doi-10.5281/zenodo.25457439",
@@ -203,7 +256,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-24"
+      "first_detected": "2026-12-25"
     },
     {
       "id": "doi-10.5281/zenodo.25401654",
@@ -228,7 +281,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-24"
+      "first_detected": "2026-12-25"
     },
     {
       "id": "doi-10.5281/zenodo.25308779",
