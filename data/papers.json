@@ -1,8 +1,71 @@
 {
-  "last_updated": "2026-12-25T11:59:00+08:00",
-  "new_in_latest_scan": 2,
+  "last_updated": "2026-12-26T11:57:20+08:00",
+  "new_in_latest_scan": 4,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.5281/zenodo.25595043",
+      "title": "How Do You Measure AI Search When Clicks Disappear?",
+      "authors": [
+        "Viveka Mohan Das"
+      ],
+      "date": "2026-12-24",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25595043",
+      "record": "https://doi.org/10.5281/zenodo.25595043",
+      "pdf": "",
+      "abstract": "Server logs, analytics set-up and the value of a visit that arrives later: a practical measurement stack for AI search Our earlier paper on the step after the answer (TW23) set out the problem: AI answers reduce clicks and many AI visits arrive without a label. This paper sets out, from the engines' own documentation, what a business can now measure and how. Google's Search Console reports clicks and impressions from AI Overviews and AI Mode, with dates in Pacific Time and no query detail. Google Analytics has added a default AI Assistant channel for ChatGPT, Gemini, Copilot and similar tools, which excludes AI Overviews and AI Mode, and documents a custom channel for AI assistants. Microsoft's Bing Webmaster Tools reports how often a site is cited in Copilot and Bing's AI summaries, with grounding queries and a citation share, but no clicks. OpenAI, Anthropic, Perplexity and Google document the agents and address ranges that let a business read AI fetches in its own logs. We explain why many AI visits are counted as direct traffic, and why Google Analytics then gives them no credit for later sales. A peer-reviewed study in Marketing Science found ChatGPT referrals were under 0.2% of traffic to 973 e-commerce sites and converted less often than most channels, though their conversion rate rose. We propose a five-part stack for measuring AI search when clicks disappear, and a way to estimate the value of fewer, later visits. Technical white paper TW34 in the AI search lifecycle series by Viveka Mohan Das. Claims are labelled Reported, Proposed or Verified. AI Accelerated Human Work - every deliverable is researched, created and stress-tested by a person; AI assists with review or adds research inputs, not authorship. https://aisearch.global/privacy/#ai-use",
+      "levels": [
+        "Query",
+        "Content",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-26"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25591287",
+      "title": "AI search and lost clicks: Spanish clinics 2026",
+      "authors": [
+        "Manu Guerrero"
+      ],
+      "date": "2026-12-24",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Dataset",
+      "doi": "10.5281/zenodo.25591287",
+      "record": "https://doi.org/10.5281/zenodo.25591287",
+      "pdf": "",
+      "abstract": "Aggregated tables from the \"El Clic Perdido\" study and its autumn 2026 update, both published by Medical Marketing. The dataset covers two phenomena observed on private clinic websites in Spain: the volume of visits arriving from AI assistants (ChatGPT, Perplexity, Gemini, Copilot and similar) relative to organic search, and changes in Google click-through rate (CTR) by position and by whether the query includes the clinic's brand name. Sources are Google Analytics 4 (January 2023 to August 2026) and Google Search Console (May 2025 to September 2026). The sample comprises main websites of private clinics across several specialties (dental, aesthetics, hair restoration, surgery and others), all of which invest in digital marketing: it is therefore not representative of all clinics in the country. No absolute visit, click or impression counts are released: every metric is a percentage, median, index or ratio.",
+      "levels": [
+        "Query",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Health & Medicine",
+        "Finance & Economics",
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-26"
+    },
     {
       "id": "doi-10.24412/2071-3762-2026-11353-59-65",
       "title": "ОРГАНИЧЕСКИЙ ПОИСК, ПЛАТНАЯ РЕКЛАМА И ЦИТИРОВАНИЕ В ИИ-ОТВЕТАХ ПОИСКОВОЙ СИСТЕМЫ: КЕЙС МАЛОГО ПРОИЗВОДСТВЕННОГО ПРЕДПРИЯТИЯ",
@@ -26,7 +89,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-25"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.17504/protocols.io.q2lydzo4qlx9/v1",
@@ -57,6 +120,34 @@
       "first_detected": "2026-12-25"
     },
     {
+      "id": "doi-10.5281/zenodo.25572647",
+      "title": "When AI Visibility Rises, Do Clicks Follow? Click Elasticity and the Noise Floor in Google's Generative AI Search Data",
+      "authors": [
+        "Incrementors Web Solutions"
+      ],
+      "date": "2026-12-23",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Article",
+      "doi": "10.5281/zenodo.25572647",
+      "record": "https://doi.org/10.5281/zenodo.25572647",
+      "pdf": "https://zenodo.org/records/25572648/files/when-ai-visibility-rises-do-clicks-follow.pdf",
+      "abstract": "In December 2026 Google began to report clicks and click-through rate (CTR) for its AI search features. Studies published since then compare levels of CTR, and they disagree on whether AI search does better or worse than the rest of search. We ask two different questions. How much do clicks change when AI visibility changes? And does a typical website have enough data to tell? We use first-party Search Console data for 108 websites (21.6 million AI impressions and 317,915 AI clicks, September to November 2026) and a 27-week panel of 83 of them. The main hypotheses and thresholds were fixed in writing before the outcome data were collected. Within a site, a 10% rise in weekly AI impressions goes with a rise of about 7% in AI clicks (elasticity 0.71, 95% confidence interval 0.57 to 0.85). AI CTR therefore tends to fall as visibility grows, even while clicks rise. This does not look special to AI. On matching 28-day blocks, in a comparison added after the main results, the elasticity of AI search (0.76) and of the rest of web search (0.85) cannot be told apart. Only 22% of sites had enough clicks to detect a 25% change in AI CTR between two 28-day periods. When we split each site's days into two halves that should not differ, 32% of site-periods still showed a CTR gap of 20% or more. That did not exceed the one third we had predicted, but it ranged from 72% of periods with under 30 clicks to 1% of those with 1,000 or more. We close with a short reporting standard. AI disclosure: An AI system (Claude, by Anthropic) was used for the study design, data collection, analysis, charts and text, working on instructions from Incrementors. Competing interests: Incrementors sells search marketing services, including GEO and AEO, and its own website is one of the sites studied. No external funding. Files: the paper (PDF), and a supplement with the analysis code, the aggregate results, and the analysis plan with its amendments. Site-level data are confidential and are not included. This is a working paper and has not been peer reviewed.",
+      "levels": [
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-26"
+    },
+    {
       "id": "doi-10.5281/zenodo.25518950",
       "title": "SEO Statistics 2027: Full Research Report",
       "authors": [
@@ -82,7 +173,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-25"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.5281/zenodo.25526209",
@@ -113,7 +204,38 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-25"
+      "first_detected": "2026-12-26"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25525957",
+      "title": "Does an AI Answer Send People to Your Website?",
+      "authors": [
+        "Viveka Mohan Das"
+      ],
+      "date": "2026-12-22",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25525957",
+      "record": "https://doi.org/10.5281/zenodo.25525957",
+      "pdf": "",
+      "abstract": "Delivery and follow-up in AI search: how answers are shown, how links, cards and suggested next questions are presented, how people respond, and what it means for a business that wants the visit as well as the mention The last step of AI search is the one a person sees: text, citations, links, sometimes maps, ratings and cards, and often an offer to do more or suggested next questions. This paper explains that delivery step. It traces the research from click studies, which show strong trust in whatever comes first, to conversational search and clarifying questions. It reports what Google, OpenAI, Perplexity and Microsoft say about how they show links and follow-ups, and what research shows about how people respond: they click less when an AI summary appears, rarely open the sources, and trust answers more when references are shown. Our own research shows how differently the tools deliver. In a hand-coded sample of 460 December 2026 answers, Google AI Mode, ChatGPT and Copilot ended about 95% to 100% of their answers with an offer to do more, Gemini about 7% and Perplexity about 0%, and none offered to book, call or buy. Google AI Mode showed the site behind 19 of its 20,739 links. We propose that a business make its cited page worth opening, be ready for the follow-up questions the tools suggest, keep its listings accurate, and measure visits from AI answers as well as mentions in them. Technical white paper TW15 in the AI search lifecycle series by Viveka Mohan Das (stage: Showing the answer). Claims are labelled Reported, Proposed or Verified. AI Accelerated Human Work - every deliverable is researched, created and stress-tested by a person; AI assists with review or adds research inputs, not authorship. https://aisearch.global/privacy/#ai-use",
+      "levels": [
+        "Content",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Bias & Fairness",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.5281/zenodo.25475723",
@@ -170,7 +292,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-25"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.5281/zenodo.25488906",
@@ -195,7 +317,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-25"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.5281/zenodo.25433672",
@@ -224,7 +346,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-25"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.5281/zenodo.25457439",
@@ -256,7 +378,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-25"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.5281/zenodo.25401654",
@@ -1178,7 +1300,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.48550/arxiv.2612.05157",
@@ -1726,7 +1848,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.5281/zenodo.24546712",
@@ -1782,7 +1904,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.5281/zenodo.24514048",
@@ -2634,7 +2756,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.5281/zenodo.24191025",
@@ -2966,7 +3088,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.5281/zenodo.23996780",
@@ -3545,7 +3667,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "arxiv-2610.40164v1",
@@ -3577,7 +3699,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.5281/zenodo.23740428",
@@ -4500,7 +4622,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-24"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -4839,7 +4961,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-24"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -4962,7 +5084,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.5281/zenodo.23028277",
@@ -5336,7 +5458,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.5281/zenodo.22856034",
@@ -5459,7 +5581,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.5281/zenodo.22707850",
@@ -5546,7 +5668,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.65150/ep-jsshrs/v2e9/2026-04",
@@ -5625,7 +5747,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "arxiv-2608.29063v1",
@@ -5657,7 +5779,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "arxiv-2608.18352v1",
@@ -5688,7 +5810,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "arxiv-2609.05463v1",
@@ -5716,7 +5838,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "arxiv-2608.04831v1",
@@ -5747,7 +5869,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.13140/rg.2.2.36059.12325",
@@ -5859,7 +5981,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "arxiv-2607.03421v1",
@@ -5896,7 +6018,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.67231/jr22cv71",
@@ -5994,7 +6116,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "pmlr-kakimov26a",
@@ -6054,7 +6176,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "arxiv-2605.14021v2",
@@ -6084,7 +6206,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21",
+      "first_detected": "2026-12-26",
       "domains": [
         "Politics, Government & News",
         "Commerce & Consumer"
@@ -6144,7 +6266,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "arxiv-2604.27790v1",
@@ -6178,7 +6300,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "arxiv-2604.25707v2",
@@ -6206,7 +6328,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "arxiv-2603.29071v1",
@@ -6235,7 +6357,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "arxiv-2603.16138v2",
@@ -6265,7 +6387,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21",
+      "first_detected": "2026-12-26",
       "domains": [
         "Politics, Government & News"
       ]
@@ -6299,7 +6421,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "arxiv-2602.18455v7",
@@ -6326,7 +6448,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "arxiv-2601.22493v2",
@@ -6360,7 +6482,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "arxiv-2602.22221v2",
@@ -6392,7 +6514,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "arxiv-2512.02665v1",
@@ -6421,7 +6543,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "arxiv-2511.12920v4",
@@ -6455,7 +6577,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21",
+      "first_detected": "2026-12-26",
       "domains": [
         "Health & Medicine",
         "Science & Technology"
@@ -6488,7 +6610,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.2196-79961",
@@ -6549,7 +6671,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-21"
+      "first_detected": "2026-12-26"
     },
     {
       "id": "doi-10.3145-thinkepi.2025.e19a08",
