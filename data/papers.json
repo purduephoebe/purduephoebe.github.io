@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26T11:57:20+08:00",
-  "new_in_latest_scan": 4,
+  "last_updated": "2026-12-27T11:40:06+08:00",
+  "new_in_latest_scan": 8,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
     {
@@ -14,7 +14,7 @@
       "type": "Report",
       "doi": "10.5281/zenodo.25595043",
       "record": "https://doi.org/10.5281/zenodo.25595043",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/25595044/files/TW34_How-Do-You-Measure-AI-Search-When-Clicks-Disappear_v1.0_Viveka-Mohan-Das.pdf",
       "abstract": "Server logs, analytics set-up and the value of a visit that arrives later: a practical measurement stack for AI search Our earlier paper on the step after the answer (TW23) set out the problem: AI answers reduce clicks and many AI visits arrive without a label. This paper sets out, from the engines' own documentation, what a business can now measure and how. Google's Search Console reports clicks and impressions from AI Overviews and AI Mode, with dates in Pacific Time and no query detail. Google Analytics has added a default AI Assistant channel for ChatGPT, Gemini, Copilot and similar tools, which excludes AI Overviews and AI Mode, and documents a custom channel for AI assistants. Microsoft's Bing Webmaster Tools reports how often a site is cited in Copilot and Bing's AI summaries, with grounding queries and a citation share, but no clicks. OpenAI, Anthropic, Perplexity and Google document the agents and address ranges that let a business read AI fetches in its own logs. We explain why many AI visits are counted as direct traffic, and why Google Analytics then gives them no credit for later sales. A peer-reviewed study in Marketing Science found ChatGPT referrals were under 0.2% of traffic to 973 e-commerce sites and converted less often than most channels, though their conversion rate rose. We propose a five-part stack for measuring AI search when clicks disappear, and a way to estimate the value of fewer, later visits. Technical white paper TW34 in the AI search lifecycle series by Viveka Mohan Das. Claims are labelled Reported, Proposed or Verified. AI Accelerated Human Work - every deliverable is researched, created and stress-tested by a person; AI assists with review or adds research inputs, not authorship. https://aisearch.global/privacy/#ai-use",
       "levels": [
         "Query",
@@ -33,7 +33,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-27"
     },
     {
       "id": "doi-10.5281/zenodo.25591287",
@@ -64,7 +64,44 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-27"
+    },
+    {
+      "id": "doi-10.1002/pra2.70056",
+      "title": "AI Overviews in Academic Search: Evaluating AI ‐generated Summaries of Search Results in a Domain‐specific Search Engine",
+      "authors": [
+        "Kevin Schott",
+        "Kanishka Silva",
+        "Ingo Frommholz",
+        "Philipp Mayr",
+        "Dagmar Kern",
+        "Daniel Hienert"
+      ],
+      "date": "2026-12-24",
+      "venue": "Proceedings of the Association for Information Science and Technology",
+      "type": "Article",
+      "doi": "10.1002/pra2.70056",
+      "record": "https://doi.org/10.1002/pra2.70056",
+      "pdf": "https://arxiv.org/pdf/2607.03421",
+      "abstract": "Evaluating search engine results pages (SERPs) to assess result relevance is a demanding step in academic search. In a formative mixed‐methods design study, we examine AI‐generated SERP‐level summaries as a support feature in an academic search engine for social science information. First, we manually evaluated summaries of the top five results for 10 queries using two general‐purpose models, one commercial and one open, deriving an exploratory six‐category error taxonomy and five safeguards for scholarly deployment. We then conducted a within‐subjects user study (𝑛 = 30) comparing interfaces with and without AI summaries. Confirmatory analyses showed consistent but non‐significant trends favoring AI summaries for subjective workload, perceived usefulness, satisfaction, and decision‐making confidence. Exploratory analyses suggested lower mental demand, with frustration also tending to be lower. Behaviorally, participants rarely expanded the summaries and descriptively made slightly fewer result clicks and query reformulations when summaries were available. Drawing on Information Foraging Theory and participant feedback, we suggest that AI summaries may concentrate SERP‐level information scent to support early triage. Overall, the findings indicate that SERP‐level AI summaries are a context‐ and user‐dependent aid rather than a universal improvement, while contributing an error taxonomy, safeguard‐aware deployment guidance, and concrete design implications for scholarly search.",
+      "levels": [
+        "Query",
+        "Content",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Education & Academia",
+        "Science & Technology"
+      ],
+      "topics": [
+        "User Behavior",
+        "Safety & Risk",
+        "Platform & Interface"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-27"
     },
     {
       "id": "doi-10.24412/2071-3762-2026-11353-59-65",
@@ -89,7 +126,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-27"
     },
     {
       "id": "doi-10.17504/protocols.io.q2lydzo4qlx9/v1",
@@ -145,7 +182,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-27"
     },
     {
       "id": "doi-10.5281/zenodo.25518950",
@@ -173,7 +210,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-27"
     },
     {
       "id": "doi-10.5281/zenodo.25526209",
@@ -204,7 +241,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-27"
     },
     {
       "id": "doi-10.5281/zenodo.25525957",
@@ -217,7 +254,7 @@
       "type": "Report",
       "doi": "10.5281/zenodo.25525957",
       "record": "https://doi.org/10.5281/zenodo.25525957",
-      "pdf": "",
+      "pdf": "https://zenodo.org/records/25525958/files/TW15_Does-an-AI-Answer-Send-People-to-Your-Website_v1.0_Viveka-Mohan-Das.pdf",
       "abstract": "Delivery and follow-up in AI search: how answers are shown, how links, cards and suggested next questions are presented, how people respond, and what it means for a business that wants the visit as well as the mention The last step of AI search is the one a person sees: text, citations, links, sometimes maps, ratings and cards, and often an offer to do more or suggested next questions. This paper explains that delivery step. It traces the research from click studies, which show strong trust in whatever comes first, to conversational search and clarifying questions. It reports what Google, OpenAI, Perplexity and Microsoft say about how they show links and follow-ups, and what research shows about how people respond: they click less when an AI summary appears, rarely open the sources, and trust answers more when references are shown. Our own research shows how differently the tools deliver. In a hand-coded sample of 460 December 2026 answers, Google AI Mode, ChatGPT and Copilot ended about 95% to 100% of their answers with an offer to do more, Gemini about 7% and Perplexity about 0%, and none offered to book, call or buy. Google AI Mode showed the site behind 19 of its 20,739 links. We propose that a business make its cited page worth opening, be ready for the follow-up questions the tools suggest, keep its listings accurate, and measure visits from AI answers as well as mentions in them. Technical white paper TW15 in the AI search lifecycle series by Viveka Mohan Das (stage: Showing the answer). Claims are labelled Reported, Proposed or Verified. AI Accelerated Human Work - every deliverable is researched, created and stress-tested by a person; AI assists with review or adds research inputs, not authorship. https://aisearch.global/privacy/#ai-use",
       "levels": [
         "Content",
@@ -235,7 +272,238 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-27"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25526111",
+      "title": "Can AI Agents Use Your Business Directly?",
+      "authors": [
+        "Viveka Mohan Das"
+      ],
+      "date": "2026-12-22",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25526111",
+      "record": "https://doi.org/10.5281/zenodo.25526111",
+      "pdf": "https://zenodo.org/records/25526112/files/TW24_Can-AI-Agents-Use-Your-Business-Directly_v1.0_Viveka-Mohan-Das.pdf",
+      "abstract": "Agent interfaces in AI search: MCP, plugins inside AI assistants, website endpoints for agents and the commerce protocols agents use to read and buy, and what Australian businesses can use now Until recently, the only way into an AI answer was to be read: crawled, indexed and cited. A second route is now open. AI assistants can connect to a business directly, through tools that let them look up live information and, increasingly, complete a booking or a purchase. This paper sets out what an agent interface is in research terms, from task-oriented dialogue systems in the author's archival survey to peer-reviewed work on language models that reason and act with tools. It reports what the companies document: the Model Context Protocol, now governed by a Linux Foundation fund and reported in more than 10,000 public servers; OpenAI's plugins for ChatGPT, its commerce playbook and business profiles; Microsoft's NLWeb; Google's Universal Commerce Protocol; and the Agentic Commerce Protocol. It separates what an Australian business can use today from what is in waitlists, betas or eligibility checks. Research shows that agents still struggle to complete tasks through ordinary websites, which is why structured interfaces matter. Our own December 2026 baseline shows three AI tools ending almost every answer by offering to do more, and none offering to act in the world. We propose what a business can do now, and what it can prepare for. Technical white paper TW24 in the AI search lifecycle series by Viveka Mohan Das (stage: Across every step). Claims are labelled Reported, Proposed or Verified. AI Accelerated Human Work - every deliverable is researched, created and stress-tested by a person; AI assists with review or adds research inputs, not authorship. https://aisearch.global/privacy/#ai-use",
+      "levels": [
+        "Query",
+        "Content",
+        "Presentation"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Platform & Interface"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-27"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25526178",
+      "title": "How Do AI Search Engines Test Themselves?",
+      "authors": [
+        "Viveka Mohan Das"
+      ],
+      "date": "2026-12-22",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25526178",
+      "record": "https://doi.org/10.5281/zenodo.25526178",
+      "pdf": "https://zenodo.org/records/25526179/files/TW31_How-Do-AI-Search-Engines-Test-Themselves_v1.0_Viveka-Mohan-Das.pdf",
+      "abstract": "How AI search engines test themselves: rater guidelines, live experiments, automated checks and benchmarks, what each measures, and what it means for a business trying to understand why answers change Every AI search engine changes constantly, and every change is tested before it reaches people. Engines test themselves in four main ways: human raters who judge sample results against written guidelines, side-by-side comparisons of old and new versions, live experiments on a small share of real traffic, and automated checks and benchmarks that score answers against reference data. Google publishes its rater guidelines, says it ran more than 700,000 experiments on Search in 2023, and describes claim-support checks and pre-launch testing for its AI features. Microsoft describes red teaming and user feedback; OpenAI and Perplexity publish benchmark results. Research explains each method's limits: only about one in three ideas Microsoft tested moved the measure it targeted, and benchmarks reward what they cover. Our own work shows the same lessons from outside. Two scanners gave one web page 76 and 91 on the same night in November 2026, and in our December 2026 study of 31,970 answers single responses moved while the government share held at 23.5%, 23.7% and 22.9% across three rounds. We propose that a business read the standards engines publish, be trustworthy and checkable, meet every part of the question, and measure visibility as a rate over time. Technical white paper TW31 in the AI search lifecycle series by Viveka Mohan Das (stage: Across every step). Claims are labelled Reported, Proposed or Verified. AI Accelerated Human Work - every deliverable is researched, created and stress-tested by a person; AI assists with review or adds research inputs, not authorship. https://aisearch.global/privacy/#ai-use",
+      "levels": [
+        "Content",
+        "Presentation"
+      ],
+      "domains": [
+        "Politics, Government & News",
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-27"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25526444",
+      "title": "What Happens After the AI Answers?",
+      "authors": [
+        "Viveka Mohan Das"
+      ],
+      "date": "2026-12-22",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25526444",
+      "record": "https://doi.org/10.5281/zenodo.25526444",
+      "pdf": "https://zenodo.org/records/25526445/files/TW23_What-Happens-After-the-AI-Answers_v1.0_Viveka-Mohan-Das.pdf",
+      "abstract": "Clicks, crawlers and referrals: what happens between an AI answer and a business's website, and how to measure it when most of it is hidden An AI answer is not the end of a search. Something happens next: the person clicks a link, asks a follow-up, phones a business, or does nothing. For a business, what happens next is where visibility turns into custom, yet most of it is hidden. This paper sets out what is known about the step after the answer. Research on search behaviour shows that answers reduce clicks: in Pew Research Center's 2025 browsing data, people clicked a traditional result on 8% of Google visits with an AI summary against 15% without; a 2026 US panel study found a referral after 5.4% of ChatGPT sessions against 31.1% of Google queries; and a 2026 field experiment found AI features lowered external click-through. We then set out what the engines let site owners see: Google's Search Console now reports clicks and impressions from AI Overviews and AI Mode; OpenAI documents four crawlers with different purposes; Cloudflare reports crawls per referral by platform. The author's own data adds three Australian measurements: AI crawler visits to the author's site by purpose, Google AI Mode hiding nearly all of its links behind redirects, and three tools ending nearly every answer with an offer to do more inside the tool. We propose a three-layer way for a business to measure what happens after the answer: in the answer, on its server, and in its analytics. Technical white paper TW23 in the AI search lifecycle series by Viveka Mohan Das (stage: Showing the answer). Claims are labelled Reported, Proposed or Verified. AI Accelerated Human Work - every deliverable is researched, created and stress-tested by a person; AI assists with review or adds research inputs, not authorship. https://aisearch.global/privacy/#ai-use",
+      "levels": [
+        "Content",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-27"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25525901",
+      "title": "Where Did That Fact Come From?",
+      "authors": [
+        "Viveka Mohan Das"
+      ],
+      "date": "2026-12-22",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25525901",
+      "record": "https://doi.org/10.5281/zenodo.25525901",
+      "pdf": "https://zenodo.org/records/25525902/files/TW03_Where-Did-That-Fact-Come-From_v1.0_Viveka-Mohan-Das.pdf",
+      "abstract": "Brand provenance in AI answers: how answer engines ground, attribute and weigh the facts they state about a business, and what that means for being described correctly When an AI answer says that a business is licensed, charges a certain price or has a certain record, that statement came from somewhere. Brand provenance is an informal name for where the facts about a business come from, and whether the answer keeps them tied to their source. The idea is well established in research. Database research distinguishes why a result holds from where its data was copied; the W3C provenance standard records the entities, activities and people behind a piece of data; web-scale knowledge systems estimate how far to trust a source from the correctness of its facts. Answer engines make the problem sharper, because they write new sentences and attach citations afterwards. Peer-reviewed studies show the attachment is imperfect: in 2026, 11.0% of claims in Google's AI Overviews were not supported by their cited pages. Other studies show what models trust: coherent evidence even against their own memory, relevance over credibility cues, and claims that are repeated. The author's own study of 31,970 Australian AI answers adds two findings. Recommendation answers rested mostly on weak sources, often a business describing itself, and claims about prices and recommendations were less often supported by their cited page than claims about official checks. We propose what a business can do to make the facts AI states about it correct, sourced and current. Technical white paper TW03 in the AI search lifecycle series by Viveka Mohan Das (stage: Building the answer). Claims are labelled Reported, Proposed or Verified. AI Accelerated Human Work - every deliverable is researched, created and stress-tested by a person; AI assists with review or adds research inputs, not authorship. https://aisearch.global/privacy/#ai-use",
+      "levels": [
+        "Content",
+        "Citation"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "User Behavior",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-27"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25526043",
+      "title": "Why Does AI Give a Different Answer Every Time?",
+      "authors": [
+        "Viveka Mohan Das"
+      ],
+      "date": "2026-12-22",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25526043",
+      "record": "https://doi.org/10.5281/zenodo.25526043",
+      "pdf": "https://zenodo.org/records/25526044/files/TW25_Why-Does-AI-Give-a-Different-Answer-Every-Time_v1.0_Viveka-Mohan-Das.pdf",
+      "abstract": "Answer variance in AI search: where it comes from, how large it is, what stays stable, and how a business should measure its visibility because of it Ask an AI search tool the same question twice and the answer often changes: different wording, different sources, sometimes different businesses. This paper explains why, using the research on non-determinism in language models, the long study of query variation in information retrieval, and recent measurements of AI search engines. Variation enters at every step of the process: the searches the model writes, the pages retrieved, the words sampled and the model itself, which engines update often. Recent studies show the scale. Across 60,000 responses the first-ranked item changed 32% of the time; day to day, about 65% of cited sources changed; and in Google's AI Overviews only 0.24% of answers on adjacent days cited an identical set of addresses. The author's own study of 31,970 Australian AI answers shows the other half of the picture: individual answers moved from try to try, but the overall pattern held, at 23.5%, 23.7% and 22.9% of links to government websites across three dated rounds, while individual tools drifted in opposite directions underneath. We propose that visibility in AI answers be measured as a rate with a range, across several runs, tools and days, and we show how the author's firm tracks its own and its clients' results that way. Technical white paper TW25 in the AI search lifecycle series by Viveka Mohan Das (stage: Across every step). Claims are labelled Reported, Proposed or Verified. AI Accelerated Human Work - every deliverable is researched, created and stress-tested by a person; AI assists with review or adds research inputs, not authorship. https://aisearch.global/privacy/#ai-use",
+      "levels": [
+        "Query",
+        "Content",
+        "Citation"
+      ],
+      "domains": [
+        "Politics, Government & News",
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-27"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25525813",
+      "title": "How Does One Question Become Many Searches?",
+      "authors": [
+        "Viveka Mohan Das"
+      ],
+      "date": "2026-12-22",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25525813",
+      "record": "https://doi.org/10.5281/zenodo.25525813",
+      "pdf": "https://zenodo.org/records/25525814/files/TW01_How-Does-One-Question-Become-Many-Searches_v1.0_Viveka-Mohan-Das.pdf",
+      "abstract": "Query fan-out in AI search: what the research says it is, how the engines describe it, and what it means for a business being found in AI answers When a person asks an AI search tool a question, the tool rarely runs that question as a single search. Google calls the process query fan-out: the model writes a set of related searches, runs them at the same time and builds its answer from what comes back. OpenAI, Microsoft and Google's developer documentation describe the same step in their own words. The idea is not new. Information retrieval has studied the gap between an information need and the few words that express it for more than fifty years, through query expansion, relevance feedback, query variation and the decomposition of complex questions. What is new is that a language model now writes the extra searches, unseen, for every user. This paper sets out the research lineage, from the author's archival survey of information retrieval to peer-reviewed work on model-written queries and multi-step retrieval. It then reports what the engines say they do, and what the author's own research shows happens in practice: across 31,970 answers to everyday Australian questions, two tools answering the same question shared on average 13.1% of the websites they cited, and the type of question explained 42.1% of the variation in where answers sent people. In a dated test, changing one letter of a buyer's question left most of the named firms changed. We propose what fan-out means for a business that wants to be found: be the best answer to the questions behind the question, state the specific details buyers add, and measure across wordings, tools and days. Technical white paper TW01 in the AI search lifecycle series by Viveka Mohan Das (stage: The question). Claims are labelled Reported, Proposed or Verified. AI Accelerated Human Work - every deliverable is researched, created and stress-tested by a person; AI assists with review or adds research inputs, not authorship. https://aisearch.global/privacy/#ai-use",
+      "levels": [
+        "Query",
+        "Content"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-27"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25525741",
+      "title": "Why Do Two People Get Different AI Answers?",
+      "authors": [
+        "Viveka Mohan Das"
+      ],
+      "date": "2026-12-22",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25525741",
+      "record": "https://doi.org/10.5281/zenodo.25525741",
+      "pdf": "https://zenodo.org/records/25525742/files/TW08_Why-Do-Two-People-Get-Different-AI-Answers_v1.0_Viveka-Mohan-Das.pdf",
+      "abstract": "Question and context in AI search: how the words, the place, the conversation so far and the tool's memory shape what an engine searches for, and why two people get different answers An AI search tool never answers the words alone. Before it searches, it reads the question with its context: an approximate location, the language and spelling used, whether the question was spoken, the conversation so far and, where allowed, saved memories and past searches. OpenAI, Google, Microsoft and Perplexity each document some of these inputs. Research explains why they matter: most follow-up questions cannot be understood without earlier turns, location changes local search results, and speech recognition makes more errors on some accents than others. In our study of 31,970 AI answers to everyday Australian questions in December 2026, the city named in the question explained 0.1% of the variation in government sourcing, yet 55.0% of government links went to the state named in the question. Our own check of 18,150 saved answers found that changing only the city cut the share of cited websites two answers had in common from between 41% and 64% to between 15% and 19%. The place in the question decides whose rules and which websites are cited. We propose that a business state its place, terms and specifics in the words buyers use, and test questions the way buyers ask them. Technical white paper TW08 in the AI search lifecycle series by Viveka Mohan Das (stage: The question). Claims are labelled Reported, Proposed or Verified. AI Accelerated Human Work - every deliverable is researched, created and stress-tested by a person; AI assists with review or adds research inputs, not authorship. https://aisearch.global/privacy/#ai-use",
+      "levels": [
+        "Content",
+        "Citation"
+      ],
+      "domains": [
+        "Politics, Government & News",
+        "Commerce & Consumer",
+        "Science & Technology",
+        "Travel, Local & Lifestyle"
+      ],
+      "topics": [
+        "SEO & Publishers"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-27"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25525487",
+      "title": "Can AI Tools Reach Your Website?",
+      "authors": [
+        "Viveka Mohan Das"
+      ],
+      "date": "2026-12-22",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25525487",
+      "record": "https://doi.org/10.5281/zenodo.25525487",
+      "pdf": "https://zenodo.org/records/25525488/files/TW04_Can-AI-Tools-Reach-Your-Website_v1.0_Viveka-Mohan-Das.pdf",
+      "abstract": "Crawling and access in AI search: who fetches a page, what the rules say, and what stops a page being read before any question is asked Before an AI search tool can cite a page, something has to fetch it. That step is crawling, and in 2026 it is no longer one crawler. OpenAI, Anthropic and Perplexity each publish separate agents for building a search index, for collecting training data and for fetching a page when a person asks a question, and each obeys different rules. Google keeps one crawler but offers separate controls for training, for grounding outside Search and for AI Overviews and AI Mode. This paper sets out what crawling is in research terms, from early studies of how fast the web changes to the 2022 standard for robots.txt. It reports what each engine says its agents do, what peer-reviewed measurements show about how sites use and how bots follow these rules, and what stops a page being fetched: robots rules, firewalls, server errors and pages that only appear after JavaScript runs. Our own data show the agents at work: 4.17 thousand requests to aisearch.global from AI-listed crawlers in one December week, and AI crawlers making 40% of crawler requests in the site's first month. Our pilots show that large Australian organisations have mostly not stated a position on AI crawlers. We propose how a business can check that the agents it wants can reach it. Technical white paper TW04 in the AI search lifecycle series by Viveka Mohan Das (stage: Before anyone asks). Claims are labelled Reported, Proposed or Verified. AI Accelerated Human Work - every deliverable is researched, created and stress-tested by a person; AI assists with review or adds research inputs, not authorship. https://aisearch.global/privacy/#ai-use",
+      "levels": [
+        "Query",
+        "Content"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-27"
     },
     {
       "id": "doi-10.5281/zenodo.25475723",
@@ -292,7 +560,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-27"
     },
     {
       "id": "doi-10.5281/zenodo.25488906",
@@ -317,7 +585,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-27"
     },
     {
       "id": "doi-10.5281/zenodo.25433672",
@@ -346,7 +614,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-27"
     },
     {
       "id": "doi-10.5281/zenodo.25457439",
@@ -4622,7 +4890,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-27"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -4961,7 +5229,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-27"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -5979,43 +6247,6 @@
       ],
       "topics": [
         "User Behavior"
-      ],
-      "source": "arXiv",
-      "first_detected": "2026-12-26"
-    },
-    {
-      "id": "arxiv-2607.03421v1",
-      "title": "AI Overviews in Academic Search: Evaluating AI-generated Summaries of Search Results in a Domain-specific Search Engine",
-      "authors": [
-        "Kevin Schott",
-        "Kanishka Silva",
-        "Ingo Frommholz",
-        "Philipp Mayr",
-        "Dagmar Kern",
-        "Daniel Hienert"
-      ],
-      "date": "2026-07-03",
-      "venue": "arXiv",
-      "type": "Preprint",
-      "doi": "",
-      "record": "http://arxiv.org/abs/2607.03421v1",
-      "pdf": "https://arxiv.org/pdf/2607.03421v1",
-      "abstract": "Evaluating search engine results pages (SERPs) to assess result relevance is a demanding step in academic search. In a formative mixed-methods design study, we examine AI-generated SERP-level summaries as a support feature in an academic search engine for social science information. First, we manually evaluated summaries of the top five results for 10 queries using two general-purpose models, one commercial and one open, deriving an exploratory six-category error taxonomy and five safeguards for scholarly deployment. We then conducted a within-subjects user study (n = 30) comparing interfaces with and without AI summaries. Confirmatory analyses showed consistent but non-significant trends favoring AI summaries for subjective workload, perceived usefulness, satisfaction, and decision-making confidence. Exploratory analyses suggested lower mental demand, with frustration also tending to be lower. Behaviorally, participants rarely expanded the summaries and descriptively made slightly fewer result clicks and query reformulations when summaries were available. Drawing on Information Foraging Theory and participant feedback, we suggest that AI summaries may concentrate SERP-level information scent to support early triage. Overall, the findings indicate that SERP-level AI summaries are a context- and user-dependent aid rather than a universal improvement, while contributing an error taxonomy, safeguard-aware deployment guidance, and concrete design implications for scholarly search.",
-      "levels": [
-        "Query",
-        "Content",
-        "Citation",
-        "Presentation"
-      ],
-      "domains": [
-        "Finance & Economics",
-        "Education & Academia",
-        "Science & Technology"
-      ],
-      "topics": [
-        "User Behavior",
-        "Safety & Risk",
-        "Platform & Interface"
       ],
       "source": "arXiv",
       "first_detected": "2026-12-26"
