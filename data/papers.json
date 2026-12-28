@@ -1,8 +1,45 @@
 {
-  "last_updated": "2026-12-27T11:40:06+08:00",
-  "new_in_latest_scan": 8,
+  "last_updated": "2026-12-28T12:00:43+08:00",
+  "new_in_latest_scan": 2,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.5281/zenodo.25652456",
+      "title": "Why Businesses Need Both SEO and GEO Services to Stay Visible Online",
+      "authors": [
+        "pepper serv"
+      ],
+      "date": "2026-12-26",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Other",
+      "doi": "10.5281/zenodo.25652456",
+      "record": "https://doi.org/10.5281/zenodo.25652456",
+      "pdf": "",
+      "abstract": "SEO services improve how a website ranks in traditional search results so that the right people find it and click through. A professional search engine optimization service usually covers four connected areas. Technical SEO makes sure search engines can crawl, render and index the site. That includes site speed, mobile usability, clean URL structures, XML sitemaps, canonical tags and structured data. If Google cannot access a page properly, nothing else matters. On-page SEO aligns each page with what people are actually searching for. This is where keyword research, search intent analysis, title tags, headings and internal linking come in. A service page for “commercial cleaning in Gurugram” needs a different structure from a blog post answering “how often should offices be deep cleaned”. Content strategy builds topical depth over time. Search engines reward sites that cover a subject thoroughly and accurately, so good SEO services plan clusters of related content rather than one-off posts. Off-page SEO builds authority through backlinks, digital PR, local citations and a well-managed Google Business Profile. For businesses that serve a specific city, local SEO often delivers the fastest commercial return. None of this has become obsolete. In fact, Google’s own guidance on its generative AI features states that SEO best practices remain relevant because those features are rooted in Google’s core ranking and quality systems. Google also says there are no additional technical requirements to appear in AI Overviews or AI Mode beyond being indexed and eligible to show a snippet. That is the strongest argument for continuing to invest in a search engine optimisation service: it is the entry ticket to AI search, not a competitor to it. Know More Shopify vs WooCommerce: Which Is Better for Your Store? Shopify SEO: An Ecommerce SEO Checklist for D2C Stores What a GEO Service Adds Generative engine optimisation (GEO) focuses on a different outcome. Instead of asking “where does my page rank?”, it asks “when an AI system answers a question in my category, does it mention, cite or recommend my brand, and does it describe us accurately?” The term comes from a 2023 research paper by teams at Princeton University, Georgia Tech, the Allen Institute for AI and IIT Delhi, later presented at the ACM KDD conference in 2024. The researchers tested how content changes affected visibility inside AI-generated answers and found that adding citations, quotations from relevant sources and statistics could lift visibility by up to 40% in their benchmark. A 2026 survey of GEO research rightly cautions that the 40% figure was a best-case result under specific test conditions, not a general promise. Even so, the core finding has held up: how information is presented changes whether an AI system uses it. In practice, generative engine optimisation services usually involve the following kinds of work. Content is restructured so that each section answers a specific question in clear, self-contained passages that an AI system can lift and cite. Claims are backed with verifiable data and named sources. Entity information (who you are, what you do, where you operate, who you serve) is made consistent across your website, Google Business Profile, directories, LinkedIn and industry listings. Brand mentions are earned on the third-party sites, review platforms, forums and video channels that AI systems draw from. And visibility is tracked by running the prompts your customers actually ask in ChatGPT, Gemini, Perplexity and Google AI Mode, then recording whether your brand appears. That last point matters more than it seems. A GEO service measures success with metrics most SEO reports never show: share of AI mentions against competitors, citation frequency, and whether the AI’s description of your business is correct. Why One Without the Other Leaves Gaps The clearest evidence for running both comes from research on where AI citations actually come from. In mid-2025, Ahrefs found that about 76% of pages cited in AI Overviews also ranked in Google’s top 10. When the company repeated the study in March 2026 with a larger dataset of 863,000 keyword results and 4 million cited URLs, that figure had dropped to about 38%. Roughly a third of cited pages did not appear in the top 100 results at all. Ahrefs linked this shift to “query fan-out”, where the AI breaks a question into several related sub-queries and pulls sources from each of them. Read those two numbers together and the case for both disciplines becomes obvious. Strong rankings still give you a meaningful head start in AI answers, which is why SEO services remain essential. But ranking first for your main keyword no longer guarantees a citation, because the AI is also looking at sub-questions you may never have targeted. Generative engine optimisation services are designed to cover exactly those sub-questions and the off-site signals around them. The same Ahrefs research reported that YouTube had become the most cited domain in AI Overviews, and that brand mentions on YouTube showed the strongest correlation with AI Overview visibility in a study of 75,000 brands. Most traditional SEO plans do not treat video transcripts and third-party mentions as core deliverables. A GEO service does. The gap runs the other way too. A business that chases AI mentions without solid technical SEO will struggle, because AI systems that rely on web retrieval still need to find, crawl and trust your pages. Google’s May 2026 guide on optimising for generative AI features went further, explicitly busting several “AEO/GEO” myths and warning that mass-producing pages to game AI answers can breach its scaled content abuse policy. GEO built on shortcuts tends to backfire. GEO built on a strong search engine optimisation service foundation tends to compound. SEO vs GEO: A Side-by-Side Comparison Aspect SEO services GEO service Main goal Rank pages in search results and earn clicks Get the brand cited, mentioned and described accurately in AI answers Where results show Google and Bing results pages, Maps, local pack Google AI Overviews and AI Mode, ChatGPT, Gemini, Perplexity, Copilot Core work Technical fixes, keyword targeting, content, backlinks, local SEO Answer-ready content, data and sources, entity consistency, third-party brand mentions Unit of optimisation Keyword and page Question, passage and brand entity Key metrics Rankings, organic traffic, conversions AI mention share, citation frequency, accuracy of brand descriptions, referral traffic from AI tools Time to impact Usually several months for competitive terms Varies by platform; tied closely to existing authority and content quality Dependency Works on its own Works best on top of strong SEO foundations How SEO and GEO Work Together in Practice The most effective approach treats SEO services and generative engine optimisation services as two layers of the same programme rather than two separate vendors. It usually starts with a combined audit. The SEO side checks crawlability, indexation, page speed, rankings and backlink health. The GEO side runs a set of real customer prompts through the major AI platforms and records which competitors get named, which sources get cited and how the business is described. Placing both reports side by side tends to reveal patterns quickly, for example a page that ranks well but never gets cited because its answers are buried under long introductions. Content is then built to serve both audiences at once. A well-structured page with clear headings, direct answers near the top of each section, original data, named sources and a genuine FAQ performs well for human readers, for Google’s ranking systems and for AI retrieval. Structured data such as Organization, LocalBusiness, Product and FAQ schema helps search engines understand the page and makes it eligible for rich results. Authority-building covers both link equity and brand presence. Digital PR that earns a link from an industry publication supports rankings. The same coverage, along with reviews, YouTube content, podcast appearances and listings on trusted directories, gives AI systems more consistent signals about who you are. Reporting finally brings the two together. Organic sessions and conversions show whether SEO is working. AI visibility tracking shows whether the GEO service is working. Referral traffic from chatgpt.com, perplexity.ai and similar sources, which now shows up in most analytics tools, links the two to revenue. What This Means for Businesses in India For Indian businesses, the timing is particularly relevant. India is one of ChatGPT’s largest markets by weekly users, and AI-generated answers are increasingly shaping how buyers shortlist service providers, compare products and check reviews before they ever visit a website. Local businesses feel this first. When someone asks an AI tool for “the best dry cleaners in South Delhi” or “a reliable CA firm in Pune for GST filing”, the answer draws on Google Business Profile data, review sites, local directories and news mentions as much as on any single website. A clinic, salon, coaching institute or B2B manufacturer with an inconsistent address, outdated service list or thin reviews can be left out of those answers even if its website ranks reasonably well. B2B companies face a slightly different challenge. Procurement teams and founders now use AI tools to research categories like “ERP providers for mid-size manufacturers in India” before they contact anyone. If your case studies, client names, certifications and pricing approach are not stated clearly and consistently online, the AI has nothing concrete to cite. Multilingual search is another factor. A large share of Indian users search in Hindi and regional languages, and AI assistants increasingly answer in those languages. B",
+      "levels": [
+        "Query",
+        "Content",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Health & Medicine",
+        "Finance & Economics",
+        "Politics, Government & News",
+        "Commerce & Consumer",
+        "Education & Academia",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Citation & Provenance",
+        "Technical Evaluation",
+        "Platform & Interface"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-28"
+    },
     {
       "id": "doi-10.5281/zenodo.25595043",
       "title": "How Do You Measure AI Search When Clicks Disappear?",
@@ -33,7 +70,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.5281/zenodo.25591287",
@@ -64,7 +101,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.1002/pra2.70056",
@@ -101,7 +138,39 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
+    },
+    {
+      "id": "doi-10.34874/imist.prsm/reinnova-v7i27.73846",
+      "title": "Consumer trust and perceived brand credibility in generative search: Managerial implications and empirical evidence from Moroccan consumers",
+      "authors": [
+        "Said Maizzou",
+        "Abdelhak Anajar",
+        "Manal MOUSTAOUI"
+      ],
+      "date": "2026-12-24",
+      "venue": "REVUE DE L’ENTREPRENEURIAT ET DE L’INNOVATION",
+      "type": "Article",
+      "doi": "10.34874/imist.prsm/reinnova-v7i27.73846",
+      "record": "https://doi.org/10.34874/imist.prsm/reinnova-v7i27.73846",
+      "pdf": "https://revues.imist.ma/index.php/REINNOVA/article/download/73846/36339",
+      "abstract": "Generative AI assistants and AI-generated search summaries, such as Google's AI Overviews (formerly Search Generative Experience), increasingly answer consumer queries with synthesised responses that name specific brands. Generative engine optimisation (GEO) refers to practices that aim to secure brand presence in such answers, yet little is known about how consumers judge the credibility of brands cited by AI systems. Drawing on research on search engine optimisation (SEO), source credibility and trust in AI recommendations, this study examines individual factors associated with the perceived credibility of AIcited brands. A cross-sectional online survey of 151 consumers, mostly young and highly educated, was conducted in Morocco in April–May 2026 with a convenience sample. Data were analysed with descriptive statistics, Pearson chi-square tests with Cramér's V, Spearman's rank correlation and exploratory multiple linear regressions. Forty-six per cent of respondents considered a brand cited by an AI system credible, 43% answered that it depended, and 11% did not. Trust in AI-generated answers was associated with the perceived credibility of AI-cited brands (χ²(4) = 21.87, p < .001, V = .27), whereas frequency of AI use was not (ρ = .06, p = .47). Age was associated with perceived credibility (χ²(8) = 30.52, p < .001, V = .32), with no rejection among 18–24-yearolds and greater scepticism among respondents aged 50 and over, a small group. The gender difference in self-reported purchase influence was not significant (χ²(2) = 5.45, p = .066). Several contingency tables had low expected counts, and all findings are associational. The study adds consumer-side evidence from a North African context to a GEO literature dominated by systemside studies, and it outlines the experimental designs needed to test whether presence in AI answers changes brand credibility. Keywords— generative engine optimisation, AI Overviews, search engine optimisation, source credibility, trust in AI, brand credibility, consumer behaviour, Morocco",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "User Behavior",
+        "Bias & Fairness",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.24412/2071-3762-2026-11353-59-65",
@@ -126,7 +195,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.17504/protocols.io.q2lydzo4qlx9/v1",
@@ -182,7 +251,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.5281/zenodo.25518950",
@@ -210,7 +279,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.5281/zenodo.25526209",
@@ -241,7 +310,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.5281/zenodo.25525957",
@@ -272,7 +341,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.5281/zenodo.25526111",
@@ -301,7 +370,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.5281/zenodo.25526178",
@@ -331,7 +400,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.5281/zenodo.25526444",
@@ -360,7 +429,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.5281/zenodo.25525901",
@@ -388,7 +457,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.5281/zenodo.25526043",
@@ -419,7 +488,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.5281/zenodo.25525813",
@@ -447,7 +516,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.5281/zenodo.25525741",
@@ -476,7 +545,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.5281/zenodo.25525487",
@@ -503,7 +572,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.5281/zenodo.25475723",
@@ -614,7 +683,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.5281/zenodo.25457439",
@@ -4890,7 +4959,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -5229,7 +5298,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-27"
+      "first_detected": "2026-12-28"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
