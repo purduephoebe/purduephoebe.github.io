@@ -1,8 +1,62 @@
 {
-  "last_updated": "2026-12-28T12:00:43+08:00",
+  "last_updated": "2026-12-29T13:24:33+08:00",
   "new_in_latest_scan": 2,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.5281/zenodo.25695984",
+      "title": "Empirical Cross-Audit of 419 Latin American Online Stores (KusiReadiness) vs Live Citations in Google AI Mode and Google AI Overviews - 717 Live Calls (149 Unique Prompts) - December 2026",
+      "authors": [
+        "julio Arévalo Piedra."
+      ],
+      "date": "2026-12-27",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Dataset",
+      "doi": "10.5281/zenodo.25695984",
+      "record": "https://doi.org/10.5281/zenodo.25695984",
+      "pdf": "",
+      "abstract": "Empirical dataset crossing technical AI-readiness telemetry (KusiReadiness v2) of 419 active Latin American online stores (143 Argentina, 138 Colombia, 138 Peru) against 717 live Google AI Search calls (537 Google AI Mode + 180 Google AI Overviews; 723 HTTP attempts including 6 retries, 0 terminal failures) spanning 149 unique prompts and executed on 27 December 2026. Includes (1) pseudonymized country-matched paired brand comparison of all 52 stores with HTTP 403 perimeter blocks to GPTBot (40 behind Cloudflare: 8 cf-mitigated challenge, 32 CF-Ray without cf-mitigated; 12 non-Cloudflare) vs 52 clean stores (k=3, 312 calls); (2) commercial ecommerce category sweep across AR, CO, and PE (45 prompts x k=5 in AI Mode = 225 calls; 36 prompts x k=5 in AI Overviews = 180 calls); and (3) full k=5 citation persistence and volatility metrics. Reports three distinct citation metrics: raw citation occurrences (AI Mode 3.82; AI Overviews 14.28), unique domain presences per call (AI Mode 3.31; AI Overviews 10.92) and mean resolved domains per call (2.96 in the paired brand CSV, excluding unresolved google.com/goto redirects). Results are consistent with Google AI Mode and AI Overviews relying on Googlebot (JS rendering + WAF whitelisting) and suggest that GPTBot-403 and heavy JS do not suppress Google AI brand citations (93.6% vs 94.9%; descriptive difference -1.28 pp, 95% bootstrap CI approx. -8.3 to +5.8 pp); the contrast is descriptive and not causal, and findings do not generalise to native non-rendering AI crawlers (ChatGPT, Perplexity, Claude).",
+      "levels": [
+        "Query",
+        "Citation"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-29"
+    },
+    {
+      "id": "doi-10.6084/m9.figshare.35498386",
+      "title": "2027 Local SEO and AI Search Readiness Study: 100,000 US Local Business Websites",
+      "authors": [
+        "Taltri"
+      ],
+      "date": "2026-12-27",
+      "venue": "Figshare",
+      "type": "Dataset",
+      "doi": "10.6084/m9.figshare.35498386",
+      "record": "https://doi.org/10.6084/m9.figshare.35498386",
+      "pdf": "",
+      "abstract": "Aggregate benchmark tables from Taltri's December 2026 crawl of 100,000 US small-business homepages across all 50 states, DC, and 22 local service industries. Covers tap-to-call phone links (39.0% missing), Google search previews (47.7% missing or poorly sized), LocalBusiness structured data (21%), llms.txt adoption (6.8%), and CMS platform differences. Full interactive study: https://taltri.com/study/ | Free Local SEO Percentile Grader: https://taltri.com/tools/local-seo-percentile-grader/",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-29"
+    },
     {
       "id": "doi-10.5281/zenodo.25652456",
       "title": "Why Businesses Need Both SEO and GEO Services to Stay Visible Online",
@@ -38,7 +92,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.25595043",
@@ -70,7 +124,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.25591287",
@@ -101,44 +155,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
-    },
-    {
-      "id": "doi-10.1002/pra2.70056",
-      "title": "AI Overviews in Academic Search: Evaluating AI ‐generated Summaries of Search Results in a Domain‐specific Search Engine",
-      "authors": [
-        "Kevin Schott",
-        "Kanishka Silva",
-        "Ingo Frommholz",
-        "Philipp Mayr",
-        "Dagmar Kern",
-        "Daniel Hienert"
-      ],
-      "date": "2026-12-24",
-      "venue": "Proceedings of the Association for Information Science and Technology",
-      "type": "Article",
-      "doi": "10.1002/pra2.70056",
-      "record": "https://doi.org/10.1002/pra2.70056",
-      "pdf": "https://arxiv.org/pdf/2607.03421",
-      "abstract": "Evaluating search engine results pages (SERPs) to assess result relevance is a demanding step in academic search. In a formative mixed‐methods design study, we examine AI‐generated SERP‐level summaries as a support feature in an academic search engine for social science information. First, we manually evaluated summaries of the top five results for 10 queries using two general‐purpose models, one commercial and one open, deriving an exploratory six‐category error taxonomy and five safeguards for scholarly deployment. We then conducted a within‐subjects user study (𝑛 = 30) comparing interfaces with and without AI summaries. Confirmatory analyses showed consistent but non‐significant trends favoring AI summaries for subjective workload, perceived usefulness, satisfaction, and decision‐making confidence. Exploratory analyses suggested lower mental demand, with frustration also tending to be lower. Behaviorally, participants rarely expanded the summaries and descriptively made slightly fewer result clicks and query reformulations when summaries were available. Drawing on Information Foraging Theory and participant feedback, we suggest that AI summaries may concentrate SERP‐level information scent to support early triage. Overall, the findings indicate that SERP‐level AI summaries are a context‐ and user‐dependent aid rather than a universal improvement, while contributing an error taxonomy, safeguard‐aware deployment guidance, and concrete design implications for scholarly search.",
-      "levels": [
-        "Query",
-        "Content",
-        "Citation",
-        "Presentation"
-      ],
-      "domains": [
-        "Finance & Economics",
-        "Education & Academia",
-        "Science & Technology"
-      ],
-      "topics": [
-        "User Behavior",
-        "Safety & Risk",
-        "Platform & Interface"
-      ],
-      "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.34874/imist.prsm/reinnova-v7i27.73846",
@@ -170,7 +187,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.24412/2071-3762-2026-11353-59-65",
@@ -195,7 +212,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.17504/protocols.io.q2lydzo4qlx9/v1",
@@ -251,7 +268,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.25518950",
@@ -279,7 +296,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.25526209",
@@ -310,7 +327,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.25525957",
@@ -341,7 +358,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.25526111",
@@ -370,7 +387,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.25526178",
@@ -400,7 +417,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.25526444",
@@ -429,7 +446,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.25525901",
@@ -457,7 +474,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.25526043",
@@ -488,7 +505,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.25525813",
@@ -516,7 +533,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.25525741",
@@ -545,7 +562,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.25525487",
@@ -683,7 +700,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.25457439",
@@ -1637,7 +1654,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.48550/arxiv.2612.05157",
@@ -2185,7 +2202,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.24546712",
@@ -2241,7 +2258,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.24514048",
@@ -3093,7 +3110,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.24191025",
@@ -3425,7 +3442,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.23996780",
@@ -4004,7 +4021,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "arxiv-2610.40164v1",
@@ -4036,7 +4053,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.23740428",
@@ -4959,7 +4976,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -5298,7 +5315,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-28"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -5421,7 +5438,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.23028277",
@@ -5795,7 +5812,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.22856034",
@@ -5918,7 +5935,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.5281/zenodo.22707850",
@@ -6005,7 +6022,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.65150/ep-jsshrs/v2e9/2026-04",
@@ -6084,7 +6101,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "arxiv-2608.29063v1",
@@ -6116,7 +6133,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "arxiv-2608.18352v1",
@@ -6147,7 +6164,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "arxiv-2609.05463v1",
@@ -6175,7 +6192,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "arxiv-2608.04831v1",
@@ -6206,7 +6223,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.13140/rg.2.2.36059.12325",
@@ -6318,7 +6335,44 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
+    },
+    {
+      "id": "arxiv-2607.03421v1",
+      "title": "AI Overviews in Academic Search: Evaluating AI-generated Summaries of Search Results in a Domain-specific Search Engine",
+      "authors": [
+        "Kevin Schott",
+        "Kanishka Silva",
+        "Ingo Frommholz",
+        "Philipp Mayr",
+        "Dagmar Kern",
+        "Daniel Hienert"
+      ],
+      "date": "2026-07-03",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "doi": "10.1002/pra2.70056",
+      "record": "http://arxiv.org/abs/2607.03421v1",
+      "pdf": "https://arxiv.org/pdf/2607.03421v1",
+      "abstract": "Evaluating search engine results pages (SERPs) to assess result relevance is a demanding step in academic search. In a formative mixed-methods design study, we examine AI-generated SERP-level summaries as a support feature in an academic search engine for social science information. First, we manually evaluated summaries of the top five results for 10 queries using two general-purpose models, one commercial and one open, deriving an exploratory six-category error taxonomy and five safeguards for scholarly deployment. We then conducted a within-subjects user study (n = 30) comparing interfaces with and without AI summaries. Confirmatory analyses showed consistent but non-significant trends favoring AI summaries for subjective workload, perceived usefulness, satisfaction, and decision-making confidence. Exploratory analyses suggested lower mental demand, with frustration also tending to be lower. Behaviorally, participants rarely expanded the summaries and descriptively made slightly fewer result clicks and query reformulations when summaries were available. Drawing on Information Foraging Theory and participant feedback, we suggest that AI summaries may concentrate SERP-level information scent to support early triage. Overall, the findings indicate that SERP-level AI summaries are a context- and user-dependent aid rather than a universal improvement, while contributing an error taxonomy, safeguard-aware deployment guidance, and concrete design implications for scholarly search.",
+      "levels": [
+        "Query",
+        "Content",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Education & Academia",
+        "Science & Technology"
+      ],
+      "topics": [
+        "User Behavior",
+        "Safety & Risk",
+        "Platform & Interface"
+      ],
+      "source": "arXiv",
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.67231/jr22cv71",
@@ -6416,7 +6470,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "pmlr-kakimov26a",
@@ -6476,7 +6530,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "arxiv-2605.14021v2",
@@ -6506,7 +6560,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26",
+      "first_detected": "2026-12-29",
       "domains": [
         "Politics, Government & News",
         "Commerce & Consumer"
@@ -6566,7 +6620,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "arxiv-2604.27790v1",
@@ -6600,7 +6654,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "arxiv-2604.25707v2",
@@ -6628,7 +6682,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "arxiv-2603.29071v1",
@@ -6657,7 +6711,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "arxiv-2603.16138v2",
@@ -6687,7 +6741,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26",
+      "first_detected": "2026-12-29",
       "domains": [
         "Politics, Government & News"
       ]
@@ -6721,7 +6775,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "arxiv-2602.18455v7",
@@ -6748,7 +6802,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "arxiv-2601.22493v2",
@@ -6782,7 +6836,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "arxiv-2602.22221v2",
@@ -6814,7 +6868,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "arxiv-2512.02665v1",
@@ -6843,7 +6897,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "arxiv-2511.12920v4",
@@ -6877,7 +6931,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26",
+      "first_detected": "2026-12-29",
       "domains": [
         "Health & Medicine",
         "Science & Technology"
@@ -6910,7 +6964,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.2196-79961",
@@ -6971,7 +7025,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-26"
+      "first_detected": "2026-12-29"
     },
     {
       "id": "doi-10.3145-thinkepi.2025.e19a08",
