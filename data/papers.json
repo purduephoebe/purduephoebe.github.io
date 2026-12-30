@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T13:24:33+08:00",
-  "new_in_latest_scan": 2,
+  "last_updated": "2026-12-30T12:20:27+08:00",
+  "new_in_latest_scan": 0,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
     {
@@ -55,7 +55,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-29"
+      "first_detected": "2026-12-30"
     },
     {
       "id": "doi-10.5281/zenodo.25652456",
@@ -92,7 +92,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-29"
+      "first_detected": "2026-12-30"
     },
     {
       "id": "doi-10.5281/zenodo.25595043",
@@ -124,7 +124,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-29"
+      "first_detected": "2026-12-30"
     },
     {
       "id": "doi-10.5281/zenodo.25591287",
@@ -155,7 +155,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-29"
+      "first_detected": "2026-12-30"
     },
     {
       "id": "doi-10.34874/imist.prsm/reinnova-v7i27.73846",
@@ -187,7 +187,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-29"
+      "first_detected": "2026-12-30"
     },
     {
       "id": "doi-10.24412/2071-3762-2026-11353-59-65",
@@ -212,7 +212,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-29"
+      "first_detected": "2026-12-30"
     },
     {
       "id": "doi-10.17504/protocols.io.q2lydzo4qlx9/v1",
@@ -268,7 +268,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-29"
+      "first_detected": "2026-12-30"
     },
     {
       "id": "doi-10.5281/zenodo.25518950",
@@ -327,7 +327,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-29"
+      "first_detected": "2026-12-30"
     },
     {
       "id": "doi-10.5281/zenodo.25525957",
@@ -358,7 +358,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-29"
+      "first_detected": "2026-12-30"
     },
     {
       "id": "doi-10.5281/zenodo.25526111",
@@ -387,7 +387,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-29"
+      "first_detected": "2026-12-30"
     },
     {
       "id": "doi-10.5281/zenodo.25526178",
@@ -417,7 +417,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-29"
+      "first_detected": "2026-12-30"
     },
     {
       "id": "doi-10.5281/zenodo.25526444",
@@ -446,7 +446,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-29"
+      "first_detected": "2026-12-30"
     },
     {
       "id": "doi-10.5281/zenodo.25525901",
@@ -4976,7 +4976,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-29"
+      "first_detected": "2026-12-30"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -5315,7 +5315,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-29"
+      "first_detected": "2026-12-30"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
