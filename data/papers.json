@@ -1,8 +1,70 @@
 {
-  "last_updated": "2026-12-30T12:20:27+08:00",
-  "new_in_latest_scan": 0,
+  "last_updated": "2026-12-31T12:31:11+08:00",
+  "new_in_latest_scan": 2,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.17632/ntv6fwrbr3",
+      "title": "2027 US Google AI Overview Trigger & Citation Landscape Dataset (150 Live US Queries & 297 Citations)",
+      "authors": [
+        "Bob Jiang"
+      ],
+      "date": "2026-12-29",
+      "venue": "Mendeley Data",
+      "type": "Dataset",
+      "doi": "10.17632/ntv6fwrbr3",
+      "record": "https://doi.org/10.17632/ntv6fwrbr3",
+      "pdf": "",
+      "abstract": "Live-captured December 26, 2026 empirical dataset (2027 Edition) analyzing Google AI Overview trigger rates, citation counts, cited domains, and Top-10 organic SERP overlap across 150 commercial, informational, and comparison US search queries spanning E-Commerce & Retail Tech, AI Agents & Developer APIs, SEO & B2B SaaS, and Cloud & Data Engineering. Contains 297 structured AI Overview citations and domain-level overlap metrics. Collected via Pangolinfo AI Overview SERP API (https://www.pangolinfo.com/ai-overview-serp-api/) | CERN Zenodo Archive: https://zenodo.org/records/25644734 (DOI: 10.5281/zenodo.25644734).",
+      "levels": [
+        "Query",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-31"
+    },
+    {
+      "id": "doi-10.48550/arxiv.2612.44610",
+      "title": "Zero-Click News: How Evolving Search Interfaces Shape News Seeking",
+      "authors": [
+        "Alisa Rieger",
+        "Ardelia Christina",
+        "Vitalii Hirak",
+        "Stefan Dietze",
+        "Ran Yu"
+      ],
+      "date": "2026-12-28",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "doi": "10.48550/arxiv.2612.44610",
+      "record": "https://doi.org/10.48550/arxiv.2612.44610",
+      "pdf": "https://arxiv.org/pdf/2612.44610",
+      "abstract": "The evolution of search engine interfaces and functions, especially the increasing integration of Large Language Models (LLMs), reshapes how users access, engage with, and make sense of information. This study investigates how interactions with news-related information are affected, where shifts in information behavior can have substantial downstream effects on public discourse and democratic processes. We conducted a preregistered, crowdsourcing user study (N = 367), asking participants to engage with information on a current news topics to write an assessment of it for a friend, who values their perspective. For that, they had access to either ten-blue-links (ranked search results only), advanced-features (ranked search results and features like top stories and AI overviews), or AI mode search (chat-based with text output and links to sources). We did not find evidence for tool differences in immediate search outcomes (i.e., concept coverage, critical reasoning, reception by others, and uncertainty perception). However, exploratory insights suggest variance across topics and interactions between information access tools and participants' prior topic understanding, as well as their engagement with the task, which warrant further investigation. Additionally, we found a very high proportion of zero-click searches in the AI mode condition (86%), where participants only engaged with the generated output and did not click on any links to external sources. We discuss the distinct responsibility this highlights for search engines that offer LLM-driven features for news-related queries.",
+      "levels": [
+        "Content",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Politics, Government & News"
+      ],
+      "topics": [
+        "User Behavior",
+        "Citation & Provenance",
+        "Platform & Interface"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2026-12-31"
+    },
     {
       "id": "doi-10.5281/zenodo.25695984",
       "title": "Empirical Cross-Audit of 419 Latin American Online Stores (KusiReadiness) vs Live Citations in Google AI Mode and Google AI Overviews - 717 Live Calls (149 Unique Prompts) - December 2026",
@@ -55,7 +117,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-30"
+      "first_detected": "2026-12-31"
     },
     {
       "id": "doi-10.5281/zenodo.25652456",
@@ -92,7 +154,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-30"
+      "first_detected": "2026-12-31"
     },
     {
       "id": "doi-10.5281/zenodo.25595043",
@@ -124,7 +186,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-30"
+      "first_detected": "2026-12-31"
     },
     {
       "id": "doi-10.5281/zenodo.25591287",
@@ -155,7 +217,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-30"
+      "first_detected": "2026-12-31"
     },
     {
       "id": "doi-10.34874/imist.prsm/reinnova-v7i27.73846",
@@ -268,7 +330,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-30"
+      "first_detected": "2026-12-31"
     },
     {
       "id": "doi-10.5281/zenodo.25518950",
@@ -327,7 +389,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-30"
+      "first_detected": "2026-12-31"
     },
     {
       "id": "doi-10.5281/zenodo.25525957",
@@ -358,7 +420,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-30"
+      "first_detected": "2026-12-31"
     },
     {
       "id": "doi-10.5281/zenodo.25526111",
@@ -387,7 +449,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-30"
+      "first_detected": "2026-12-31"
     },
     {
       "id": "doi-10.5281/zenodo.25526178",
@@ -417,7 +479,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-30"
+      "first_detected": "2026-12-31"
     },
     {
       "id": "doi-10.5281/zenodo.25526444",
@@ -4976,7 +5038,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-30"
+      "first_detected": "2026-12-31"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -5315,7 +5377,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-30"
+      "first_detected": "2026-12-31"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
