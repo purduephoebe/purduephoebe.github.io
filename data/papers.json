@@ -1,8 +1,67 @@
 {
-  "last_updated": "2026-12-31T12:31:11+08:00",
-  "new_in_latest_scan": 2,
+  "last_updated": "2027-01-01T12:47:17+08:00",
+  "new_in_latest_scan": 3,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
+    {
+      "id": "doi-10.5281/zenodo.25816836",
+      "title": "UK AEO/GEO, JSON-LD Schema & AI Crawler Checklist (2026) + check-aeo CLI",
+      "authors": [
+        "Reza Razm"
+      ],
+      "date": "2026-12-31",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Software",
+      "doi": "10.5281/zenodo.25816836",
+      "record": "https://doi.org/10.5281/zenodo.25816836",
+      "pdf": "",
+      "abstract": "Practical 2026 engineering checklist and zero-dependency Node.js CLI validator (check-aeo) for auditing UK SME websites for Answer Engine Optimisation (AEO), Generative Engine Optimisation (GEO), server-rendered JSON-LD structured data, and AI search crawler readiness across Google AI Overviews/AI Mode, ChatGPT Search, Perplexity, and Claude. Maintained by Hand On Web Ltd (Chester, UK · Companies House 15037917 · ICO ZC232436 · Google Partner) alongside its AI Visibility (AEO & GEO) services, technical SEO services, and free browser SEO and AI visibility tools hub. What the CLI & Checklist Validate Search vs. AI training crawler separation: verifies robots.txt rules for retrieval bots (Googlebot, Bingbot, OAI-SearchBot, PerplexityBot) independently from training scrapers (GPTBot, ClaudeBot, CCBot, Google-Extended). 2026 JSON-LD schema hygiene: checks server-rendered Organization, LocalBusiness/ProfessionalService, and Service blocks and flags retired schema types (FAQPage retired May 2026, HowTo, SpecialAnnouncement). SSR HTML, canonicals & UK entity signals: checks HTTP status, indexability, canonical self-consistency, UK postcode/landline alignment, and optional /llms.txt structure. Companion Free Browser SEO, AEO/GEO & Schema Tools Engineers and site owners who want hosted browser checks alongside the local CLI can use Hand On Web's free browser tools (no sign-up required): AI Visibility Checker — audits how AI assistants discover, describe, and compare a UK business against local competitors. Website Health Check — runs a quick technical SEO, mobile readiness, and on-page hygiene diagnostic. Schema Markup Generator — builds clean, copy-ready JSON-LD structured data for Organization, LocalBusiness, and service pages. Robots.txt Generator — creates crawler-access policies separating search retrieval bots from AI training crawlers. XML Sitemap Generator — generates standards-compliant XML sitemaps for clean crawl discovery. Meta Tag Generator — produces valid title, description, canonical, and social metadata tags. Google SERP Preview Tool — previews desktop and mobile title/meta pixel truncation before publishing. Heading Structure Checker — inspects H1–H6 semantic hierarchy and content outline clarity for crawlers and answer engines. Redirect Chain Checker — traces 301/302/307/308 redirect hops, canonical loops, and final HTTP status codes. Open Graph & Social Card Checker — validates og:* and Twitter/X card metadata rendered in server HTML. Website Speed Test — measures page load performance and Core Web Vitals bottlenecks. SSL Certificate Checker — verifies HTTPS certificate chain validity, expiry, and TLS configuration. AI ROI Calculator — models UK SME time-saving and enquiry-response payback for AI automation projects.",
+      "levels": [
+        "Presentation"
+      ],
+      "domains": [
+        "Health & Medicine",
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Bias & Fairness",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2027-01-01"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25788823",
+      "title": "Generative Engine Optimization and Answer Engine Citation Dynamics: Four-Engine Brand Citation Benchmark (N=52) and 98-Domain AI Crawler robots.txt & /llms.txt Governance Dataset (ai-seo v0.1.0)",
+      "authors": [
+        "Lucas Vance"
+      ],
+      "date": "2026-12-30",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Dataset",
+      "doi": "10.5281/zenodo.25788823",
+      "record": "https://doi.org/10.5281/zenodo.25788823",
+      "pdf": "",
+      "abstract": "Reproducible empirical dataset and companion MIT-licensed Python toolkit (ai-seo v0.1.0) supporting the manuscript 'Generative Engine Optimization and Answer Engine Citation Dynamics: An Empirical Audit of llms.txt Adoption, AI Crawler robots.txt Governance, and Four-Engine Brand Visibility.' Combines (1) N=52 live commercial buyer evaluations across ChatGPT Search, Perplexity, Google Gemini, and Google AI Overviews yielding 331 canonicalized root-domain citations across 6 B2B SaaS cohort brands and 89 listed third-party publishers (0% private customer telemetry; strict Null-Honest coding of 0/10 untriggered Google AI Overviews panels), and (2) a polite HTTPS governance audit of n=98 public root domains (54 B2B SaaS vendors across 9 industries, 34 AI-cited third-party editorial/documentation publishers, and 10 major review/community authorities) evaluating RFC 9309 robots.txt rules across 14 AI search-grounding and model-training tokens plus /llms.txt and /llms-full.txt structural compliance.",
+      "levels": [
+        "Query",
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Commerce & Consumer",
+        "Law & Public Policy"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance",
+        "Technical Evaluation"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2027-01-01"
+    },
     {
       "id": "doi-10.17632/ntv6fwrbr3",
       "title": "2027 US Google AI Overview Trigger & Citation Landscape Dataset (150 Live US Queries & 297 Citations)",
@@ -30,7 +89,33 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-31"
+      "first_detected": "2027-01-01"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25752098",
+      "title": "2027 B2B SaaS AI Search Readiness Study (N=100): llms.txt Adoption, AI Crawler Permissions, and Entity Schema Gaps",
+      "authors": [
+        "Vinayak Pandey"
+      ],
+      "date": "2026-12-29",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25752098",
+      "record": "https://doi.org/10.5281/zenodo.25752098",
+      "pdf": "https://zenodo.org/records/25752099/files/Sterling_Cite_2027_B2B_SaaS_AI_Readiness_Study_N100.pdf",
+      "abstract": "Empirical technical audit of 100 mid-market B2B SaaS websites conducted on December 23, 2026 by Sterling Cite. Key findings: 74% (74/100) have published a valid /llms.txt file, yet 59% (56/95 parseable sites) still lack SoftwareApplication JSON-LD markup, 14% (13/95) ship zero structured data on their homepage, 20% (19/95) list zero sameAs entity corroboration links, and several domains publish /llms.txt while simultaneously disallowing GPTBot, ClaudeBot, or Google-Extended in robots.txt. Full study and methodology: https://sterlingcite.com/blog/100-b2b-saas-ai-readiness-study-2027.htmlRaw CC BY 4.0 dataset (CSV): https://sterlingcite.com/data/sterling-cite-100-b2b-saas-ai-readiness-2026.csvInteractive AI visibility checklist: https://sterlingcite.com/blog/ai-visibility-audit-checklist-template.htmlPublisher: Sterling Cite (https://sterlingcite.com/)",
+      "levels": [
+        "Citation"
+      ],
+      "domains": [
+        "Finance & Economics",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.48550/arxiv.2612.44610",
@@ -63,7 +148,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-31"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.5281/zenodo.25695984",
@@ -117,7 +202,7 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-31"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.5281/zenodo.25652456",
@@ -154,7 +239,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-31"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.5281/zenodo.25595043",
@@ -186,7 +271,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-31"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.5281/zenodo.25591287",
@@ -330,7 +415,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-31"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.5281/zenodo.25518950",
@@ -1716,7 +1801,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.48550/arxiv.2612.05157",
@@ -2264,7 +2349,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.5281/zenodo.24546712",
@@ -2320,7 +2405,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.5281/zenodo.24514048",
@@ -3172,7 +3257,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.5281/zenodo.24191025",
@@ -3504,7 +3589,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.5281/zenodo.23996780",
@@ -4083,7 +4168,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "arxiv-2610.40164v1",
@@ -4115,7 +4200,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.5281/zenodo.23740428",
@@ -5038,7 +5123,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-31"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -5377,7 +5462,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2026-12-31"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -5500,7 +5585,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.5281/zenodo.23028277",
@@ -5874,7 +5959,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.5281/zenodo.22856034",
@@ -5997,7 +6082,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.5281/zenodo.22707850",
@@ -6084,7 +6169,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.65150/ep-jsshrs/v2e9/2026-04",
@@ -6163,7 +6248,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "arxiv-2608.29063v1",
@@ -6195,7 +6280,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "arxiv-2608.18352v1",
@@ -6226,7 +6311,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "arxiv-2609.05463v1",
@@ -6254,7 +6339,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "arxiv-2608.04831v1",
@@ -6285,7 +6370,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.13140/rg.2.2.36059.12325",
@@ -6397,7 +6482,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "arxiv-2607.03421v1",
@@ -6434,7 +6519,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.67231/jr22cv71",
@@ -6532,7 +6617,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "pmlr-kakimov26a",
@@ -6592,7 +6677,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "arxiv-2605.14021v2",
@@ -6622,7 +6707,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29",
+      "first_detected": "2027-01-01",
       "domains": [
         "Politics, Government & News",
         "Commerce & Consumer"
@@ -6682,7 +6767,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "arxiv-2604.27790v1",
@@ -6716,7 +6801,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "arxiv-2604.25707v2",
@@ -6744,7 +6829,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "arxiv-2603.29071v1",
@@ -6773,7 +6858,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "arxiv-2603.16138v2",
@@ -6803,7 +6888,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29",
+      "first_detected": "2027-01-01",
       "domains": [
         "Politics, Government & News"
       ]
@@ -6837,7 +6922,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "arxiv-2602.18455v7",
@@ -6864,7 +6949,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "arxiv-2601.22493v2",
@@ -6898,7 +6983,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "arxiv-2602.22221v2",
@@ -6930,7 +7015,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "arxiv-2512.02665v1",
@@ -6959,7 +7044,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "arxiv-2511.12920v4",
@@ -6993,7 +7078,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29",
+      "first_detected": "2027-01-01",
       "domains": [
         "Health & Medicine",
         "Science & Technology"
@@ -7026,7 +7111,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.2196-79961",
@@ -7087,7 +7172,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2026-12-29"
+      "first_detected": "2027-01-01"
     },
     {
       "id": "doi-10.3145-thinkepi.2025.e19a08",
