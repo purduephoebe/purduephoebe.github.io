@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T12:47:17+08:00",
+  "last_updated": "2027-01-02T12:14:37+08:00",
   "new_in_latest_scan": 3,
   "scope": "All-domain Google AI Overviews / SGE research with multi-label application-domain classification.",
   "papers": [
@@ -30,7 +30,65 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25822161",
+      "title": "Which Canadian websites block AI crawlers? A robots.txt study of 668 sites in five sectors (December 2026)",
+      "authors": [
+        "TechAuditPros"
+      ],
+      "date": "2026-12-31",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Dataset",
+      "doi": "10.5281/zenodo.25822161",
+      "record": "https://doi.org/10.5281/zenodo.25822161",
+      "pdf": "",
+      "abstract": "Which Canadian websites tell AI crawlers to stay out? We read the robots.txt files of 668 .ca websites in five sectors on 31 December 2026: newspapers, universities and colleges, hospitals, municipalities and museums. 490 files could be read. Main results 57 of the 490 sites (11.6%, 95% interval 9.1 to 14.8) block at least one of seven AI crawlers. Newspapers block most often: 26 of 70 (37%). Hospitals almost never do: 1 of 71. In 17 of the 57 blocking sites (30%), the blocks come only from a robots.txt section managed by Cloudflare. Among museums it is 9 of 14. None of the 490 sites blocks Googlebot. Method The websites come from Wikidata, up to 150 per sector, ordered by number of Wikipedia language links. Each file was tested for the home page by the rules of RFC 9309 with the open tool robots-ai-check 0.1.0. The crawlers are GPTBot, ClaudeBot, Google-Extended, CCBot, OAI-SearchBot, PerplexityBot and ChatGPT-User, with Googlebot and Bingbot for comparison. Limits This is not a random sample. 121 sites did not give us a file and 57 had none, and they are not counted as allowing or blocking. Some newspapers share an owner and a file. robots.txt is a request, and firewalls were not tested. The full list of limits is in REPORT.md. Files REPORT.md: the full report with tables by sector and crawler canada_ai_crawlers_2026-12-31.csv: one row per website collect.py: the script that collected the data Published by TechAuditPros, an SEO, AEO and GEO company in Kochi, Kerala, India. We sell search services, including services about AI search. No client asked for or paid for this study. An AI assistant helped write the script and the text.",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Health & Medicine",
+        "Politics, Government & News",
+        "Education & Academia"
+      ],
+      "topics": [
+        "SEO & Publishers"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2027-01-02"
+    },
+    {
+      "id": "doi-10.6084/m9.figshare.35510929",
+      "title": "UK AEO/GEO & Structured Schema Validation Checklist and CLI (2026) — Hand On Web Ltd",
+      "authors": [
+        "Reza Razm"
+      ],
+      "date": "2026-12-31",
+      "venue": "Figshare",
+      "type": "Software",
+      "doi": "10.6084/m9.figshare.35510929",
+      "record": "https://doi.org/10.6084/m9.figshare.35510929",
+      "pdf": "",
+      "abstract": "Practical 2026 UK Answer Engine Optimisation (AEO), Generative Engine Optimisation (GEO), server-rendered JSON-LD structured data, and AI search crawler readiness checklist with a zero-dependency Node.js CLI validator (check-aeo). Maintained by Hand On Web Ltd (Chester, UK · Companies House 15037917 · ICO ZC232436 · Google Partner) alongside its AI Visibility (AEO & GEO) services, technical SEO services, and free browser SEO and AI visibility tools. Companion Free Browser SEO, AEO/GEO & Schema Tools:AI Visibility Checker — audits how AI assistants discover and compare UK businesses. Website Health Check — technical SEO, mobile readiness, and on-page hygiene check. Schema Markup Generator — clean JSON-LD structured data builder.Robots.txt Generator — search vs. AI training crawler policy builder.XML Sitemap Generator — standards-compliant sitemap generator. Meta Tag Generator & SERP Preview — metadata and Google snippet checks. Heading Structure Checker, Redirect Checker, Open Graph Checker, Website Speed Test, and SSL Checker.AI ROI Calculator — UK SME AI automation payback calculator. Source repository: github.com/RezaRazm/uk-aeo-geo-schema-checklist (MIT).",
+      "levels": [
+        "Citation",
+        "Presentation"
+      ],
+      "domains": [
+        "Health & Medicine",
+        "Commerce & Consumer",
+        "Science & Technology"
+      ],
+      "topics": [
+        "SEO & Publishers",
+        "Citation & Provenance",
+        "Platform & Interface"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.5281/zenodo.25788823",
@@ -60,7 +118,32 @@
         "Technical Evaluation"
       ],
       "source": "OpenAlex",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
+    },
+    {
+      "id": "doi-10.5281/zenodo.25779121",
+      "title": "Why Is Googlebot Getting 403 Errors on Cloudflare? 50 Public Reports Since July 2026",
+      "authors": [
+        "Ram Kumar Rajagopal"
+      ],
+      "date": "2026-12-30",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "type": "Report",
+      "doi": "10.5281/zenodo.25779121",
+      "record": "https://doi.org/10.5281/zenodo.25779121",
+      "pdf": "https://zenodo.org/records/25780165/files/googlebot-403-study-2026-12.pdf",
+      "abstract": "Why is Googlebot getting 403 errors on Cloudflare? In 27 of 50 public reports, the cause named was the rule that blocks AI training crawlers. For site owners who see \"403\" or \"couldn't fetch\" in Google Search Console, and for those who help them. What we checked: 59 threads on Cloudflare's public forum from 1 July to 30 December 2026. Claude (Opus 5.6) sorted the 50 on the subject by cause, and a second model agreed on 37 of the 40 it read again. What we found: Cloudflare counts Googlebot among AI training crawlers because it serves both search and AI. At least 15 of the 27 owners had search crawlers on \"Allow\". In at least 8, Google's live test passed while the ordinary crawl was refused, so the security log is the place to look. The report lists what to do. Limits: forum posts show complaints, not how common the problem is, and the owners' accounts could not be tested. The files include the data and a script that recounts the main numbers. Preprint, not peer reviewed. Interest: Secular Labs makes free Search Console and robots.txt connectors for AI assistants, replied in two of the threads studied, and sells related services at GEOAIPilot.com. Related studies: AI search readiness of 300 small-business websites How many small-business websites have schema markup mistakes? What do Google's official MCP servers offer? Version 2.0: longer, and corrects one point. Version 1.0 said that a block is unlikely when Google's live test passes. That is not safe. The count of causes is unchanged.",
+      "levels": [
+        "Content"
+      ],
+      "domains": [
+        "Commerce & Consumer"
+      ],
+      "topics": [
+        "SEO & Publishers"
+      ],
+      "source": "OpenAlex",
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.17632/ntv6fwrbr3",
@@ -89,7 +172,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.5281/zenodo.25752098",
@@ -115,7 +198,7 @@
         "SEO & Publishers"
       ],
       "source": "OpenAlex",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.48550/arxiv.2612.44610",
@@ -148,7 +231,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.5281/zenodo.25695984",
@@ -271,7 +354,7 @@
         "Citation & Provenance"
       ],
       "source": "OpenAlex",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.5281/zenodo.25591287",
@@ -1801,7 +1884,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.48550/arxiv.2612.05157",
@@ -2349,7 +2432,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.5281/zenodo.24546712",
@@ -2405,7 +2488,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.5281/zenodo.24514048",
@@ -3257,7 +3340,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.5281/zenodo.24191025",
@@ -3589,7 +3672,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.5281/zenodo.23996780",
@@ -4168,7 +4251,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "arxiv-2610.40164v1",
@@ -4200,7 +4283,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.5281/zenodo.23740428",
@@ -5123,7 +5206,7 @@
         "User Behavior"
       ],
       "source": "OpenAlex",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.1016/j.ipm.2026.105211",
@@ -5462,7 +5545,7 @@
         "Platform & Interface"
       ],
       "source": "OpenAlex",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.26118/2782-4586-2026-588-593",
@@ -5585,7 +5668,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.5281/zenodo.23028277",
@@ -5959,7 +6042,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.5281/zenodo.22856034",
@@ -6082,7 +6165,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.5281/zenodo.22707850",
@@ -6169,7 +6252,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.65150/ep-jsshrs/v2e9/2026-04",
@@ -6248,7 +6331,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "arxiv-2608.29063v1",
@@ -6280,7 +6363,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "arxiv-2608.18352v1",
@@ -6311,7 +6394,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "arxiv-2609.05463v1",
@@ -6339,7 +6422,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "arxiv-2608.04831v1",
@@ -6370,7 +6453,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.13140/rg.2.2.36059.12325",
@@ -6482,7 +6565,7 @@
         "User Behavior"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "arxiv-2607.03421v1",
@@ -6519,7 +6602,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.67231/jr22cv71",
@@ -6617,7 +6700,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "pmlr-kakimov26a",
@@ -6677,7 +6760,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "arxiv-2605.14021v2",
@@ -6707,7 +6790,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01",
+      "first_detected": "2027-01-02",
       "domains": [
         "Politics, Government & News",
         "Commerce & Consumer"
@@ -6767,7 +6850,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "arxiv-2604.27790v1",
@@ -6801,7 +6884,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "arxiv-2604.25707v2",
@@ -6829,7 +6912,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "arxiv-2603.29071v1",
@@ -6858,7 +6941,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "arxiv-2603.16138v2",
@@ -6888,7 +6971,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01",
+      "first_detected": "2027-01-02",
       "domains": [
         "Politics, Government & News"
       ]
@@ -6922,7 +7005,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "arxiv-2602.18455v7",
@@ -6949,7 +7032,7 @@
         "SEO & Publishers"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "arxiv-2601.22493v2",
@@ -6983,7 +7066,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "arxiv-2602.22221v2",
@@ -7015,7 +7098,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "arxiv-2512.02665v1",
@@ -7044,7 +7127,7 @@
         "Safety & Risk"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "arxiv-2511.12920v4",
@@ -7078,7 +7161,7 @@
         "Platform & Interface"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01",
+      "first_detected": "2027-01-02",
       "domains": [
         "Health & Medicine",
         "Science & Technology"
@@ -7111,7 +7194,7 @@
         "Technical Evaluation"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.2196-79961",
@@ -7172,7 +7255,7 @@
         "Citation & Provenance"
       ],
       "source": "arXiv",
-      "first_detected": "2027-01-01"
+      "first_detected": "2027-01-02"
     },
     {
       "id": "doi-10.3145-thinkepi.2025.e19a08",
